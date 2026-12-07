@@ -2,6 +2,8 @@
 
 Türk tedarikçileri Venezuelalı alıcılarla buluşturan B2B pazar yeri prototipi. "Trato" çalışma adıdır.
 
+Canlı demo: https://trato-omega-dun.vercel.app
+
 Öne çıkanlar:
 
 - **İndirilmiş maliyet:** her üründe FOB fiyatının yanında, seçilen Venezuela limanına tahmini birim maliyet

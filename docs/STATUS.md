@@ -27,6 +27,21 @@ Tümünü doğrula: `tool/check.sh` (db reset + pgTAP + tohum + tipler), sonra `
 `npm run build && npx next start -p 3100` ve `node scripts/{e2e,e2e-supplier,e2e-orders,e2e-account,check-guide,check-csp}.mjs`.
 E2E betikleri temiz veritabanı bekler (art arda koşmadan önce `tool/check.sh`).
 
+## Canlı kurulum (7 Ara 2026)
+
+- **Site:** https://trato-omega-dun.vercel.app (Vercel, takım `trato5`, proje `trato`, kök klasör `web`).
+  Yayın: depo kökünden `npx vercel deploy --prod --scope trato5` (`.vercelignore` kök çapalı olmalı).
+- **Veritabanı:** Supabase bulut projesi `trato` (`euplrmghvlqtaorousmq`, us-east-1, La Turca Trade
+  organizasyonu). Şema: `supabase db push --include-seed`; katalog: `seed/load.mjs` (bulut adresi +
+  `SEED_PASSWORD` ile); ayarlar: `supabase config push` (`config.toml` → `[remotes.production]`).
+- **Gizli değerler** yalnız bu makinede `supabase/.env.cloud` içinde (DB şifresi, demo hesap şifresi,
+  anahtarlar, CRON_SECRET) ve Vercel ortam değişkenlerinde; depoda yok. Canlıdaki demo hesaplar depodaki
+  yerel şifreyle açılmaz.
+- **Doğrulama:** `BASE=… EMAIL=… PASSWORD=… node web/scripts/check-live.mjs` (salt-okunur duman testi).
+- **Eksikler:** kayıt e-posta onaysız açık (sunum için); çeviri kapalı (`ANTHROPIC_API_KEY` yok); BCV kuru
+  kendiliğinden güncellenmiyor (`POST /api/fx/refresh` için zamanlayıcı kurulmadı); Vercel–GitHub bağlantısı
+  yok (her yayın elle); özel alan adı yok.
+
 ## 7 Ara'da yapılanlar
 
 - **Ortak konteyner kaldırıldı** (migration 20261207000001; web `/contenedores`, sipariş paneli, rehber,

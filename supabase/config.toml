@@ -413,3 +413,11 @@ enabled = true
 # formatted with uppercase keywords, indent 2, max width 180, trailing commas,
 # and column/key alignment. Set to "null" to emit raw, unformatted SQL.
 # format_options = "{\"keywordCase\":\"upper\",\"indent\":2,\"maxWidth\":180,\"commaStyle\":\"trailing\"}"
+
+# Canlı (bulut) proje: `supabase config push` yalnız bu farkları yerel ayarların üzerine uygular.
+[remotes.production]
+project_id = "euplrmghvlqtaorousmq"
+
+[remotes.production.auth]
+site_url = "https://trato-omega-dun.vercel.app"
+additional_redirect_urls = ["https://trato-omega-dun.vercel.app", "io.trato.app://login-callback"]

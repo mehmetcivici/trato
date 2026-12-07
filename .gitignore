@@ -11,3 +11,4 @@ seed/_raw/
 .DS_Store
 .next-*/
 *.log
+.vercel

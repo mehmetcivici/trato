@@ -1,0 +1,8 @@
+# Vercel yüklemesine girmeyenler (web/ ve content/ yeter). Kök çapalı: "app" yazılırsa web/src/app de dışarıda kalır.
+/app
+/docs
+/seed
+/supabase
+/tool
+/README.md
+/CLAUDE.md

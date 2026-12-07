@@ -1,0 +1,4 @@
+#include "../../Flutter/Flutter-Debug.xcconfig"
+#include "Warnings.xcconfig"
+// Görünen ad + paket kimliği (APP_DISPLAY_NAME, APP_BUNDLE_ID): tüm hedefler proje düzeyinden alır.
+#include "../../../tool/brand.xcconfig"

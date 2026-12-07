@@ -1,0 +1,39 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p ${PORT:-3100}",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "shots": "node scripts/shots.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "contrast": "node scripts/contrast.mjs",
+    "icons": "node scripts/icons.mjs",
+    "types": "cp ../supabase/types/database.types.ts src/lib/database.types.ts && echo 'src/lib/database.types.ts güncellendi'",
+    "test": "node --import ./src/lib/test-register.mjs --test src/lib/translate.test.ts src/lib/fx-refresh.test.ts src/lib/markdown.test.ts src/lib/safe-path.test.ts src/i18n/format.test.ts src/i18n/l10n.test.ts src/i18n/config.test.ts src/i18n/labels.test.ts src/lib/seo.test.ts src/lib/guide-slugs.test.ts src/lib/cx.test.ts src/components/supplier/product-rules.test.ts src/data/supabase/errors.test.ts src/data/supabase/map.test.ts src/data/fixtures/landed.test.ts src/lib/decimal.test.ts src/lib/safe-action.test.ts src/lib/live-channel.test.ts src/lib/phone.test.ts src/lib/lang-pref.test.ts src/lib/quote-number.test.ts src/lib/share.test.ts src/lib/money.test.ts",
+    "e2e": "node scripts/e2e.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
+    "lucide-react": "^1.88.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "puppeteer-core": "^26.0.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,41 @@
+import type es from "../es/auth";
+
+const auth: typeof es = {
+  auth: {
+    signInTitle: "Sign in",
+    signInIntro: "Buyers in Venezuela and suppliers in Türkiye.",
+    email: "Email",
+    password: "Password",
+    signIn: "Sign in",
+    signingIn: "Signing in…",
+    noAccount: "No account yet?",
+    createAccount: "Create account",
+    registerTitle: "Create account",
+    registerIntro: "Choose the account type. Each account has one company.",
+    accountType: "Account type",
+    roleBuyer: "Buyer — Venezuela",
+    roleBuyerHint: "I import from Türkiye",
+    roleSupplier: "Supplier — Türkiye",
+    roleSupplierHint: "I export to Venezuela",
+    passwordHint: "At least 8 characters",
+    register: "Create account",
+    registering: "Creating account…",
+    haveAccount: "Already have an account?",
+    onboardingTitle: "Your company",
+    onboardingIntro: "Last step. These details appear on your quotes and orders; you can change them later.",
+    fullName: "Your full name",
+    companyName: "Company name",
+    regionVE: "State",
+    regionTR: "Province (il)",
+    city: "City",
+    phone: "Phone / WhatsApp",
+    phoneHint: "With country code, e.g. +58 412 555 0101",
+    locale: "Language for the interface and translations",
+    finish: "Save and continue",
+    finishing: "Saving…",
+    signOut: "Sign out",
+    choose: "Choose…",
+  },
+};
+
+export default auth;

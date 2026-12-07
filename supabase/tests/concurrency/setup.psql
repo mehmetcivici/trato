@@ -1,0 +1,96 @@
+-- run.sh fikstürleri (postgres olarak, işlenir). Kimlikler 'c0ffee00-…', e-postalar '@conc.test'.
+-- RPC'ler auth.uid() için request.jwt.claims ayarlanarak çağrılır.
+\set ON_ERROR_STOP 1
+
+create function pg_temp.u(p_tag text) returns uuid language sql immutable as $$
+  select ('c0ffee00-0000-4000-8000-0000000000' || p_tag)::uuid
+$$;
+create function pg_temp.as_user(p_uid uuid) returns void language sql as $$
+  select set_config('request.jwt.claims', json_build_object('sub', p_uid, 'role', 'authenticated')::text, false)
+$$;
+create function pg_temp.co(p_uid uuid) returns uuid language sql stable as $$
+  select id from public.companies where owner_id = p_uid
+$$;
+create function pg_temp.mkuser(p_tag text) returns void language sql as $$
+  insert into auth.users (instance_id, id, aud, role, email, encrypted_password, email_confirmed_at,
+                          raw_app_meta_data, raw_user_meta_data, created_at, updated_at)
+  values ('00000000-0000-0000-0000-000000000000', pg_temp.u(p_tag), 'authenticated', 'authenticated',
+          'u' || p_tag || '@conc.test', '', now(), '{}', '{}', now(), now());
+$$;
+
+-- Alıcı ile tedarikçi arasında sipariş üretir ve p_target durumuna kadar ilerletir.
+create function pg_temp.make_order(p_buyer uuid, p_supplier uuid, p_target text) returns uuid
+language plpgsql as $$
+declare v_conv uuid; v_q uuid; v_o uuid; v_p uuid;
+begin
+  perform pg_temp.as_user(p_buyer);
+  v_conv := public.start_conversation(pg_temp.co(p_supplier));
+  perform pg_temp.as_user(p_supplier);
+  v_q := public.send_quote(v_conv, '{}',
+           '[{"description":"conc item","qty":10,"unit_price_usd":10,"cbm":1}]');
+  perform pg_temp.as_user(p_buyer);
+  v_o := public.respond_quote(v_q, true);
+  if p_target = 'confirmed' then return v_o; end if;
+  perform pg_temp.as_user(p_supplier);
+  perform public.advance_order(v_o, 'proforma_sent');
+  if p_target = 'proforma_sent' then return v_o; end if;
+  perform pg_temp.as_user(p_buyer);
+  v_p := public.report_payment(v_o, 'zelle', 100, 'conc', null);
+  perform pg_temp.as_user(p_supplier);
+  perform public.confirm_payment(v_p);
+  perform public.advance_order(v_o, 'in_production');
+  perform public.advance_order(v_o, 'ready_to_ship');
+  perform public.advance_order(v_o, 'shipped');
+  perform pg_temp.as_user(p_buyer);
+  perform public.advance_order(v_o, 'delivered');
+  return v_o;
+end $$;
+
+-- kullanıcılar: b1..b8 alıcı, a1..a2 tedarikçi, e1..e7 kayıt yarışı için (profilsiz)
+select pg_temp.mkuser(t) from unnest(array['b1','b2','b3','b4','b5','b6','b7','b8','a1','a2',
+                                           'e1','e2','e3','e4','e5','e6','e7']) t;
+do $$
+declare t text;
+begin
+  foreach t in array array['b1','b2','b3','b4','b5','b6','b7','b8'] loop
+    perform pg_temp.as_user(pg_temp.u(t));
+    perform public.complete_onboarding('buyer', 'Conc ' || t, 'Conc Alici ' || t, 'Miranda', 'Caracas', null, 'es');
+  end loop;
+  foreach t in array array['a1','a2'] loop
+    perform pg_temp.as_user(pg_temp.u(t));
+    perform public.complete_onboarding('supplier', 'Conc ' || t, 'Conc Tedarik ' || t, 'Mersin', 'Mersin', null, 'tr');
+  end loop;
+end $$;
+
+do $$
+declare
+  v_rfq uuid;
+begin
+  -- b1–a1: teklif q1, q2 (q1 çift kabul, q2 kabul/geri çekme yarışı için)
+  perform pg_temp.as_user(pg_temp.u('b1'));
+  perform public.start_conversation(pg_temp.co(pg_temp.u('a1')));
+  perform pg_temp.as_user(pg_temp.u('a1'));
+  perform public.send_quote((select id from public.conversations where buyer_company_id = pg_temp.co(pg_temp.u('b1'))),
+                            '{"notes":"q1"}', '[{"description":"q1","qty":10,"unit_price_usd":10,"cbm":1}]');
+  perform public.send_quote((select id from public.conversations where buyer_company_id = pg_temp.co(pg_temp.u('b1'))),
+                            '{"notes":"q2"}', '[{"description":"q2","qty":10,"unit_price_usd":10,"cbm":1}]');
+
+  -- puan yarışı: b2 ve b3'ün a2'den teslim edilmiş birer siparişi
+  perform pg_temp.make_order(pg_temp.u('b2'), pg_temp.u('a2'), 'delivered');
+  perform pg_temp.make_order(pg_temp.u('b3'), pg_temp.u('a2'), 'delivered');
+
+  -- teklif sayacı yarışı: b4'ün açık talebi; a1 ve a2 talep üzerinden sohbet açar
+  insert into public.rfqs (buyer_company_id, title, qty, dest_port)
+  values (pg_temp.co(pg_temp.u('b4')), 'Conc talep b4', 100, 'VELAG') returning id into v_rfq;
+  perform pg_temp.as_user(pg_temp.u('a1'));
+  perform public.start_conversation_from_rfq(v_rfq);
+  perform pg_temp.as_user(pg_temp.u('a2'));
+  perform public.start_conversation_from_rfq(v_rfq);
+
+  -- çift sohbet: b6'nın açık talebi (a1 ile henüz sohbeti yok)
+  insert into public.rfqs (buyer_company_id, title, qty, dest_port)
+  values (pg_temp.co(pg_temp.u('b6')), 'Conc talep b6', 100, 'VELAG');
+
+  -- eşzamanlı iptal: b7 siparişi (a1), confirmed
+  perform pg_temp.make_order(pg_temp.u('b7'), pg_temp.u('a1'), 'confirmed');
+end $$;

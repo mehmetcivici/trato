@@ -1,0 +1,133 @@
+{
+  "notifTitle": "Notificaciones",
+  "notifBellUnread": "{count, plural, =1{Notificaciones, 1 sin leer} other{Notificaciones, {count} sin leer}}",
+  "@notifBellUnread": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifMarkAll": "Marcar todas como leídas",
+  "notifEmpty": "No tiene notificaciones",
+  "notifEmptyBody": "Aquí verá cotizaciones, cambios de estado de pedidos, pagos y la verificación de su empresa.",
+  "notifClose": "Cerrar notificaciones",
+  "notifSupplierWord": "un proveedor",
+  "notifBuyerWord": "un comprador",
+  "notifQuoteReceivedTitle": "Nueva cotización de {who}",
+  "@notifQuoteReceivedTitle": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "notifRfqQuoteTitle": "{who} cotizó su solicitud",
+  "@notifRfqQuoteTitle": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "notifQuoteAcceptedTitle": "{who} aceptó su cotización",
+  "@notifQuoteAcceptedTitle": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "notifQuoteDeclinedTitle": "{who} rechazó su cotización",
+  "@notifQuoteDeclinedTitle": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOrderStatusTitle": "Pedido {number}: {status}",
+  "@notifOrderStatusTitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOrderStatusNoNumber": "Su pedido: {status}",
+  "@notifOrderStatusNoNumber": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOrderUpdated": "Pedido {number} actualizado",
+  "@notifOrderUpdated": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOrderUpdatedPlain": "Su pedido se actualizó",
+  "notifPaymentReported": "Pago reportado: {amount}",
+  "@notifPaymentReported": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifPaymentReportedPlain": "Pago reportado",
+  "notifPaymentConfirmed": "Pago confirmado: {amount}",
+  "@notifPaymentConfirmed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifPaymentConfirmedPlain": "Pago confirmado",
+  "notifVerificationVerified": "Su empresa fue verificada",
+  "notifVerificationRejected": "Verificación rechazada",
+  "notifVerificationPending": "Verificación en revisión",
+  "notifVerificationOther": "Estado de verificación actualizado",
+  "notifUnknownTitle": "Nueva notificación",
+  "notifTotal": "Total {amount}",
+  "@notifTotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifRfqRef": "Solicitud: {title}",
+  "@notifRfqRef": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOrderRef": "Pedido {number}",
+  "@notifOrderRef": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "notifNote": "Nota: {note}",
+  "@notifNote": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOpenFailed": "No se pudo marcar como leída. Intente de nuevo."
+}

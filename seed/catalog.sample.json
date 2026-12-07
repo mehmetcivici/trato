@@ -1,0 +1,95 @@
+{
+  "categories": [
+    { "slug": "alimentos-y-bebidas", "name": { "es": "Alimentos y bebidas", "tr": "Gıda ve içecek", "en": "Food and beverages" }, "hs_chapter": "19", "image": "images/categories/alimentos-y-bebidas.jpg", "sort": 1 },
+    { "slug": "hogar-y-cocina", "name": { "es": "Hogar y cocina", "tr": "Ev ve mutfak", "en": "Home and kitchen" }, "hs_chapter": "73", "image": null, "sort": 2 },
+    { "slug": "empaque-y-plasticos", "name": { "es": "Empaque y plásticos", "tr": "Ambalaj ve plastik", "en": "Packaging and plastics" }, "hs_chapter": "39", "image": null, "sort": 3 }
+  ],
+  "suppliers": [
+    {
+      "key": "s1", "email": "proveedor@trato.test", "contact_name": "Mustafa Dülük",
+      "name": "Örnek Gıda Sanayi A.Ş.", "slug": "ornek-gida", "region": "Gaziantep", "city": "Gaziantep",
+      "about": { "es": "Fábrica de pasta seca con dos líneas de producción, 120 t/día.", "tr": "Günde 120 ton kapasiteli iki hatlı kuru makarna fabrikası.", "en": "Dry pasta plant with two lines, 120 t/day." },
+      "founded_year": 1998, "employees_range": "201-500", "export_since": 2004, "certifications": ["ISO 22000", "Helal"],
+      "main_port": "TRMER", "verification": "verified", "logo": null
+    },
+    {
+      "key": "s2", "email": "ornek-mutfak@trato.test", "contact_name": "Ayşe Kaya",
+      "name": "Örnek Mutfak Eşyaları Ltd. Şti.", "slug": "ornek-mutfak", "region": "Kocaeli", "city": "Gebze",
+      "about": { "es": "Ollas y sartenes de acero inoxidable 18/10.", "tr": "18/10 paslanmaz çelik tencere ve tava.", "en": "18/10 stainless steel cookware." },
+      "founded_year": 2006, "employees_range": "51-200", "export_since": 2011, "certifications": ["ISO 9001"],
+      "main_port": "TRIST", "verification": "pending", "logo": null
+    }
+  ],
+  "products": [
+    {
+      "supplier": "s1", "category": "alimentos-y-bebidas", "slug": "muestra-espagueti-500g",
+      "title": { "es": "Espagueti de trigo duro 500 g", "tr": "Durum buğdayı spagetti 500 g", "en": "Durum wheat spaghetti 500 g" },
+      "description": { "es": "Bolsa de 500 g, caja de 20.", "tr": "500 g paket, koli 20 adet.", "en": "500 g bag, 20 per carton." },
+      "specs": [{ "k": { "es": "Peso neto", "tr": "Net ağırlık", "en": "Net weight" }, "v": "500 g" }],
+      "hs_code": "190219", "unit": "pcs", "moq": 4800, "fob_port": "TRMER", "lead_time_days": 21,
+      "units_per_carton": 20, "carton_cbm": 0.022, "carton_kg": 10.5, "sample_available": true,
+      "price_tiers": [{ "min_qty": 4800, "unit_price_usd": 0.58 }, { "min_qty": 24000, "unit_price_usd": 0.54 }],
+      "images": ["images/products/espagueti-500g-1.jpg", "images/products/muestra-no-existe.jpg"]
+    },
+    {
+      "supplier": "s1", "category": "alimentos-y-bebidas", "slug": "muestra-codo-500g",
+      "title": { "es": "Pasta corta codo 500 g", "tr": "Dirsek makarna 500 g", "en": "Elbow macaroni 500 g" },
+      "description": { "es": "Bolsa de 500 g, caja de 20.", "tr": "500 g paket, koli 20 adet.", "en": "500 g bag, 20 per carton." },
+      "specs": [], "hs_code": "190219", "unit": "pcs", "moq": 4800, "fob_port": "TRMER", "lead_time_days": 21,
+      "units_per_carton": 20, "carton_cbm": 0.024, "carton_kg": 10.5, "sample_available": true,
+      "price_tiers": [{ "min_qty": 4800, "unit_price_usd": 0.56 }, { "min_qty": 24000, "unit_price_usd": 0.52 }], "images": []
+    },
+    {
+      "supplier": "s1", "category": "alimentos-y-bebidas", "slug": "muestra-harina-1kg",
+      "title": { "es": "Harina de trigo 1 kg", "tr": "Buğday unu 1 kg", "en": "Wheat flour 1 kg" },
+      "description": { "es": "Paquete de 1 kg. Sin datos de embalaje todavía.", "tr": "1 kg paket. Ambalaj bilgisi henüz yok.", "en": "1 kg pack. No packing data yet." },
+      "specs": [], "hs_code": "110100", "unit": "pcs", "moq": 10000, "fob_port": "TRMER", "lead_time_days": 14,
+      "units_per_carton": null, "carton_cbm": null, "carton_kg": null, "sample_available": false,
+      "price_tiers": [{ "min_qty": 10000, "unit_price_usd": 0.41 }], "images": []
+    },
+    {
+      "supplier": "s2", "category": "hogar-y-cocina", "slug": "muestra-olla-24cm",
+      "title": { "es": "Olla de acero inoxidable 24 cm", "tr": "Paslanmaz çelik tencere 24 cm", "en": "Stainless steel pot 24 cm" },
+      "description": { "es": "Acero 18/10, fondo encapsulado, apta para inducción.", "tr": "18/10 çelik, kapsül taban, indüksiyona uygun.", "en": "18/10 steel, encapsulated base, induction-ready." },
+      "specs": [{ "k": { "es": "Diámetro", "tr": "Çap", "en": "Diameter" }, "v": "24 cm" }],
+      "hs_code": "732393", "unit": "pcs", "moq": 300, "fob_port": "TRIST", "lead_time_days": 35,
+      "units_per_carton": 6, "carton_cbm": 0.085, "carton_kg": 13.2, "sample_available": true,
+      "price_tiers": [{ "min_qty": 300, "unit_price_usd": 11.9 }, { "min_qty": 1200, "unit_price_usd": 10.6 }], "images": []
+    },
+    {
+      "supplier": "s2", "category": "empaque-y-plasticos", "slug": "muestra-envase-1l",
+      "title": { "es": "Envase plástico 1 L con tapa", "tr": "Kapaklı plastik kap 1 L", "en": "1 L plastic container with lid" },
+      "description": { "es": "PP apto para alimentos.", "tr": "Gıdaya uygun PP.", "en": "Food-grade PP." },
+      "specs": [], "hs_code": "392410", "unit": "pcs", "moq": 5000, "fob_port": "TRIST", "lead_time_days": 20,
+      "units_per_carton": 200, "carton_cbm": 0.12, "carton_kg": 9, "sample_available": true,
+      "price_tiers": [{ "min_qty": 5000, "unit_price_usd": 0.19 }], "images": []
+    }
+  ],
+  "buyers": [
+    { "key": "b1", "email": "comprador@trato.test", "contact_name": "Luis Mendoza", "name": "Distribuidora Ejemplo, C.A.", "slug": "distribuidora-ejemplo", "region": "Distrito Capital", "city": "Caracas", "about": "Distribuidora de alimentos secos en Caracas." },
+    { "key": "b2", "email": "ferreteria-ejemplo@trato.test", "contact_name": "Carmen Rojas", "name": "Ferretería Ejemplo, C.A.", "slug": "ferreteria-ejemplo", "region": "Carabobo", "city": "Valencia", "about": "Ferretería mayorista en Valencia." }
+  ],
+  "rfqs": [
+    {
+      "buyer": "b1", "category": "alimentos-y-bebidas", "title": "Espagueti 500 g, 1 contenedor 40HC",
+      "details": "Unas 56.000 bolsas, caja de 20. Precio objetivo FOB $0,52.", "lang": "es",
+      "translations": { "tr": { "title": "Spagetti 500 g, 1 adet 40HC", "details": "Yaklaşık 56.000 paket, koli 20. Hedef FOB 0,52 $." } },
+      "qty": 56000, "unit": "pcs", "target_price_usd": 0.52, "dest_port": "VELAG", "needed_by_days": 75
+    },
+    {
+      "buyer": "b2", "category": "hogar-y-cocina", "title": "Ollas de acero 20–28 cm",
+      "details": "Juegos de ollas para ferreterías, 600 unidades.", "lang": "es", "translations": {},
+      "qty": 600, "unit": "pcs", "target_price_usd": 10.5, "dest_port": "VEPBL", "needed_by_days": 90
+    }
+  ],
+  "conversations": [
+    {
+      "buyer": "b1", "supplier": "s1",
+      "messages": [
+        { "from": "buyer", "body": "Buenos días. ¿El mínimo de 4.800 bolsas se puede mezclar con codo?", "lang": "es", "translations": { "tr": "Günaydın. 4.800 paketlik minimum dirsek makarnayla karıştırılabilir mi?" }, "minutes_ago": 2880, "product": "muestra-espagueti-500g" },
+        { "from": "supplier", "body": "Merhaba, evet; her formatta en az 2.400 paket olmak şartıyla.", "lang": "tr", "translations": { "es": "Hola, sí; siempre que cada formato tenga al menos 2.400 bolsas." }, "minutes_ago": 2790 },
+        { "from": "buyer", "body": "Perfecto. Envíeme una cotización para 3 cajas de muestra.", "lang": "es", "translations": { "tr": "Harika. 3 koli numune için teklif gönderin." }, "minutes_ago": 1440 }
+      ]
+    }
+  ]
+}

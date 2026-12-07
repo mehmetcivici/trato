@@ -1,0 +1,41 @@
+import type es from "../es/auth";
+
+const auth: typeof es = {
+  auth: {
+    signInTitle: "Giriş",
+    signInIntro: "Venezuela'daki alıcılar ve Türkiye'deki tedarikçiler için.",
+    email: "E-posta",
+    password: "Şifre",
+    signIn: "Giriş yap",
+    signingIn: "Giriş yapılıyor…",
+    noAccount: "Hesabınız yok mu?",
+    createAccount: "Hesap oluştur",
+    registerTitle: "Hesap oluştur",
+    registerIntro: "Hesap türünü seçin. Her hesabın tek şirketi vardır.",
+    accountType: "Hesap türü",
+    roleBuyer: "Alıcı — Venezuela",
+    roleBuyerHint: "Türkiye'den ithalat yapıyorum",
+    roleSupplier: "Tedarikçi — Türkiye",
+    roleSupplierHint: "Venezuela'ya ihracat yapıyorum",
+    passwordHint: "En az 8 karakter",
+    register: "Hesap oluştur",
+    registering: "Hesap oluşturuluyor…",
+    haveAccount: "Hesabınız var mı?",
+    onboardingTitle: "Şirket bilgileriniz",
+    onboardingIntro: "Son adım. Bu bilgiler teklif ve siparişlerinizde görünür; sonra değiştirebilirsiniz.",
+    fullName: "Adınız soyadınız",
+    companyName: "Şirket adı",
+    regionVE: "Eyalet",
+    regionTR: "İl",
+    city: "Şehir / ilçe",
+    phone: "Telefon / WhatsApp",
+    phoneHint: "Ülke koduyla, ör. +90 532 555 0101",
+    locale: "Arayüz ve çeviri dili",
+    finish: "Kaydet ve devam et",
+    finishing: "Kaydediliyor…",
+    signOut: "Çıkış yap",
+    choose: "Seçin…",
+  },
+};
+
+export default auth;

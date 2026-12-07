@@ -1,0 +1,15 @@
+-- Eşzamanlılık betiğinin (run.sh) bıraktığı her şeyi siler. Yalnız kendi önekine dokunur:
+-- kullanıcılar e-postası '@conc.test' ile biten hesaplar.
+-- Demo hesaplarına ve tohum verisine dokunmaz. Yeniden çalıştırılabilir.
+do $$
+declare
+  v_u uuid[] := array(select id from auth.users where email like '%@conc.test');
+  v_c uuid[];
+begin
+  v_c := array(select id from public.companies where owner_id = any(v_u));
+  delete from public.orders where buyer_company_id = any(v_c) or supplier_company_id = any(v_c);
+  delete from public.quotes where buyer_company_id = any(v_c) or supplier_company_id = any(v_c);
+  delete from public.conversations where buyer_company_id = any(v_c) or supplier_company_id = any(v_c);
+  delete from private.rate_events where user_id = any(v_u);
+  delete from auth.users where id = any(v_u);
+end $$;

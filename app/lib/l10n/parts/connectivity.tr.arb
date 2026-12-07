@@ -1,0 +1,5 @@
+{
+  "netRestored": "Bağlantı geri geldi",
+  "netSending": "{count, plural, =1{1 mesaj gönderiliyor…} other{{count} mesaj gönderiliyor…}}",
+  "netSent": "{count, plural, =1{1 mesaj gönderildi} other{{count} mesaj gönderildi}}"
+}

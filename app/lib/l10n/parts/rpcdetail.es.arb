@@ -1,0 +1,5 @@
+{
+  "errAmountOverBalance": "El monto supera el saldo pendiente en más de 10 %.",
+  "errFreightNotAllowed": "Con FOB o EXW el flete lo paga el comprador: no indique flete.",
+  "errReauthNeeded": "Por seguridad, cierre sesión y vuelva a entrar; luego cambie la contraseña."
+}

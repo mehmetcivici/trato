@@ -1,0 +1,70 @@
+{
+  "acctEditProfile": "Editar perfil",
+  "acctFullName": "Nombre completo",
+  "acctPhone": "Teléfono",
+  "acctWhatsapp": "WhatsApp",
+  "acctPhoneHint": "+58 414 123 4567",
+  "acctPhoneHelp": "Formato internacional con código de país, p. ej. +58 414 123 4567.",
+  "acctPhoneProblem": "{problem, select, notInternational{Empiece con + y el código de país} badCharacters{Use solo dígitos, espacios y +} tooShort{Número demasiado corto} tooLong{Número demasiado largo (máx. 15 dígitos)} other{Número no válido}}",
+  "@acctPhoneProblem": {
+    "placeholders": {
+      "problem": {
+        "type": "String"
+      }
+    }
+  },
+  "acctNameRequired": "Escriba su nombre",
+  "acctSave": "Guardar",
+  "acctSaved": "Cambios guardados",
+  "acctSyncFailed": "No se pudo guardar en su cuenta; el cambio quedó solo en este dispositivo.",
+  "acctSecurity": "Seguridad",
+  "acctChangePassword": "Cambiar contraseña",
+  "acctNewPassword": "Nueva contraseña",
+  "acctRepeatPassword": "Repita la contraseña",
+  "acctPasswordShort": "Mínimo 8 caracteres",
+  "acctPasswordMismatch": "Las contraseñas no coinciden",
+  "acctPasswordChanged": "Contraseña actualizada",
+  "acctShortcuts": "Mis listas",
+  "acctStorage": "Almacenamiento",
+  "acctImageCache": "Caché de imágenes",
+  "acctImageCacheBody": "{size} de {limit} como máximo; se borra lo menos usado.",
+  "@acctImageCacheBody": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "acctClearCache": "Vaciar caché",
+  "acctCacheCleared": "Se liberaron {size}",
+  "@acctCacheCleared": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "acctAbout": "Acerca de",
+  "acctVersion": "Versión {version}",
+  "@acctVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "acctDataSaverSynced": "Se guarda también en su cuenta.",
+  "acctWhatsappLabel": "WhatsApp",
+  "acctSignOutPendingTitle": "¿Cerrar sesión?",
+  "acctSignOutPendingBody": "{count, plural, =1{Hay 1 mensaje sin enviar en este dispositivo. Si cierra sesión, se perderá.} other{Hay {count} mensajes sin enviar en este dispositivo. Si cierra sesión, se perderán.}}",
+  "@acctSignOutPendingBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

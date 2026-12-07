@@ -1,0 +1,18 @@
+{
+  "bdFreightMixed": "{count} × 40HC completo + {cbm} LCL",
+  "@bdFreightMixed": {
+    "description": "Navlun dökümü: tam 40HC konteynerler + artan hacim parsiyel yük (LCL). Tahmindir; gönderimi firmalar ayarlar.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "cbm": {
+        "type": "String"
+      }
+    }
+  },
+  "bdFreightEstimate": "Flete estimado; el envío lo coordinan comprador y proveedor.",
+  "@bdFreightEstimate": {
+    "description": "Dökümde navlun satırının altındaki not: navlun platform hizmeti değil, alıcı ile tedarikçinin kendi ayarlayacağı gönderim için tahmin (7 Ara 2026). Web ile aynı metin."
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "netRestored": "Back online",
+  "netSending": "{count, plural, =1{Sending 1 message…} other{Sending {count} messages…}}",
+  "netSent": "{count, plural, =1{1 message sent} other{{count} messages sent}}"
+}

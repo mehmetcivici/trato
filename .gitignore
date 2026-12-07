@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+build/
+.dart_tool/
+supabase/.temp/
+supabase/.branches/
+seed/_raw/
+.env*
+!.env.example
+.DS_Store
+.next-*/
+*.log

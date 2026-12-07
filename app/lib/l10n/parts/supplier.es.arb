@@ -1,0 +1,166 @@
+{
+  "navMyProducts": "Mis productos",
+  "supplierStatusActive": "Publicado",
+  "supplierStatusPaused": "Pausado",
+  "supplierStatusDraft": "Borrador",
+  "supplierOpenWebPanel": "Abrir panel web",
+  "supplierWebPanelProducts": "Nuevos productos, fotos y textos se cargan desde el panel web.",
+  "supplierWebPanelCompany": "Los datos de la empresa, el logo y la portada se editan desde el panel web.",
+  "supplierTierQtyInvalid": "Cantidad inválida",
+  "supplierTierPriceInvalid": "Precio inválido",
+  "supplierTierOrderQty": "La cantidad debe ser mayor que la del tramo anterior",
+  "supplierTierOrderPrice": "El precio debe ser menor que el del tramo anterior",
+  "supplierTierFirstMoq": "El primer tramo debe empezar en el pedido mínimo",
+  "supplierTierQtyHint": "Desde ({unit})",
+  "@supplierTierQtyHint": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierTierPriceHint": "USD / unidad",
+  "supplierTierRemove": "Quitar tramo",
+  "supplierMoqLabel": "Pedido mínimo ({unit})",
+  "@supplierMoqLabel": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierMoqInvalid": "Indique una cantidad mayor que 0",
+  "supplierLeadTimeLabel": "Plazo de producción (días)",
+  "supplierLeadTimeInvalid": "Días enteros entre 0 y 365",
+  "supplierTiersTitle": "Precio por cantidad (FOB)",
+  "supplierTiersHint": "Cantidad creciente, precio decreciente. El primer tramo es el pedido mínimo.",
+  "supplierTierQtyCol": "Desde",
+  "supplierTierPriceCol": "FOB USD / unidad",
+  "supplierTierNeedOne": "Agregue al menos un tramo de precio",
+  "supplierTierTooMany": "Máximo {count} tramos",
+  "@supplierTierTooMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "supplierTierAdd": "Agregar tramo",
+  "supplierTierCount": "{count, plural, =0{sin precios} =1{1 tramo} other{{count} tramos}}",
+  "@supplierTierCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "supplierNotSavedKept": "Sus cambios siguen en el formulario.",
+  "supplierSaved": "Guardado",
+  "supplierUnsaved": "Cambios sin guardar",
+  "supplierSaveTerms": "Guardar precios",
+  "supplierDiscardTitle": "¿Descartar los cambios?",
+  "supplierDiscardBody": "Los precios y plazos editados no se guardaron.",
+  "supplierDiscard": "Descartar",
+  "supplierChangedActive": "Producto publicado: ya aparece en el mercado.",
+  "supplierChangedPaused": "Producto pausado: ya no aparece en el mercado.",
+  "supplierChangedDraft": "Producto pasado a borrador.",
+  "supplierEditTerms": "Editar precios y plazos",
+  "supplierActionPause": "Pausar",
+  "supplierActionPublish": "Publicar",
+  "supplierViewInMarket": "Ver en el mercado",
+  "supplierSearchHint": "Buscar por título o código SA",
+  "supplierClearSearch": "Borrar búsqueda",
+  "supplierFilterAll": "Todos",
+  "supplierEmptyTitle": "Todavía no tiene productos",
+  "supplierEmptyBody": "Cargue el primero desde el panel web; aquí podrá publicarlo, pausarlo y ajustar precios.",
+  "supplierEmptyFilter": "Ningún producto coincide con el filtro",
+  "supplierCompanyProfile": "Perfil de empresa",
+  "supplierWarnNoPrice": "Sin precios",
+  "supplierWarnNoPacking": "Sin empaque: sin flete",
+  "supplierWarnMissingLangs": "Falta {langs}",
+  "@supplierWarnMissingLangs": {
+    "placeholders": {
+      "langs": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierChangeStatus": "Estado: {status}. Cambiar",
+  "@supplierChangeStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierColProduct": "Producto",
+  "supplierColStatus": "Estado",
+  "supplierColMoq": "Pedido mín.",
+  "supplierColFob": "FOB (MOQ → mejor)",
+  "supplierColLead": "Plazo",
+  "supplierFobPort": "Puerto de salida",
+  "supplierHsCode": "Código SA",
+  "supplierPacking": "Empaque (ud/caja · m³)",
+  "supplierUpdated": "Actualizado",
+  "supplierOverviewTitle": "Su catálogo",
+  "supplierOverviewBody": "Elija un producto para ajustar pedido mínimo, plazo y precios por cantidad.",
+  "supplierOverviewMissingLangs": "Con traducción pendiente",
+  "supplierOverviewKeys": "Teclado: ↑ ↓ para elegir · clic derecho para más acciones · Esc cierra",
+  "supplierStorefront": "Vitrina del proveedor",
+  "supplierFactExportSince": "Exporta desde",
+  "supplierFactFounded": "Fundada",
+  "supplierFactEmployees": "Empleados",
+  "supplierFactPort": "Puerto principal",
+  "supplierFactProducts": "Productos publicados",
+  "supplierFactLead": "Plazo más corto",
+  "supplierAboutOriginal": "Texto original en {lang}; sin traducción.",
+  "@supplierAboutOriginal": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierContact": "Contactar",
+  "supplierReviewsTitle": "Evaluaciones",
+  "supplierReviewsEmpty": "Solo los compradores con pedido entregado pueden evaluar. Aún no hay evaluaciones.",
+  "supplierProductsTitle": "Productos",
+  "supplierProductsEmpty": "Este proveedor no tiene productos publicados.",
+  "supplierPublicSection": "Datos públicos",
+  "supplierPublicHint": "Se muestran en su vitrina.",
+  "supplierFieldName": "Nombre comercial",
+  "supplierFieldPlace": "Ubicación",
+  "supplierFieldCerts": "Certificados",
+  "supplierFieldWebsite": "Sitio web",
+  "supplierFieldAbout": "Acerca de la empresa",
+  "supplierSeeStorefront": "Ver mi vitrina",
+  "supplierPrivateSection": "Datos fiscales",
+  "supplierPrivateHint": "No es público: solo lo ven usted y el equipo de verificación.",
+  "supplierFieldLegalName": "Razón social",
+  "supplierFieldTaxIdTr": "Número fiscal (VKN)",
+  "supplierFieldTaxIdVe": "RIF",
+  "supplierFieldAddress": "Dirección fiscal",
+  "supplierVerifTitle": "Verificación",
+  "supplierVerifVerified": "Empresa verificada: su vitrina muestra la insignia.",
+  "supplierVerifPending": "Solicitud enviada el {date}. El equipo revisa razón social y número fiscal.",
+  "@supplierVerifPending": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierVerifRejected": "La verificación fue rechazada. Corrija los datos y vuelva a solicitarla.",
+  "supplierVerifNone": "Sin verificar. Los compradores ven la insignia de verificación en su vitrina y productos.",
+  "supplierVerifAdminNote": "Motivo: {note}",
+  "@supplierVerifAdminNote": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierVerifNoteLabel": "Nota para el equipo (opcional)",
+  "supplierVerifNoteHint": "Ej.: registro mercantil adjunto por correo",
+  "supplierVerifRequest": "Solicitar verificación"
+}

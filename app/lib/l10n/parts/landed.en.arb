@@ -1,0 +1,4 @@
+{
+  "bdFreightMixed": "{count} × full 40HC + {cbm} LCL",
+  "bdFreightEstimate": "Estimated freight; shipping is arranged by buyer and supplier."
+}

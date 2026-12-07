@@ -1,0 +1,1583 @@
+{
+  "@@locale": "es",
+  "navMarket": "Mercado",
+  "navRfqs": "Solicitudes",
+  "navMessages": "Mensajes",
+  "navOrders": "Pedidos",
+  "navAccount": "Cuenta",
+  "searchHint": "Buscar productos, proveedores o código HS",
+  "searchHintShort": "Buscar productos",
+  "searchClear": "Borrar búsqueda",
+  "destPortLabel": "Puesto en",
+  "destPortTitle": "Puerto de destino",
+  "fxLine": "BCV {rate} Bs/USD",
+  "@fxLine": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "fxUpdated": "Tasa oficial BCV, {date}",
+  "@fxUpdated": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "categoriesTitle": "Categorías",
+  "categoriesAll": "Todas",
+  "recentRfqsTitle": "Solicitudes recientes",
+  "seeAll": "Ver todo",
+  "productsTitle": "Productos",
+  "productsCount": "{count, plural, =1{1 producto} other{{count} productos}}",
+  "@productsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sortLabel": "Ordenar",
+  "sortRelevance": "Relevancia",
+  "sortLanded": "Menor costo puesto",
+  "sortPrice": "Menor precio FOB",
+  "sortNewest": "Más recientes",
+  "noResultsTitle": "Sin resultados para «{query}»",
+  "@noResultsTitle": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "noResultsBody": "Pruebe con otro término, o publique una solicitud y deje que los proveedores le coticen.",
+  "postRfqCta": "Publicar solicitud",
+  "filterVerified": "Solo proveedores verificados",
+  "landedTag": "puesto en {port}",
+  "@landedTag": {
+    "placeholders": {
+      "port": {
+        "type": "String"
+      }
+    }
+  },
+  "fobAt": "FOB {port}",
+  "@fobAt": {
+    "placeholders": {
+      "port": {
+        "type": "String"
+      }
+    }
+  },
+  "perUnit": "por {unit}",
+  "@perUnit": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "moqLine": "Mín. {qty}",
+  "@moqLine": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "days": "{count, plural, =1{1 día} other{{count} días}}",
+  "@days": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysShort": "{count} d",
+  "@daysShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "estimated": "estimado",
+  "unitOne": "{unit, select, pcs{ud} box{caja} m2{m²} m{m} kg{kg} ton{t} set{juego} other{{unit}}}",
+  "@unitOne": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "unitMany": "{unit, select, pcs{ud} box{cajas} m2{m²} m{m} kg{kg} ton{t} set{juegos} other{{unit}}}",
+  "@unitMany": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "tiersTitle": "Precio FOB por volumen",
+  "tierColQty": "Cantidad",
+  "tierColPrice": "USD por {unit}",
+  "@tierColPrice": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "tierFrom": "desde {qty}",
+  "@tierFrom": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "tierCurrent": "su cantidad",
+  "calcTitle": "Costo puesto en Venezuela",
+  "calcQty": "Cantidad",
+  "calcPort": "Puerto de destino",
+  "calcBelowMoq": "El mínimo es {qty}.",
+  "@calcBelowMoq": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      }
+    }
+  },
+  "bdGoods": "Mercancía FOB",
+  "bdGoodsDetail": "{qty} × {price}",
+  "@bdGoodsDetail": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "bdFreight": "Flete marítimo",
+  "bdFreightLcl": "{cbm} en carga consolidada (LCL)",
+  "@bdFreightLcl": {
+    "placeholders": {
+      "cbm": {
+        "type": "String"
+      }
+    }
+  },
+  "bdFreightFcl": "{count} × 40HC completo",
+  "@bdFreightFcl": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bdInsurance": "Seguro",
+  "bdCif": "Valor CIF",
+  "bdDuty": "Arancel",
+  "bdDutyDetail": "{pct} · capítulo {chapter}",
+  "@bdDutyDetail": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      },
+      "chapter": {
+        "type": "String"
+      }
+    }
+  },
+  "bdCustomsFee": "Tasa por Determinación del Régimen Aduanero",
+  "bdIva": "IVA",
+  "bdTotal": "Total puesto en {port}",
+  "@bdTotal": {
+    "placeholders": {
+      "port": {
+        "type": "String"
+      }
+    }
+  },
+  "bdPerUnit": "Por {unit}",
+  "@bdPerUnit": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "bdInBs": "En bolívares, tasa BCV {rate}",
+  "@bdInBs": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "bdCartons": "{cartons} cajas · {cbm}",
+  "@bdCartons": {
+    "placeholders": {
+      "cartons": {
+        "type": "String"
+      },
+      "cbm": {
+        "type": "String"
+      }
+    }
+  },
+  "bdNote": "Estimado, no vinculante. No incluye agente de aduanas, flete interno ni almacenaje.",
+  "packagingTitle": "Empaque y logística",
+  "unitsPerCarton": "Unidades por caja",
+  "cartonCbm": "Volumen por caja",
+  "cartonKg": "Peso por caja",
+  "cartonsPer40hc": "Cajas por 40HC",
+  "hsCode": "Código HS",
+  "fobPortLabel": "Puerto de embarque",
+  "leadTime": "Producción",
+  "sample": "Muestra",
+  "sampleYes": "Disponible",
+  "sampleNo": "No disponible",
+  "specsTitle": "Especificaciones",
+  "descriptionTitle": "Descripción",
+  "contactSupplier": "Contactar al proveedor",
+  "shareWhatsapp": "Compartir por WhatsApp",
+  "shareProductText": "{title}\nFOB {fob} · ≈ {landed} puesto en {port}\n{url}",
+  "@shareProductText": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "fob": {
+        "type": "String"
+      },
+      "landed": {
+        "type": "String"
+      },
+      "port": {
+        "type": "String"
+      },
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "imageCount": "{index} de {count}",
+  "@imageCount": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "verified": "Verificado",
+  "verificationPending": "En verificación",
+  "unverified": "Sin verificar",
+  "respondsIn": "Responde en {time}",
+  "@respondsIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "exportsSince": "Exporta desde {year}",
+  "@exportsSince": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "employees": "{range} empleados",
+  "@employees": {
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "ratingLine": "{avg} de 5 · {count, plural, =1{1 pedido entregado} other{{count} pedidos entregados}}",
+  "@ratingLine": {
+    "placeholders": {
+      "avg": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noRatings": "Sin evaluaciones aún",
+  "supplierTitle": "Proveedor",
+  "conversationsEmptyTitle": "Aún no tiene conversaciones",
+  "conversationsEmptyBody": "Abra un producto y pulse «Contactar al proveedor».",
+  "pendingTitle": "Pendiente de su respuesta",
+  "pendingEmpty": "Nada pendiente. Las cotizaciones y pedidos que requieran su acción aparecen aquí.",
+  "composerHint": "Escriba en {mine}; el proveedor lo lee en {theirs}",
+  "@composerHint": {
+    "placeholders": {
+      "mine": {
+        "type": "String"
+      },
+      "theirs": {
+        "type": "String"
+      }
+    }
+  },
+  "composerHintShort": "Mensaje",
+  "send": "Enviar",
+  "sendShortcut": "Enter para enviar · Shift+Enter nueva línea",
+  "attach": "Adjuntar",
+  "showOriginal": "Ver original ({lang})",
+  "@showOriginal": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "showTranslation": "Ver traducción",
+  "translatedFrom": "Traducido del {lang}",
+  "@translatedFrom": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "translationUnavailable": "Sin traducción · original en {lang}",
+  "@translationUnavailable": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "translationRetry": "Traducir",
+  "showAsReceived": "Ver como lo recibe ({lang})",
+  "@showAsReceived": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "langName": "{lang, select, es{español} tr{turco} en{inglés} other{{lang}}}",
+  "@langName": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "copyText": "Copiar texto",
+  "copied": "Copiado",
+  "deliveryQueued": "En cola · se envía al reconectar",
+  "deliverySending": "Enviando…",
+  "deliveryFailed": "No enviado",
+  "sysQuoteAccepted": "Cotización {number} aceptada · pedido creado",
+  "@sysQuoteAccepted": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "sysQuoteDeclined": "Cotización {number} rechazada",
+  "@sysQuoteDeclined": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "sysOrderStatus": "Pedido: {status}",
+  "@sysOrderStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "contextTitle": "Contexto",
+  "contextProduct": "Producto consultado",
+  "contextQuotes": "Cotizaciones",
+  "contextOrder": "Pedido en curso",
+  "openContext": "Mostrar contexto",
+  "closePane": "Cerrar panel",
+  "previewQuote": "Cotización",
+  "previewProduct": "Producto",
+  "previewSystem": "Actualización del pedido",
+  "previewImage": "Imagen",
+  "previewFile": "Archivo",
+  "today": "Hoy",
+  "yesterday": "Ayer",
+  "unreadCount": "{count, plural, =1{1 sin leer} other{{count} sin leer}}",
+  "@unreadCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quoteTitle": "Cotización {number}",
+  "@quoteTitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteStatus": "{status, select, sent{Pendiente} accepted{Aceptada} declined{Rechazada} withdrawn{Retirada} expired{Vencida} other{{status}}}",
+  "@quoteStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "colDescription": "Descripción",
+  "colQty": "Cant.",
+  "colUnitPrice": "Precio",
+  "colAmount": "Importe",
+  "quoteTotal": "Total {incoterm} {port}",
+  "@quoteTotal": {
+    "placeholders": {
+      "incoterm": {
+        "type": "String"
+      },
+      "port": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteLead": "Producción",
+  "quoteValid": "Válida hasta",
+  "quotePayment": "Pago",
+  "quoteVolume": "Volumen",
+  "quoteNotes": "Notas",
+  "quoteAccept": "Aceptar cotización",
+  "quoteDecline": "Rechazar",
+  "quoteAcceptTitle": "¿Aceptar la cotización {number}?",
+  "@quoteAcceptTitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteAcceptBody": "Se crea un pedido por {total} con {supplier}. El pago se hace fuera de la plataforma y aquí se registra.",
+  "@quoteAcceptBody": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      },
+      "supplier": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteDeclineTitle": "¿Rechazar la cotización {number}?",
+  "@quoteDeclineTitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteDeclineBody": "El proveedor verá el rechazo y podrá enviar otra cotización.",
+  "quoteAccepted": "Pedido creado",
+  "viewOrder": "Ver pedido",
+  "confirm": "Confirmar",
+  "cancel": "Cancelar",
+  "ordersEmptyTitle": "Sin pedidos todavía",
+  "ordersEmptyBody": "Cuando acepte una cotización, el pedido y su seguimiento aparecen aquí.",
+  "orderStatus": "{status, select, confirmed{Confirmado} proforma_sent{Proforma enviada} payment_reported{Pago reportado} payment_confirmed{Pago confirmado} in_production{En producción} ready_to_ship{Listo para embarque} shipped{Embarcado} in_customs{En aduana} delivered{Entregado} cancelled{Cancelado} other{{status}}}",
+  "@orderStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "orderStatusShort": "{status, select, confirmed{Confirmado} proforma_sent{Proforma} payment_reported{Pago rep.} payment_confirmed{Pago conf.} in_production{Producción} ready_to_ship{Listo} shipped{Embarcado} in_customs{Aduana} delivered{Entregado} cancelled{Cancelado} other{{status}}}",
+  "@orderStatusShort": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "orderNext": "{status, select, confirmed{El proveedor prepara la proforma.} proforma_sent{Revise la proforma y reporte el pago del anticipo.} payment_reported{El proveedor está verificando su pago.} payment_confirmed{Pago confirmado. Comienza la producción.} in_production{En producción. El proveedor avisa cuando esté listo para embarque.} ready_to_ship{Listo. Se carga en la próxima salida.} shipped{En tránsito. Confirme la recepción cuando retire la mercancía.} in_customs{En nacionalización. Confirme la recepción al retirar.} delivered{Entregado.} cancelled{Pedido cancelado.} other{}}",
+  "@orderNext": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "orderPaid": "Pagado {paid} de {total}",
+  "@orderPaid": {
+    "placeholders": {
+      "paid": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "orderItems": "Productos",
+  "orderPayments": "Pagos",
+  "orderShipping": "Embarque",
+  "orderHistory": "Historial",
+  "vessel": "Buque",
+  "blNumber": "BL",
+  "route": "Ruta",
+  "reportPayment": "Reportar pago",
+  "paymentMethod": "{method, select, zelle{Zelle} usdt{USDT} wire{Transferencia} cash_usd{Efectivo USD} other{Otro}}",
+  "@paymentMethod": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentMethodLabel": "Método",
+  "paymentAmount": "Monto en USD",
+  "paymentReference": "Referencia o número de operación",
+  "paymentReported": "Pago reportado. El proveedor lo confirmará.",
+  "paymentConfirmedOn": "confirmado {date}",
+  "@paymentConfirmedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentAwaiting": "por confirmar",
+  "confirmDelivery": "Confirmar recepción",
+  "openConversation": "Abrir conversación",
+  "selectOrder": "Seleccione un pedido",
+  "closedLabel": "cerrado",
+  "transitDays": "{count} días de tránsito",
+  "@transitDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "share": "Compartir",
+  "rfqsTitle": "Solicitudes de cotización",
+  "rfqsLead": "Los proveedores no pueden escribirle primero: solo responden a solicitudes abiertas.",
+  "rfqNew": "Nueva solicitud",
+  "rfqQuotes": "{count, plural, =0{sin cotizaciones} =1{1 cotización} other{{count} cotizaciones}}",
+  "@rfqQuotes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rfqTarget": "objetivo {price}",
+  "@rfqTarget": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "rfqNeededBy": "para el {date}",
+  "@rfqNeededBy": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "rfqVerifiedBuyer": "Comprador verificado",
+  "rfqMine": "Suya",
+  "rfqExpires": "vence el {date}",
+  "@rfqExpires": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "rfqFilterAll": "Todas",
+  "rfqFilterMine": "Mis solicitudes",
+  "rfqFormTitle": "Qué necesita",
+  "rfqFormTitleHint": "Ej.: Spaghetti 400 g, marca propia",
+  "rfqFormDetails": "Detalles: medidas, calidad, empaque",
+  "rfqFormQty": "Cantidad",
+  "rfqFormUnit": "Unidad",
+  "rfqFormPort": "Puerto de destino",
+  "rfqFormTarget": "Precio objetivo USD (opcional)",
+  "rfqPublish": "Publicar solicitud",
+  "rfqPublished": "Solicitud publicada. Los proveedores verificados ya pueden cotizar.",
+  "rfqFormInvalid": "Complete el título (mín. 4 caracteres) y una cantidad mayor que cero.",
+  "selectRfq": "Seleccione una solicitud",
+  "rfqDetails": "Detalles",
+  "rfqOriginal": "Publicada en {lang}",
+  "@rfqOriginal": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "minutesAgo": "hace {count} min",
+  "@minutesAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "hace {count} h",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysAgo": "{count, plural, =1{ayer} other{hace {count} días}}",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "justNow": "ahora",
+  "durationMinutes": "~{count} min",
+  "@durationMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "durationHours": "~{count} h",
+  "@durationHours": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "accountTitle": "Cuenta",
+  "companyTitle": "Empresa",
+  "profileTitle": "Usuario",
+  "roleName": "{role, select, buyer{Comprador} supplier{Proveedor} admin{Administrador} other{{role}}}",
+  "@roleName": {
+    "placeholders": {
+      "role": {
+        "type": "String"
+      }
+    }
+  },
+  "preferencesTitle": "Preferencias",
+  "language": "Idioma",
+  "theme": "Tema",
+  "themeSystem": "Sistema",
+  "themeLight": "Claro",
+  "themeDark": "Oscuro",
+  "defaultPort": "Puerto de destino predeterminado",
+  "dataSaver": "Ahorro de datos",
+  "dataSaverBody": "Imágenes pequeñas; las fotos se cargan al tocarlas.",
+  "demoTitle": "Datos de demostración",
+  "demoBody": "Esta versión funciona con datos de ejemplo. La conexión con el servidor se activa en la próxima entrega.",
+  "developerTitle": "Desarrollo",
+  "simulateOffline": "Simular sin conexión",
+  "componentGallery": "Galería de componentes",
+  "signOut": "Cerrar sesión",
+  "ordersSummary": "{count, plural, =1{1 pedido activo} other{{count} pedidos activos}}",
+  "@ordersSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "loading": "Cargando…",
+  "errorTitle": "No se pudo cargar",
+  "errorBody": "Revise su conexión e intente de nuevo.",
+  "errorOffline": "Sin conexión. Intente de nuevo al reconectar.",
+  "retry": "Reintentar",
+  "offlineBanner": "Sin conexión · mostrando datos guardados",
+  "offlineQueued": "{count, plural, =1{1 mensaje en cola} other{{count} mensajes en cola}}",
+  "@offlineQueued": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "back": "Volver",
+  "close": "Cerrar",
+  "notFound": "No encontramos esta página.",
+  "goHome": "Ir al mercado",
+  "galleryTitle": "Galería de componentes",
+  "galleryButtons": "Botones",
+  "galleryInputs": "Campos y filtros",
+  "galleryStates": "Estados",
+  "galleryPrice": "Precio y costo puesto",
+  "galleryLogistics": "Logística",
+  "galleryCards": "Tarjetas",
+  "galleryChat": "Conversación",
+  "galleryOrder": "Seguimiento de pedido",
+  "sampleLabel": "Etiqueta",
+  "sampleDisabled": "Desactivado",
+  "sampleOutline": "Secundario",
+  "sampleGhost": "Terciario",
+  "sampleDanger": "Rechazar",
+  "menuView": "Ver",
+  "menuGo": "Ir",
+  "menuSearch": "Buscar",
+  "menuToggleTheme": "Cambiar tema",
+  "rfqQuotesLabel": "{count, plural, =1{cotización} other{cotizaciones}}",
+  "@rfqQuotesLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "menuWindow": "Ventana",
+  "whatsapp": "WhatsApp",
+  "factTarget": "Precio objetivo",
+  "factNeededBy": "Fecha requerida",
+  "factExpires": "Vence",
+  "emailLabel": "Correo",
+  "phoneLabel": "Teléfono",
+  "locationLabel": "Ubicación",
+  "bdFreightMissing": "sin tarifa de flete; total sin flete",
+  "lastUpdated": "Actualizado {when}",
+  "@lastUpdated": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "loadMore": "Cargar {count} más",
+  "@loadMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "photoCredit": "Foto: {author} · {license}",
+  "@photoCredit": {
+    "placeholders": {
+      "author": {
+        "type": "String"
+      },
+      "license": {
+        "type": "String"
+      }
+    }
+  },
+  "landedRange": "entre {low} y {high}",
+  "@landedRange": {
+    "placeholders": {
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      }
+    }
+  },
+  "dutyBasisHs": "Arancel según partida {prefix}",
+  "@dutyBasisHs": {
+    "placeholders": {
+      "prefix": {
+        "type": "String"
+      }
+    }
+  },
+  "dutyBasisChapter": "Arancel según capítulo {chapter}",
+  "@dutyBasisChapter": {
+    "placeholders": {
+      "chapter": {
+        "type": "String"
+      }
+    }
+  },
+  "dutyBasisDefault": "Arancel general estimado (sin dato para este código)",
+  "dutyRange": "rango {low}–{high}",
+  "@dutyRange": {
+    "placeholders": {
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      }
+    }
+  },
+  "confidenceLevel": "{level, select, high{confianza alta} medium{confianza media} low{confianza baja} other{sin dato}}",
+  "@confidenceLevel": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "freightProxyNote": "Flete de referencia ({asOf}): no hay tarifas publicadas desde Turquía; el monto real puede variar.",
+  "@freightProxyNote": {
+    "placeholders": {
+      "asOf": {
+        "type": "String"
+      }
+    }
+  },
+  "freightMissingNote": "Sin tarifa de flete para esta ruta: el total no incluye flete.",
+  "retrySend": "Reintentar",
+  "moreFromSupplier": "Más de este proveedor",
+  "customerSince": "Comprador",
+  "acctEditProfile": "Editar perfil",
+  "acctFullName": "Nombre completo",
+  "acctPhone": "Teléfono",
+  "acctWhatsapp": "WhatsApp",
+  "acctPhoneHint": "+58 414 123 4567",
+  "acctPhoneHelp": "Formato internacional con código de país, p. ej. +58 414 123 4567.",
+  "acctPhoneProblem": "{problem, select, notInternational{Empiece con + y el código de país} badCharacters{Use solo dígitos, espacios y +} tooShort{Número demasiado corto} tooLong{Número demasiado largo (máx. 15 dígitos)} other{Número no válido}}",
+  "@acctPhoneProblem": {
+    "placeholders": {
+      "problem": {
+        "type": "String"
+      }
+    }
+  },
+  "acctNameRequired": "Escriba su nombre",
+  "acctSave": "Guardar",
+  "acctSaved": "Cambios guardados",
+  "acctSyncFailed": "No se pudo guardar en su cuenta; el cambio quedó solo en este dispositivo.",
+  "acctSecurity": "Seguridad",
+  "acctChangePassword": "Cambiar contraseña",
+  "acctNewPassword": "Nueva contraseña",
+  "acctRepeatPassword": "Repita la contraseña",
+  "acctPasswordShort": "Mínimo 8 caracteres",
+  "acctPasswordMismatch": "Las contraseñas no coinciden",
+  "acctPasswordChanged": "Contraseña actualizada",
+  "acctShortcuts": "Mis listas",
+  "acctStorage": "Almacenamiento",
+  "acctImageCache": "Caché de imágenes",
+  "acctImageCacheBody": "{size} de {limit} como máximo; se borra lo menos usado.",
+  "@acctImageCacheBody": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "acctClearCache": "Vaciar caché",
+  "acctCacheCleared": "Se liberaron {size}",
+  "@acctCacheCleared": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "acctAbout": "Acerca de",
+  "acctVersion": "Versión {version}",
+  "@acctVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "acctDataSaverSynced": "Se guarda también en su cuenta.",
+  "acctWhatsappLabel": "WhatsApp",
+  "acctSignOutPendingTitle": "¿Cerrar sesión?",
+  "acctSignOutPendingBody": "{count, plural, =1{Hay 1 mensaje sin enviar en este dispositivo. Si cierra sesión, se perderá.} other{Hay {count} mensajes sin enviar en este dispositivo. Si cierra sesión, se perderán.}}",
+  "@acctSignOutPendingBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "authSignInTitle": "Entrar",
+  "authSignInLead": "Para escribir a proveedores, pedir cotizaciones y seguir sus pedidos.",
+  "authEmail": "Correo",
+  "authPassword": "Contraseña",
+  "authPasswordHint": "Mínimo 8 caracteres",
+  "authSignIn": "Entrar",
+  "authNoAccount": "¿No tiene cuenta?",
+  "authCreateAccount": "Crear cuenta",
+  "authHaveAccount": "¿Ya tiene cuenta?",
+  "authSignUpTitle": "Crear cuenta",
+  "authSignUpLead": "Una cuenta por empresa. Después le pedimos los datos de la empresa.",
+  "authAccountType": "Tipo de cuenta",
+  "authBuyerOption": "Comprador — Venezuela",
+  "authBuyerHint": "Importo productos de Turquía",
+  "authSupplierOption": "Proveedor — Türkiye",
+  "authSupplierHint": "Exporto a Venezuela",
+  "authOnboardingTitle": "Complete su registro",
+  "authOnboardingLead": "Estos datos aparecen en sus cotizaciones, pedidos y mensajes.",
+  "authFullName": "Nombre y apellido",
+  "authCompanyName": "Nombre de la empresa",
+  "authState": "Estado",
+  "authProvince": "Provincia (il)",
+  "authCity": "Ciudad",
+  "authPhone": "Teléfono / WhatsApp",
+  "authFinish": "Guardar y continuar",
+  "authRequiredTitle": "Inicie sesión para continuar",
+  "authBrowse": "Seguir viendo el mercado",
+  "authInvalidForm": "Revise el correo y la contraseña (mínimo 6 caracteres).",
+  "authOnboardingInvalid": "Complete nombre y empresa (mínimo 2 caracteres).",
+  "authDemoAccounts": "Cuentas de prueba",
+  "authSignedInAs": "Sesión iniciada como {email}",
+  "@authSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "authMarketToday": "Hoy en el mercado",
+  "authSignUpInvalidForm": "Revise el correo y la contraseña (mínimo 8 caracteres).",
+  "netRestored": "Conexión restablecida",
+  "netSending": "{count, plural, =1{Enviando 1 mensaje…} other{Enviando {count} mensajes…}}",
+  "@netSending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "netSent": "{count, plural, =1{Se envió 1 mensaje} other{Se enviaron {count} mensajes}}",
+  "@netSent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errOffline": "Sin conexión. Se reintentará al reconectar.",
+  "errTimeout": "El servidor tardó demasiado en responder.",
+  "errRateLimited": "Demasiadas solicitudes seguidas. Espere un momento.",
+  "errNotAuthenticated": "Inicie sesión para continuar.",
+  "errNotOnboarded": "Complete su registro para continuar.",
+  "errForbidden": "Su cuenta no tiene permiso para esta acción.",
+  "errInvalidCredentials": "Correo o contraseña incorrectos.",
+  "errEmailTaken": "Ya existe una cuenta con ese correo.",
+  "errWeakPassword": "La contraseña debe tener al menos 6 caracteres.",
+  "errInvalidEmail": "Revise el correo.",
+  "errAlreadyOnboarded": "Esta cuenta ya está registrada con otro tipo.",
+  "errInvalidTransition": "Este paso ya no está disponible; el estado cambió.",
+  "errQuoteExpired": "La cotización venció.",
+  "errRfqClosed": "La solicitud ya no está abierta.",
+  "errOrderNotPayable": "El pedido no admite pagos en este estado.",
+  "errNoPrice": "El producto no tiene precios cargados.",
+  "errInvalidInput": "Revise los datos ingresados.",
+  "errNotFound": "No encontramos lo que buscaba.",
+  "errTranslationUnavailable": "Traducción no disponible.",
+  "errUnknown": "Algo salió mal. Intente de nuevo.",
+  "errFileTooLarge": "El archivo supera 25 MB. Reduzca el tamaño o envíe un PDF más liviano.",
+  "errUnsupportedFile": "Formato no admitido. Use PDF, JPG, PNG o WebP.",
+  "errUploadFailed": "No se pudo subir el archivo. Reintente.",
+  "errOrderNotDelivered": "Solo puede calificar un pedido entregado.",
+  "errAlreadyReviewed": "Este pedido ya tiene su calificación.",
+  "errAlreadyRequested": "Su solicitud de verificación ya está en curso o la empresa ya está verificada.",
+  "errMissingCompanyDetails": "Complete la razón social y el número fiscal (en el panel web) antes de solicitar la verificación.",
+  "errSamePassword": "La nueva contraseña debe ser distinta de la actual.",
+  "favTitle": "Favoritos",
+  "favAdd": "Guardar en favoritos",
+  "favRemove": "Quitar de favoritos",
+  "favCount": "{count, plural, =1{1 producto guardado} other{{count} productos guardados}}",
+  "@favCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "favEmpty": "Aún no tiene favoritos",
+  "favEmptyBody": "Toque el marcador en un producto para guardarlo aquí y comparar después.",
+  "favGoMarket": "Ir al mercado",
+  "favFailed": "No se pudo actualizar sus favoritos.",
+  "bdFreightMixed": "{count} × 40HC completo + {cbm} LCL",
+  "@bdFreightMixed": {
+    "description": "Navlun dökümü: tam 40HC konteynerler + artan hacim parsiyel yük (LCL). Tahmindir; gönderimi firmalar ayarlar.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "cbm": {
+        "type": "String"
+      }
+    }
+  },
+  "bdFreightEstimate": "Flete estimado; el envío lo coordinan comprador y proveedor.",
+  "@bdFreightEstimate": {
+    "description": "Dökümde navlun satırının altındaki not: navlun platform hizmeti değil, alıcı ile tedarikçinin kendi ayarlayacağı gönderim için tahmin (7 Ara 2026). Web ile aynı metin."
+  },
+  "notifTitle": "Notificaciones",
+  "notifBellUnread": "{count, plural, =1{Notificaciones, 1 sin leer} other{Notificaciones, {count} sin leer}}",
+  "@notifBellUnread": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notifMarkAll": "Marcar todas como leídas",
+  "notifEmpty": "No tiene notificaciones",
+  "notifEmptyBody": "Aquí verá cotizaciones, cambios de estado de pedidos, pagos y la verificación de su empresa.",
+  "notifClose": "Cerrar notificaciones",
+  "notifSupplierWord": "un proveedor",
+  "notifBuyerWord": "un comprador",
+  "notifQuoteReceivedTitle": "Nueva cotización de {who}",
+  "@notifQuoteReceivedTitle": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "notifRfqQuoteTitle": "{who} cotizó su solicitud",
+  "@notifRfqQuoteTitle": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "notifQuoteAcceptedTitle": "{who} aceptó su cotización",
+  "@notifQuoteAcceptedTitle": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "notifQuoteDeclinedTitle": "{who} rechazó su cotización",
+  "@notifQuoteDeclinedTitle": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOrderStatusTitle": "Pedido {number}: {status}",
+  "@notifOrderStatusTitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOrderStatusNoNumber": "Su pedido: {status}",
+  "@notifOrderStatusNoNumber": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOrderUpdated": "Pedido {number} actualizado",
+  "@notifOrderUpdated": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOrderUpdatedPlain": "Su pedido se actualizó",
+  "notifPaymentReported": "Pago reportado: {amount}",
+  "@notifPaymentReported": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifPaymentReportedPlain": "Pago reportado",
+  "notifPaymentConfirmed": "Pago confirmado: {amount}",
+  "@notifPaymentConfirmed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifPaymentConfirmedPlain": "Pago confirmado",
+  "notifVerificationVerified": "Su empresa fue verificada",
+  "notifVerificationRejected": "Verificación rechazada",
+  "notifVerificationPending": "Verificación en revisión",
+  "notifVerificationOther": "Estado de verificación actualizado",
+  "notifUnknownTitle": "Nueva notificación",
+  "notifTotal": "Total {amount}",
+  "@notifTotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "notifRfqRef": "Solicitud: {title}",
+  "@notifRfqRef": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOrderRef": "Pedido {number}",
+  "@notifOrderRef": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "notifNote": "Nota: {note}",
+  "@notifNote": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "notifOpenFailed": "No se pudo marcar como leída. Intente de nuevo.",
+  "orderFlowNeedsYou": "Requieren su acción",
+  "orderFlowOthers": "Otros pedidos",
+  "orderFlowNextSupplier": "{status, select, confirmed{Envíe la proforma para que el comprador pague el anticipo.} proforma_sent{Esperando el pago del comprador.} payment_reported{El comprador reportó un pago: verifíquelo y confírmelo.} payment_confirmed{Pago confirmado. Inicie la producción.} in_production{En producción. Avise cuando esté listo para embarque.} ready_to_ship{Registre el embarque: buque, BL y documento.} shipped{En tránsito. Marque cuando llegue a aduana.} in_customs{En nacionalización. El comprador confirma la recepción.} delivered{Entregado.} cancelled{Pedido cancelado.} other{}}",
+  "@orderFlowNextSupplier": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowSendProforma": "Enviar proforma",
+  "orderFlowConfirmPayment": "Confirmar pago",
+  "orderFlowStartProduction": "Iniciar producción",
+  "orderFlowReadyToShip": "Listo para embarque",
+  "orderFlowMarkShipped": "Registrar embarque",
+  "orderFlowMarkCustoms": "Llegó a aduana",
+  "orderFlowReportMore": "Reportar otro pago",
+  "orderFlowReview": "Calificar al proveedor",
+  "orderFlowCancel": "Cancelar pedido",
+  "orderFlowCancelTitle": "¿Cancelar el pedido {number}?",
+  "@orderFlowCancelTitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowCancelBody": "Solo es posible antes del embarque. La otra parte verá el motivo.",
+  "orderFlowCancelReason": "Motivo (obligatorio)",
+  "orderFlowCancelReasonRequired": "Escriba el motivo de la cancelación.",
+  "orderFlowCancelledNote": "Motivo: {note}",
+  "@orderFlowCancelledNote": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowAdvanceBody": "El pedido pasa a «{status}». La otra parte recibe un aviso.",
+  "@orderFlowAdvanceBody": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowUpdated": "Pedido actualizado.",
+  "orderFlowNote": "Nota (opcional)",
+  "orderFlowDocProforma": "Proforma (PDF o imagen)",
+  "orderFlowDocProof": "Comprobante de pago (opcional)",
+  "orderFlowDocShipping": "BL o documento de embarque (opcional)",
+  "orderFlowDocRequired": "Adjunte la proforma.",
+  "orderFlowShipRequired": "Indique buque y número de BL.",
+  "orderFlowVessel": "Buque",
+  "orderFlowBl": "Número de BL",
+  "orderFlowPick": "Elegir archivo",
+  "orderFlowReplace": "Cambiar",
+  "orderFlowFileHint": "PDF, JPG, PNG o WebP · hasta 25 MB. Las fotos se reducen a 1600 px.",
+  "orderFlowUploading": "Subiendo… {pct}",
+  "@orderFlowUploading": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowRetry": "Reintentar",
+  "orderFlowBalance": "Saldo {amount}",
+  "@orderFlowBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowConfirmPaymentTitle": "¿Confirmar el pago de {amount}?",
+  "@orderFlowConfirmPaymentTitle": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowConfirmPaymentBody": "Confírmelo solo si el dinero ya está en su cuenta.",
+  "orderFlowPaymentConfirmed": "Pago confirmado.",
+  "orderFlowViewProof": "Ver comprobante",
+  "orderFlowDocuments": "Documentos",
+  "orderFlowNoDocuments": "Sin documentos todavía.",
+  "orderFlowDocKind": "{status, select, proforma_sent{Proforma} payment_reported{Comprobante de pago} shipped{Documento de embarque} other{Documento}}",
+  "@orderFlowDocKind": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowOpen": "Abrir",
+  "orderFlowDocOpenFailed": "No se pudo abrir el documento.",
+  "orderFlowRating": "Calificación",
+  "orderFlowRatingRequired": "Elija de 1 a 5 estrellas.",
+  "orderFlowStars": "{n} de 5",
+  "@orderFlowStars": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "orderFlowComment": "Comentario (opcional)",
+  "orderFlowSendReview": "Enviar calificación",
+  "orderFlowReviewed": "Su calificación: {n} de 5",
+  "@orderFlowReviewed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "productSampleRequest": "Solicitar muestra",
+  "productSampleDraft": "Quisiera solicitar una muestra de {product}. ¿Cuál es el costo de la muestra y del envío a Venezuela, y en cuánto tiempo llegaría?",
+  "@productSampleDraft": {
+    "placeholders": {
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFormTitle": "Nueva cotización",
+  "quoteFormSend": "Enviar cotización",
+  "quoteFormSent": "Cotización enviada.",
+  "quoteFormItems": "Productos y líneas",
+  "quoteFormAddLine": "Agregar línea",
+  "quoteFormFreeLine": "Línea libre",
+  "quoteFormRemoveLine": "Quitar línea",
+  "quoteFormUnit": "Unidad",
+  "quoteFormCbm": "m³",
+  "quoteFormNoProducts": "Aún no tiene productos cargados; use líneas libres.",
+  "quoteFormUseTier": "Usar precio de escala {price}",
+  "@quoteFormUseTier": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFormBelowMoq": "Debajo del mínimo ({moq})",
+  "@quoteFormBelowMoq": {
+    "placeholders": {
+      "moq": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFormTerms": "Condiciones",
+  "quoteFormIncoterm": "Incoterm",
+  "quoteFormOrigin": "Puerto de salida",
+  "quoteFormDest": "Puerto de destino",
+  "quoteFormFreight": "Flete marítimo USD",
+  "quoteFormLead": "Producción (días)",
+  "quoteFormValidDays": "Válida por (días)",
+  "quoteFormValidUntil": "hasta el {date}",
+  "@quoteFormValidUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFormPayment": "Forma de pago",
+  "quoteFormPaymentOther": "Escriba la forma de pago",
+  "quoteFormPreset": "{key, select, adv30bl70{30 % de anticipo, 70 % contra copia del BL} adv50{50 % de anticipo, 50 % antes del embarque} adv100{100 % por adelantado} lc{Carta de crédito a la vista} cad{Pago contra documentos (CAD)} other{Otra}}",
+  "@quoteFormPreset": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFormNotes": "Notas para el comprador",
+  "quoteFormLinkRfq": "Solicitud vinculada",
+  "quoteFormNoRfq": "Sin vincular",
+  "quoteFormRfqAsked": "Pidió {qty} · {port}",
+  "@quoteFormRfqAsked": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      },
+      "port": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFormFill": "{pct} de un 40HC",
+  "@quoteFormFill": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFormErrNoItems": "Agregue al menos una línea.",
+  "quoteFormErrLine": "Revise la línea {line}: descripción, cantidad y precio.",
+  "@quoteFormErrLine": {
+    "placeholders": {
+      "line": {
+        "type": "int"
+      }
+    }
+  },
+  "quoteFormErrFreight": "Indique el flete para CFR/CIF.",
+  "quoteFormErrDest": "Elija el puerto de destino.",
+  "quoteFormErrValid": "La validez no puede ser anterior a hoy.",
+  "quoteFormErrLead": "Indique los días de producción.",
+  "quoteFormErrPayment": "Indique la forma de pago.",
+  "quoteFlowFreight": "Flete",
+  "quoteFlowWithdraw": "Retirar cotización",
+  "quoteFlowWithdrawTitle": "¿Retirar la cotización {number}?",
+  "@quoteFlowWithdrawTitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFlowWithdrawBody": "El comprador verá que la retiró. Puede enviar otra después.",
+  "quoteFlowSysWithdrawn": "Cotización {number} retirada",
+  "@quoteFlowSysWithdrawn": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "rfqFlowQuote": "Cotizar",
+  "rfqFlowQuoteAgain": "Enviar otra cotización",
+  "rfqFlowQuoted": "Cotizada",
+  "rfqFlowQuotedHint": "Ya envió una cotización a esta solicitud.",
+  "rfqFlowCardTitle": "Solicitud de cotización",
+  "rfqsEmptyTitle": "No hay solicitudes abiertas",
+  "rfqFormNumberInvalid": "Revise los números: coma para decimales (2,5) y punto para miles (1.000).",
+  "rfqStatus": "{status, select, open{Abierta} awarded{Adjudicada} closed{Cerrada} expired{Vencida} other{{status}}}",
+  "@rfqStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "errAmountOverBalance": "El monto supera el saldo pendiente en más de 10 %.",
+  "errFreightNotAllowed": "Con FOB o EXW el flete lo paga el comprador: no indique flete.",
+  "errReauthNeeded": "Por seguridad, cierre sesión y vuelva a entrar; luego cambie la contraseña.",
+  "navMyProducts": "Mis productos",
+  "supplierStatusActive": "Publicado",
+  "supplierStatusPaused": "Pausado",
+  "supplierStatusDraft": "Borrador",
+  "supplierOpenWebPanel": "Abrir panel web",
+  "supplierWebPanelProducts": "Nuevos productos, fotos y textos se cargan desde el panel web.",
+  "supplierWebPanelCompany": "Los datos de la empresa, el logo y la portada se editan desde el panel web.",
+  "supplierTierQtyInvalid": "Cantidad inválida",
+  "supplierTierPriceInvalid": "Precio inválido",
+  "supplierTierOrderQty": "La cantidad debe ser mayor que la del tramo anterior",
+  "supplierTierOrderPrice": "El precio debe ser menor que el del tramo anterior",
+  "supplierTierFirstMoq": "El primer tramo debe empezar en el pedido mínimo",
+  "supplierTierQtyHint": "Desde ({unit})",
+  "@supplierTierQtyHint": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierTierPriceHint": "USD / unidad",
+  "supplierTierRemove": "Quitar tramo",
+  "supplierMoqLabel": "Pedido mínimo ({unit})",
+  "@supplierMoqLabel": {
+    "placeholders": {
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierMoqInvalid": "Indique una cantidad mayor que 0",
+  "supplierLeadTimeLabel": "Plazo de producción (días)",
+  "supplierLeadTimeInvalid": "Días enteros entre 0 y 365",
+  "supplierTiersTitle": "Precio por cantidad (FOB)",
+  "supplierTiersHint": "Cantidad creciente, precio decreciente. El primer tramo es el pedido mínimo.",
+  "supplierTierQtyCol": "Desde",
+  "supplierTierPriceCol": "FOB USD / unidad",
+  "supplierTierNeedOne": "Agregue al menos un tramo de precio",
+  "supplierTierTooMany": "Máximo {count} tramos",
+  "@supplierTierTooMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "supplierTierAdd": "Agregar tramo",
+  "supplierTierCount": "{count, plural, =0{sin precios} =1{1 tramo} other{{count} tramos}}",
+  "@supplierTierCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "supplierNotSavedKept": "Sus cambios siguen en el formulario.",
+  "supplierSaved": "Guardado",
+  "supplierUnsaved": "Cambios sin guardar",
+  "supplierSaveTerms": "Guardar precios",
+  "supplierDiscardTitle": "¿Descartar los cambios?",
+  "supplierDiscardBody": "Los precios y plazos editados no se guardaron.",
+  "supplierDiscard": "Descartar",
+  "supplierChangedActive": "Producto publicado: ya aparece en el mercado.",
+  "supplierChangedPaused": "Producto pausado: ya no aparece en el mercado.",
+  "supplierChangedDraft": "Producto pasado a borrador.",
+  "supplierEditTerms": "Editar precios y plazos",
+  "supplierActionPause": "Pausar",
+  "supplierActionPublish": "Publicar",
+  "supplierViewInMarket": "Ver en el mercado",
+  "supplierSearchHint": "Buscar por título o código SA",
+  "supplierClearSearch": "Borrar búsqueda",
+  "supplierFilterAll": "Todos",
+  "supplierEmptyTitle": "Todavía no tiene productos",
+  "supplierEmptyBody": "Cargue el primero desde el panel web; aquí podrá publicarlo, pausarlo y ajustar precios.",
+  "supplierEmptyFilter": "Ningún producto coincide con el filtro",
+  "supplierCompanyProfile": "Perfil de empresa",
+  "supplierWarnNoPrice": "Sin precios",
+  "supplierWarnNoPacking": "Sin empaque: sin flete",
+  "supplierWarnMissingLangs": "Falta {langs}",
+  "@supplierWarnMissingLangs": {
+    "placeholders": {
+      "langs": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierChangeStatus": "Estado: {status}. Cambiar",
+  "@supplierChangeStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierColProduct": "Producto",
+  "supplierColStatus": "Estado",
+  "supplierColMoq": "Pedido mín.",
+  "supplierColFob": "FOB (MOQ → mejor)",
+  "supplierColLead": "Plazo",
+  "supplierFobPort": "Puerto de salida",
+  "supplierHsCode": "Código SA",
+  "supplierPacking": "Empaque (ud/caja · m³)",
+  "supplierUpdated": "Actualizado",
+  "supplierOverviewTitle": "Su catálogo",
+  "supplierOverviewBody": "Elija un producto para ajustar pedido mínimo, plazo y precios por cantidad.",
+  "supplierOverviewMissingLangs": "Con traducción pendiente",
+  "supplierOverviewKeys": "Teclado: ↑ ↓ para elegir · clic derecho para más acciones · Esc cierra",
+  "supplierStorefront": "Vitrina del proveedor",
+  "supplierFactExportSince": "Exporta desde",
+  "supplierFactFounded": "Fundada",
+  "supplierFactEmployees": "Empleados",
+  "supplierFactPort": "Puerto principal",
+  "supplierFactProducts": "Productos publicados",
+  "supplierFactLead": "Plazo más corto",
+  "supplierAboutOriginal": "Texto original en {lang}; sin traducción.",
+  "@supplierAboutOriginal": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierContact": "Contactar",
+  "supplierReviewsTitle": "Evaluaciones",
+  "supplierReviewsEmpty": "Solo los compradores con pedido entregado pueden evaluar. Aún no hay evaluaciones.",
+  "supplierProductsTitle": "Productos",
+  "supplierProductsEmpty": "Este proveedor no tiene productos publicados.",
+  "supplierPublicSection": "Datos públicos",
+  "supplierPublicHint": "Se muestran en su vitrina.",
+  "supplierFieldName": "Nombre comercial",
+  "supplierFieldPlace": "Ubicación",
+  "supplierFieldCerts": "Certificados",
+  "supplierFieldWebsite": "Sitio web",
+  "supplierFieldAbout": "Acerca de la empresa",
+  "supplierSeeStorefront": "Ver mi vitrina",
+  "supplierPrivateSection": "Datos fiscales",
+  "supplierPrivateHint": "No es público: solo lo ven usted y el equipo de verificación.",
+  "supplierFieldLegalName": "Razón social",
+  "supplierFieldTaxIdTr": "Número fiscal (VKN)",
+  "supplierFieldTaxIdVe": "RIF",
+  "supplierFieldAddress": "Dirección fiscal",
+  "supplierVerifTitle": "Verificación",
+  "supplierVerifVerified": "Empresa verificada: su vitrina muestra la insignia.",
+  "supplierVerifPending": "Solicitud enviada el {date}. El equipo revisa razón social y número fiscal.",
+  "@supplierVerifPending": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierVerifRejected": "La verificación fue rechazada. Corrija los datos y vuelva a solicitarla.",
+  "supplierVerifNone": "Sin verificar. Los compradores ven la insignia de verificación en su vitrina y productos.",
+  "supplierVerifAdminNote": "Motivo: {note}",
+  "@supplierVerifAdminNote": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "supplierVerifNoteLabel": "Nota para el equipo (opcional)",
+  "supplierVerifNoteHint": "Ej.: registro mercantil adjunto por correo",
+  "supplierVerifRequest": "Solicitar verificación"
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Üretildi: tool/make_icons.sh (web/public/brand/icon.svg). Elle düzenleme. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="768"
+    android:viewportHeight="768">
+    <group android:translateX="128" android:translateY="128">
+        <path android:fillColor="#FFD23F" android:pathData="M112 166H400V346H112L170 256Z" />
+    </group>
+</vector>

@@ -1,0 +1,5 @@
+{
+  "rfqsEmptyTitle": "No open requests",
+  "rfqFormNumberInvalid": "Check the numbers: point for decimals (2.5) and comma for thousands (1,000).",
+  "rfqStatus": "{status, select, open{Open} awarded{Awarded} closed{Closed} expired{Expired} other{{status}}}"
+}

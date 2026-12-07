@@ -1,0 +1,42 @@
+{
+  "authSignInTitle": "Entrar",
+  "authSignInLead": "Para escribir a proveedores, pedir cotizaciones y seguir sus pedidos.",
+  "authEmail": "Correo",
+  "authPassword": "Contraseña",
+  "authPasswordHint": "Mínimo 8 caracteres",
+  "authSignIn": "Entrar",
+  "authNoAccount": "¿No tiene cuenta?",
+  "authCreateAccount": "Crear cuenta",
+  "authHaveAccount": "¿Ya tiene cuenta?",
+  "authSignUpTitle": "Crear cuenta",
+  "authSignUpLead": "Una cuenta por empresa. Después le pedimos los datos de la empresa.",
+  "authAccountType": "Tipo de cuenta",
+  "authBuyerOption": "Comprador — Venezuela",
+  "authBuyerHint": "Importo productos de Turquía",
+  "authSupplierOption": "Proveedor — Türkiye",
+  "authSupplierHint": "Exporto a Venezuela",
+  "authOnboardingTitle": "Complete su registro",
+  "authOnboardingLead": "Estos datos aparecen en sus cotizaciones, pedidos y mensajes.",
+  "authFullName": "Nombre y apellido",
+  "authCompanyName": "Nombre de la empresa",
+  "authState": "Estado",
+  "authProvince": "Provincia (il)",
+  "authCity": "Ciudad",
+  "authPhone": "Teléfono / WhatsApp",
+  "authFinish": "Guardar y continuar",
+  "authRequiredTitle": "Inicie sesión para continuar",
+  "authBrowse": "Seguir viendo el mercado",
+  "authInvalidForm": "Revise el correo y la contraseña (mínimo 6 caracteres).",
+  "authOnboardingInvalid": "Complete nombre y empresa (mínimo 2 caracteres).",
+  "authDemoAccounts": "Cuentas de prueba",
+  "authSignedInAs": "Sesión iniciada como {email}",
+  "@authSignedInAs": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "authMarketToday": "Hoy en el mercado",
+  "authSignUpInvalidForm": "Revise el correo y la contraseña (mínimo 8 caracteres)."
+}

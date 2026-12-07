@@ -1,0 +1,5 @@
+{
+  "errAmountOverBalance": "Tutar kalan bakiyeyi %10'dan fazla aşıyor.",
+  "errFreightNotAllowed": "FOB veya EXW'de navlunu alıcı öder: navlun girmeyin.",
+  "errReauthNeeded": "Güvenlik için çıkış yapıp yeniden giriş yapın, sonra şifreyi değiştirin."
+}

@@ -1,0 +1,5 @@
+{
+  "rfqsEmptyTitle": "Açık talep yok",
+  "rfqFormNumberInvalid": "Sayıları kontrol edin: ondalık için virgül (2,5), binlik için nokta (1.000).",
+  "rfqStatus": "{status, select, open{Açık} awarded{Sonuçlandı} closed{Kapandı} expired{Süresi doldu} other{{status}}}"
+}

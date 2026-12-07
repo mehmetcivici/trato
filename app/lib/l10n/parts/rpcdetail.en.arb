@@ -1,0 +1,5 @@
+{
+  "errAmountOverBalance": "The amount exceeds the outstanding balance by more than 10%.",
+  "errFreightNotAllowed": "With FOB or EXW the buyer pays freight: leave freight empty.",
+  "errReauthNeeded": "For security, sign out and sign in again, then change your password."
+}

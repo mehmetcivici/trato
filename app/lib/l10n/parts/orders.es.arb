@@ -1,0 +1,120 @@
+{
+  "orderFlowNeedsYou": "Requieren su acción",
+  "orderFlowOthers": "Otros pedidos",
+  "orderFlowNextSupplier": "{status, select, confirmed{Envíe la proforma para que el comprador pague el anticipo.} proforma_sent{Esperando el pago del comprador.} payment_reported{El comprador reportó un pago: verifíquelo y confírmelo.} payment_confirmed{Pago confirmado. Inicie la producción.} in_production{En producción. Avise cuando esté listo para embarque.} ready_to_ship{Registre el embarque: buque, BL y documento.} shipped{En tránsito. Marque cuando llegue a aduana.} in_customs{En nacionalización. El comprador confirma la recepción.} delivered{Entregado.} cancelled{Pedido cancelado.} other{}}",
+  "@orderFlowNextSupplier": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowSendProforma": "Enviar proforma",
+  "orderFlowConfirmPayment": "Confirmar pago",
+  "orderFlowStartProduction": "Iniciar producción",
+  "orderFlowReadyToShip": "Listo para embarque",
+  "orderFlowMarkShipped": "Registrar embarque",
+  "orderFlowMarkCustoms": "Llegó a aduana",
+  "orderFlowReportMore": "Reportar otro pago",
+  "orderFlowReview": "Calificar al proveedor",
+  "orderFlowCancel": "Cancelar pedido",
+  "orderFlowCancelTitle": "¿Cancelar el pedido {number}?",
+  "@orderFlowCancelTitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowCancelBody": "Solo es posible antes del embarque. La otra parte verá el motivo.",
+  "orderFlowCancelReason": "Motivo (obligatorio)",
+  "orderFlowCancelReasonRequired": "Escriba el motivo de la cancelación.",
+  "orderFlowCancelledNote": "Motivo: {note}",
+  "@orderFlowCancelledNote": {
+    "placeholders": {
+      "note": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowAdvanceBody": "El pedido pasa a «{status}». La otra parte recibe un aviso.",
+  "@orderFlowAdvanceBody": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowUpdated": "Pedido actualizado.",
+  "orderFlowNote": "Nota (opcional)",
+  "orderFlowDocProforma": "Proforma (PDF o imagen)",
+  "orderFlowDocProof": "Comprobante de pago (opcional)",
+  "orderFlowDocShipping": "BL o documento de embarque (opcional)",
+  "orderFlowDocRequired": "Adjunte la proforma.",
+  "orderFlowShipRequired": "Indique buque y número de BL.",
+  "orderFlowVessel": "Buque",
+  "orderFlowBl": "Número de BL",
+  "orderFlowPick": "Elegir archivo",
+  "orderFlowReplace": "Cambiar",
+  "orderFlowFileHint": "PDF, JPG, PNG o WebP · hasta 25 MB. Las fotos se reducen a 1600 px.",
+  "orderFlowUploading": "Subiendo… {pct}",
+  "@orderFlowUploading": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowRetry": "Reintentar",
+  "orderFlowBalance": "Saldo {amount}",
+  "@orderFlowBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowConfirmPaymentTitle": "¿Confirmar el pago de {amount}?",
+  "@orderFlowConfirmPaymentTitle": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowConfirmPaymentBody": "Confírmelo solo si el dinero ya está en su cuenta.",
+  "orderFlowPaymentConfirmed": "Pago confirmado.",
+  "orderFlowViewProof": "Ver comprobante",
+  "orderFlowDocuments": "Documentos",
+  "orderFlowNoDocuments": "Sin documentos todavía.",
+  "orderFlowDocKind": "{status, select, proforma_sent{Proforma} payment_reported{Comprobante de pago} shipped{Documento de embarque} other{Documento}}",
+  "@orderFlowDocKind": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "orderFlowOpen": "Abrir",
+  "orderFlowDocOpenFailed": "No se pudo abrir el documento.",
+  "orderFlowRating": "Calificación",
+  "orderFlowRatingRequired": "Elija de 1 a 5 estrellas.",
+  "orderFlowStars": "{n} de 5",
+  "@orderFlowStars": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "orderFlowComment": "Comentario (opcional)",
+  "orderFlowSendReview": "Enviar calificación",
+  "orderFlowReviewed": "Su calificación: {n} de 5",
+  "@orderFlowReviewed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  }
+}

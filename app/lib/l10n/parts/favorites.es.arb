@@ -1,0 +1,17 @@
+{
+  "favTitle": "Favoritos",
+  "favAdd": "Guardar en favoritos",
+  "favRemove": "Quitar de favoritos",
+  "favCount": "{count, plural, =1{1 producto guardado} other{{count} productos guardados}}",
+  "@favCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "favEmpty": "Aún no tiene favoritos",
+  "favEmptyBody": "Toque el marcador en un producto para guardarlo aquí y comparar después.",
+  "favGoMarket": "Ir al mercado",
+  "favFailed": "No se pudo actualizar sus favoritos."
+}

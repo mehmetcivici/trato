@@ -1,0 +1,11 @@
+{
+  "productSampleRequest": "Solicitar muestra",
+  "productSampleDraft": "Quisiera solicitar una muestra de {product}. ¿Cuál es el costo de la muestra y del envío a Venezuela, y en cuánto tiempo llegaría?",
+  "@productSampleDraft": {
+    "placeholders": {
+      "product": {
+        "type": "String"
+      }
+    }
+  }
+}

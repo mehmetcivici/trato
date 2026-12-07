@@ -1,0 +1,3 @@
+#include "Generated.xcconfig"
+// Görünen ad + paket kimliği (APP_DISPLAY_NAME, APP_BUNDLE_ID) — tek yer: app/tool/brand.xcconfig
+#include "../../tool/brand.xcconfig"

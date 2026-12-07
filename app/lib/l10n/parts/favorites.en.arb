@@ -1,0 +1,10 @@
+{
+  "favTitle": "Saved products",
+  "favAdd": "Save to favorites",
+  "favRemove": "Remove from favorites",
+  "favCount": "{count, plural, =1{1 saved product} other{{count} saved products}}",
+  "favEmpty": "No saved products yet",
+  "favEmptyBody": "Tap the bookmark on a product to save it here and compare later.",
+  "favGoMarket": "Go to the market",
+  "favFailed": "Could not update your favorites."
+}

@@ -1,0 +1,4918 @@
+{
+  "categories": [
+    {
+      "slug": "alimentos-y-bebidas",
+      "name": {
+        "es": "Alimentos y bebidas",
+        "tr": "Gıda ve içecek",
+        "en": "Food and beverages"
+      },
+      "hs_chapter": "19",
+      "image": "images/categories/alimentos-y-bebidas.jpg",
+      "sort": 1
+    },
+    {
+      "slug": "hogar-y-cocina",
+      "name": {
+        "es": "Hogar y cocina",
+        "tr": "Ev ve mutfak",
+        "en": "Home and kitchen"
+      },
+      "hs_chapter": "73",
+      "image": "images/categories/hogar-y-cocina.jpg",
+      "sort": 2
+    },
+    {
+      "slug": "textil-y-confeccion",
+      "name": {
+        "es": "Textil y confección",
+        "tr": "Tekstil ve konfeksiyon",
+        "en": "Textiles and apparel"
+      },
+      "hs_chapter": "63",
+      "image": "images/categories/textil-y-confeccion.jpg",
+      "sort": 3
+    },
+    {
+      "slug": "construccion-y-ferreteria",
+      "name": {
+        "es": "Construcción y ferretería",
+        "tr": "İnşaat ve hırdavat",
+        "en": "Construction and hardware"
+      },
+      "hs_chapter": "69",
+      "image": "images/categories/construccion-y-ferreteria.jpg",
+      "sort": 4
+    },
+    {
+      "slug": "repuestos-automotrices",
+      "name": {
+        "es": "Repuestos automotrices",
+        "tr": "Otomotiv yedek parça",
+        "en": "Automotive parts"
+      },
+      "hs_chapter": "87",
+      "image": "images/categories/repuestos-automotrices.jpg",
+      "sort": 5
+    },
+    {
+      "slug": "higiene-y-limpieza",
+      "name": {
+        "es": "Higiene y limpieza",
+        "tr": "Hijyen ve temizlik",
+        "en": "Hygiene and cleaning"
+      },
+      "hs_chapter": "48",
+      "image": "images/categories/higiene-y-limpieza.jpg",
+      "sort": 6
+    },
+    {
+      "slug": "electrodomesticos",
+      "name": {
+        "es": "Electrodomésticos",
+        "tr": "Elektrikli ev aletleri",
+        "en": "Home appliances"
+      },
+      "hs_chapter": "85",
+      "image": "images/categories/electrodomesticos.jpg",
+      "sort": 7
+    },
+    {
+      "slug": "maquinaria-y-equipos",
+      "name": {
+        "es": "Maquinaria y equipos",
+        "tr": "Makine ve ekipman",
+        "en": "Machinery and equipment"
+      },
+      "hs_chapter": "84",
+      "image": "images/categories/maquinaria-y-equipos.jpg",
+      "sort": 8
+    },
+    {
+      "slug": "mobiliario",
+      "name": {
+        "es": "Mobiliario",
+        "tr": "Mobilya",
+        "en": "Furniture"
+      },
+      "hs_chapter": "94",
+      "image": "images/categories/mobiliario.jpg",
+      "sort": 9
+    },
+    {
+      "slug": "empaque-y-plasticos",
+      "name": {
+        "es": "Empaque y plásticos",
+        "tr": "Ambalaj ve plastik",
+        "en": "Packaging and plastics"
+      },
+      "hs_chapter": "39",
+      "image": "images/categories/empaque-y-plasticos.jpg",
+      "sort": 10
+    },
+    {
+      "slug": "salud-y-cosmetica",
+      "name": {
+        "es": "Salud y cosmética",
+        "tr": "Sağlık ve kozmetik",
+        "en": "Health and cosmetics"
+      },
+      "hs_chapter": "33",
+      "image": "images/categories/salud-y-cosmetica.jpg",
+      "sort": 11
+    },
+    {
+      "slug": "horeca",
+      "name": {
+        "es": "HORECA y cocina industrial",
+        "tr": "HORECA ve endüstriyel mutfak",
+        "en": "HORECA and commercial kitchen"
+      },
+      "hs_chapter": "73",
+      "image": "images/categories/horeca.jpg",
+      "sort": 12
+    }
+  ],
+  "suppliers": [
+    {
+      "key": "s1",
+      "email": "proveedor@trato.test",
+      "contact_name": "Mustafa Dülük",
+      "name": "Dülükbaba Gıda Sanayi ve Ticaret A.Ş.",
+      "slug": "dulukbaba-gida",
+      "region": "Gaziantep",
+      "city": "Gaziantep",
+      "about": {
+        "es": "Fábrica de pasta seca y molino en Gaziantep. Tiene dos líneas de pasta larga y una de pasta corta con capacidad de 120 toneladas diarias, y una planta aparte de pasta de pimiento en lata. Exporta a Irak, Libia, Colombia y Haití.",
+        "tr": "Gaziantep’te kuru makarna fabrikası ve değirmen. İki uzun makarna ve bir kısa makarna hattı günde 120 ton kapasiteyle çalışıyor; ayrıca teneke biber salçası için ayrı bir tesisi var. Irak, Libya, Kolombiya ve Haiti’ye ihracat yapıyor.",
+        "en": "Dry pasta factory and flour mill in Gaziantep. Two long-pasta lines and one short-pasta line produce 120 tonnes a day, and a separate plant fills pepper paste in tins. Exports to Iraq, Libya, Colombia and Haiti."
+      },
+      "founded_year": 1994,
+      "employees_range": "201-500",
+      "export_since": 2003,
+      "certifications": [
+        "ISO 22000",
+        "BRC",
+        "Halal"
+      ],
+      "main_port": "TRMER",
+      "verification": "verified",
+      "logo": null
+    },
+    {
+      "key": "s2",
+      "email": "erkilet-mobilya@trato.test",
+      "contact_name": "Hasan Erkilet",
+      "name": "Erkilet Mobilya ve Ahşap San. Ltd. Şti.",
+      "slug": "erkilet-mobilya",
+      "region": "Kayseri",
+      "city": "Kayseri",
+      "about": {
+        "es": "Fabricante de muebles de comedor, oficina y dormitorio en Kayseri. Trabaja con haya, MDF melaminizado y espuma de poliuretano, y despacha en cajas desarmadas (flat-pack). Exporta a Irak, Azerbaiyán y Georgia; busca su primer cliente en Venezuela.",
+        "tr": "Kayseri’de yemek odası, ofis ve yatak odası mobilyası üreticisi. Kayın, melaminli MDF ve poliüretan sünger kullanıyor; ürünleri demonte (flat-pack) kolilerle sevk ediyor. Irak, Azerbaycan ve Gürcistan’a ihracat yapıyor; Venezuela’da ilk müşterisini arıyor.",
+        "en": "Furniture maker in Kayseri producing dining, office and bedroom pieces. Uses beech, melamine-faced MDF and polyurethane foam, and ships flat-pack. Exports to Iraq, Azerbaijan and Georgia; looking for its first customer in Venezuela."
+      },
+      "founded_year": 2006,
+      "employees_range": "51-200",
+      "export_since": 2012,
+      "certifications": [
+        "ISO 9001",
+        "TSE"
+      ],
+      "main_port": "TRMER",
+      "verification": "verified",
+      "logo": null
+    },
+    {
+      "key": "s3",
+      "email": "gursu-otomotiv@trato.test",
+      "contact_name": "Emre Aksoy",
+      "name": "Gürsu Otomotiv ve Ev Aletleri San. A.Ş.",
+      "slug": "gursu-otomotiv",
+      "region": "Bursa",
+      "city": "Gürsu",
+      "about": {
+        "es": "Produce pastillas de freno, filtros de aceite, amortiguadores y baterías para vehículos de pasajeros, y una línea de pequeños electrodomésticos a 120 V para Latinoamérica. Cuenta con 5 prensas de fricción y un laboratorio de pruebas de frenado. Exporta a Colombia, Ecuador, Perú y Egipto.",
+        "tr": "Binek araçlar için fren balatası, yağ filtresi, amortisör ve akü; ayrıca Latin Amerika için 120 V küçük ev aleti hattı üretiyor. 5 sürtünme presi ve bir fren test laboratuvarı var. Kolombiya, Ekvador, Peru ve Mısır’a ihracat yapıyor.",
+        "en": "Makes brake pads, oil filters, shock absorbers and batteries for passenger cars, plus a 120 V small-appliance line for Latin America. Has 5 friction presses and a brake test lab. Exports to Colombia, Ecuador, Peru and Egypt."
+      },
+      "founded_year": 1998,
+      "employees_range": "201-500",
+      "export_since": 2005,
+      "certifications": [
+        "IATF 16949",
+        "ISO 9001",
+        "CE"
+      ],
+      "main_port": "TRIST",
+      "verification": "verified",
+      "logo": null
+    },
+    {
+      "key": "s4",
+      "email": "buldan-ev-tekstili@trato.test",
+      "contact_name": "Ayşe Kocabaş",
+      "name": "Buldan Havlu ve Ev Tekstili San. Ltd. Şti.",
+      "slug": "buldan-ev-tekstili",
+      "region": "Denizli",
+      "city": "Buldan",
+      "about": {
+        "es": "Tejeduría y confección de toallas, batas y ropa de cama de algodón en Denizli. 60 telares de rizo y 2 líneas de costura producen unas 40.000 toallas al día. Sirve a cadenas minoristas en Alemania, Reino Unido y Rusia.",
+        "tr": "Denizli’de pamuklu havlu, bornoz ve ev tekstili dokuma ve konfeksiyonu. 60 havlu tezgâhı ve 2 dikim hattı günde yaklaşık 40.000 havlu üretiyor. Almanya, Birleşik Krallık ve Rusya’daki perakende zincirlerine tedarik yapıyor.",
+        "en": "Weaves and sews cotton towels, bathrobes and bed linen in Denizli. 60 terry looms and 2 sewing lines turn out about 40,000 towels a day. Supplies retail chains in Germany, the UK and Russia."
+      },
+      "founded_year": 2001,
+      "employees_range": "201-500",
+      "export_since": 2007,
+      "certifications": [
+        "OEKO-TEX Standard 100",
+        "ISO 9001"
+      ],
+      "main_port": "TRIZM",
+      "verification": "pending",
+      "logo": null
+    },
+    {
+      "key": "s5",
+      "email": "esenyurt-hijyen@trato.test",
+      "contact_name": "Burak Yıldırım",
+      "name": "Esenyurt Hijyen Ürünleri San. ve Tic. A.Ş.",
+      "slug": "esenyurt-hijyen",
+      "region": "İstanbul",
+      "city": "Esenyurt",
+      "about": {
+        "es": "Fabrica pañales, toallitas húmedas, papel higiénico y detergente en polvo, además de champú y crema de manos con marca propia o marca del cliente. Tiene 3 líneas de pañales y 4 de toallitas, con envío semanal de contenedores desde Ambarlı. Exporta a Irak, Libia, Nigeria y Ecuador.",
+        "tr": "Bebek bezi, ıslak mendil, tuvalet kâğıdı ve toz deterjan üretiyor; ayrıca kendi markasıyla ya da müşteri markasıyla şampuan ve el kremi yapıyor. 3 bebek bezi ve 4 ıslak mendil hattı var, Ambarlı’dan haftalık konteyner sevkiyatı yapıyor. Irak, Libya, Nijerya ve Ekvador’a ihracat yapıyor.",
+        "en": "Makes baby diapers, wet wipes, toilet paper and washing powder, plus shampoo and hand cream under its own or the customer’s label. Runs 3 diaper lines and 4 wipes lines and ships containers weekly from Ambarlı. Exports to Iraq, Libya, Nigeria and Ecuador."
+      },
+      "founded_year": 2004,
+      "employees_range": "201-500",
+      "export_since": 2009,
+      "certifications": [
+        "ISO 9001",
+        "ISO 14001",
+        "GMP (ISO 22716)"
+      ],
+      "main_port": "TRIST",
+      "verification": "verified",
+      "logo": null
+    },
+    {
+      "key": "s6",
+      "email": "selcuklu-makina@trato.test",
+      "contact_name": "Kemal Arslan",
+      "name": "Selçuklu Makina ve Ocak San. Ltd. Şti.",
+      "slug": "selcuklu-makina",
+      "region": "Konya",
+      "city": "Selçuklu",
+      "about": {
+        "es": "Taller de fundición y mecanizado en Konya. Fabrica mezcladoras de concreto, molinos de martillos, bombas centrífugas y amasadoras, y cocinas a gas y ventiladores para el hogar. Sus 8 centros de mecanizado CNC permiten producir 400 máquinas al mes. Exporta a Irak, Argelia, Sudán y Bolivia.",
+        "tr": "Konya’da döküm ve talaşlı imalat atölyesi. Beton mikseri, çekiçli değirmen, santrifüj pompa ve hamur yoğurma makinesi; ayrıca ev tipi tüplü ocak ve vantilatör üretiyor. 8 CNC işleme merkeziyle ayda 400 makine çıkarabiliyor. Irak, Cezayir, Sudan ve Bolivya’ya ihracat yapıyor.",
+        "en": "Foundry and machining shop in Konya. Builds concrete mixers, hammer mills, centrifugal pumps and dough mixers, plus gas cookers and fans for households. Eight CNC machining centres give it a capacity of 400 machines a month. Exports to Iraq, Algeria, Sudan and Bolivia."
+      },
+      "founded_year": 1989,
+      "employees_range": "51-200",
+      "export_since": 2000,
+      "certifications": [
+        "CE",
+        "ISO 9001"
+      ],
+      "main_port": "TRMER",
+      "verification": "verified",
+      "logo": null
+    },
+    {
+      "key": "s7",
+      "email": "seferihisar-zeytin@trato.test",
+      "contact_name": "Zeynep Öztürk",
+      "name": "Seferihisar Zeytin ve Sabun San. Ltd. Şti.",
+      "slug": "seferihisar-zeytin",
+      "region": "İzmir",
+      "city": "Seferihisar",
+      "about": {
+        "es": "Envasa aceite de oliva virgen extra de la cosecha del Egeo en latas y botellas, y fabrica jabón de aceite de oliva y de laurel con método de cocción en caldera. Sirve unas 1.800 toneladas de aceite al año. Exporta a Alemania, Estados Unidos y Arabia Saudita.",
+        "tr": "Ege hasadı sızma zeytinyağını teneke ve şişede dolduruyor; ayrıca kazanda pişirme yöntemiyle zeytinyağlı ve defneli sabun üretiyor. Yılda yaklaşık 1.800 ton yağ işliyor. Almanya, ABD ve Suudi Arabistan’a ihracat yapıyor.",
+        "en": "Packs Aegean-harvest extra virgin olive oil in tins and bottles and makes olive oil and laurel soap by the kettle-boiling method. Handles about 1,800 tonnes of oil a year. Exports to Germany, the US and Saudi Arabia."
+      },
+      "founded_year": 2009,
+      "employees_range": "11-50",
+      "export_since": 2014,
+      "certifications": [
+        "ISO 22000",
+        "Organik"
+      ],
+      "main_port": "TRIZM",
+      "verification": "verified",
+      "logo": null
+    },
+    {
+      "key": "s8",
+      "email": "tarsus-paslanmaz@trato.test",
+      "contact_name": "Murat Çetin",
+      "name": "Tarsus Paslanmaz ve Armatür San. Ltd. Şti.",
+      "slug": "tarsus-paslanmaz",
+      "region": "Mersin",
+      "city": "Tarsus",
+      "about": {
+        "es": "Produce utensilios de acero inoxidable 304 para cocina profesional (gastronorm, ollas, chafing dish, mesas de trabajo) y grifería de latón para baño. Opera 2 prensas hidráulicas de 400 t y una línea de pulido. Está a 35 km del puerto de Mersin y exporta a Irak, Libia, Panamá y República Dominicana.",
+        "tr": "Profesyonel mutfak için 304 paslanmaz çelik ekipman (gastronorm, tencere, chafing dish, çalışma tezgâhı) ve banyo için pirinç armatür üretiyor. 400 tonluk 2 hidrolik pres ve bir cilalama hattı işletiyor. Mersin Limanı’na 35 km uzaklıkta; Irak, Libya, Panama ve Dominik Cumhuriyeti’ne ihracat yapıyor.",
+        "en": "Makes 304 stainless steel equipment for professional kitchens (gastronorm pans, pots, chafing dishes, work tables) and brass bathroom taps. Runs 2 hydraulic presses of 400 t and a polishing line. Sits 35 km from the port of Mersin and exports to Iraq, Libya, Panama and the Dominican Republic."
+      },
+      "founded_year": 1996,
+      "employees_range": "51-200",
+      "export_since": 2004,
+      "certifications": [
+        "ISO 9001",
+        "CE",
+        "LFGB"
+      ],
+      "main_port": "TRMER",
+      "verification": "verified",
+      "logo": null
+    },
+    {
+      "key": "s9",
+      "email": "tavsanli-seramik@trato.test",
+      "contact_name": "Fatma Gündoğdu",
+      "name": "Tavşanlı Seramik ve Porselen San. A.Ş.",
+      "slug": "tavsanli-seramik",
+      "region": "Kütahya",
+      "city": "Merkez",
+      "about": {
+        "es": "Fábrica de porcelanato, azulejo de pared y vajilla de porcelana en Kütahya. Dos hornos de rodillos producen 18.000 m² de baldosa por día, y una línea aparte prensa vajilla. Despacha por tren y camión a İzmir (Alsancak) y exporta a Irak, Israel y Rumania.",
+        "tr": "Kütahya’da porselen karo, duvar çinisi ve porselen sofra takımı fabrikası. İki rulolu fırın günde 18.000 m² karo üretiyor, ayrı bir hatta sofra takımı basılıyor. Sevkiyatı tren ve kamyonla İzmir’e (Alsancak) yapıyor; Irak, İsrail ve Romanya’ya ihracat yapıyor.",
+        "en": "Porcelain tile, wall tile and porcelain tableware factory in Kütahya. Two roller kilns turn out 18,000 m² of tile a day, and a separate line presses tableware. Ships by rail and truck to İzmir (Alsancak) and exports to Iraq, Israel and Romania."
+      },
+      "founded_year": 1991,
+      "employees_range": "201-500",
+      "export_since": 2002,
+      "certifications": [
+        "ISO 9001",
+        "TSE"
+      ],
+      "main_port": "TRIZM",
+      "verification": "pending",
+      "logo": null
+    },
+    {
+      "key": "s10",
+      "email": "ceyhan-plastik@trato.test",
+      "contact_name": "Orhan Kılıç",
+      "name": "Ceyhan Plastik Ambalaj ve Ev Gereçleri San. Ltd. Şti.",
+      "slug": "ceyhan-plastik",
+      "region": "Adana",
+      "city": "Ceyhan",
+      "about": {
+        "es": "Inyección y extrusión de plástico en Adana: recipientes y cubos para el hogar, cajas apilables, película estirable, bolsas de polietileno y preformas PET. Tiene 22 inyectoras y 6 extrusoras; compra el termo de acero inoxidable a un taller aliado y lo ensambla con tapa propia. Exporta a Siria, Irak y Kenia.",
+        "tr": "Adana’da plastik enjeksiyon ve ekstrüzyon: ev tipi kap ve kovalar, istiflenebilir kasalar, streç film, polietilen poşet ve PET preform. 22 enjeksiyon ve 6 ekstrüzyon makinesi var; çelik termosun gövdesini ortak bir atölyeden alıp kendi kapağıyla birleştiriyor. Suriye, Irak ve Kenya’ya ihracat yapıyor.",
+        "en": "Plastic injection and extrusion in Adana: household containers and buckets, stackable crates, stretch film, polyethylene bags and PET preforms. Has 22 injection and 6 extrusion machines; sources the stainless steel flask body from a partner shop and assembles it with its own lid. Exports to Syria, Iraq and Kenya."
+      },
+      "founded_year": 2012,
+      "employees_range": "11-50",
+      "export_since": 2016,
+      "certifications": [],
+      "main_port": "TRMER",
+      "verification": "none",
+      "logo": null
+    }
+  ],
+  "products": [
+    {
+      "supplier": "s1",
+      "category": "alimentos-y-bebidas",
+      "slug": "espagueti-500g",
+      "title": {
+        "es": "Espagueti de sémola de trigo duro 500 g",
+        "tr": "Durum irmiği spagetti makarna 500 g",
+        "en": "Durum wheat semolina spaghetti 500 g"
+      },
+      "description": {
+        "es": "Espagueti de sémola de trigo duro, cocción de 9 minutos, en bolsa de polipropileno de 500 g. Caja de 20 bolsas, impresión de la marca del cliente a partir de 1 contenedor 20 pies.",
+        "tr": "Durum buğdayı irmiğinden spagetti, pişme süresi 9 dakika, 500 g polipropilen pakette. Koli 20 paket; müşteri markalı baskı 1 adet 20 ft konteynerden itibaren yapılır.",
+        "en": "Spaghetti from durum wheat semolina, 9-minute cooking time, in 500 g polypropylene bags. 20 bags per carton; customer-label printing from one 20 ft container."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Ingredientes",
+            "tr": "İçindekiler",
+            "en": "Ingredients"
+          },
+          "v": "Durum 100 %"
+        },
+        {
+          "k": {
+            "es": "Peso neto",
+            "tr": "Net ağırlık",
+            "en": "Net weight"
+          },
+          "v": "500 g"
+        },
+        {
+          "k": {
+            "es": "Cocción",
+            "tr": "Pişme süresi",
+            "en": "Cooking time"
+          },
+          "v": "9 min"
+        },
+        {
+          "k": {
+            "es": "Vida útil (meses)",
+            "tr": "Raf ömrü (ay)",
+            "en": "Shelf life (months)"
+          },
+          "v": "24"
+        },
+        {
+          "k": {
+            "es": "Proteína",
+            "tr": "Protein",
+            "en": "Protein"
+          },
+          "v": "≥ 12 %"
+        }
+      ],
+      "hs_code": "190219",
+      "unit": "pcs",
+      "moq": 4800,
+      "fob_port": "TRMER",
+      "lead_time_days": 21,
+      "units_per_carton": 20,
+      "carton_cbm": 0.022,
+      "carton_kg": 10.5,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 4800,
+          "unit_price_usd": 0.58
+        },
+        {
+          "min_qty": 24000,
+          "unit_price_usd": 0.54
+        },
+        {
+          "min_qty": 96000,
+          "unit_price_usd": 0.5
+        }
+      ],
+      "images": [
+        "images/products/espagueti-500g-1.jpg",
+        "images/products/espagueti-500g-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s1",
+      "category": "alimentos-y-bebidas",
+      "slug": "harina-de-trigo-50kg",
+      "title": {
+        "es": "Harina de trigo panadera tipo 550, saco de 50 kg",
+        "tr": "Ekmeklik buğday unu tip 550, 50 kg çuval",
+        "en": "Bread wheat flour type 550, 50 kg sack"
+      },
+      "description": {
+        "es": "Harina de trigo para pan y masas, ceniza máx. 0,55 %, gluten húmedo mín. 28 %. Saco de polipropileno tejido de 50 kg, palet de 40 sacos.",
+        "tr": "Ekmek ve hamur işi için buğday unu; kül en fazla %0,55, yaş gluten en az %28. 50 kg dokuma polipropilen çuval, palet başına 40 çuval.",
+        "en": "Wheat flour for bread and dough, ash max. 0.55 %, wet gluten min. 28 %. 50 kg woven polypropylene sack, 40 sacks per pallet."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Ceniza",
+            "tr": "Kül",
+            "en": "Ash"
+          },
+          "v": "≤ 0,55 %"
+        },
+        {
+          "k": {
+            "es": "Gluten húmedo",
+            "tr": "Yaş gluten",
+            "en": "Wet gluten"
+          },
+          "v": "≥ 28 %"
+        },
+        {
+          "k": {
+            "es": "Humedad",
+            "tr": "Nem",
+            "en": "Moisture"
+          },
+          "v": "≤ 14,5 %"
+        },
+        {
+          "k": {
+            "es": "Peso neto",
+            "tr": "Net ağırlık",
+            "en": "Net weight"
+          },
+          "v": "50 kg"
+        },
+        {
+          "k": {
+            "es": "Sacos por contenedor 20 pies",
+            "tr": "20 ft konteynerde çuval",
+            "en": "Sacks per 20 ft container"
+          },
+          "v": "500"
+        }
+      ],
+      "hs_code": "110100",
+      "unit": "pcs",
+      "moq": 200,
+      "fob_port": "TRMER",
+      "lead_time_days": 14,
+      "units_per_carton": 1,
+      "carton_cbm": 0.065,
+      "carton_kg": 50.2,
+      "sample_available": false,
+      "price_tiers": [
+        {
+          "min_qty": 200,
+          "unit_price_usd": 19.5
+        },
+        {
+          "min_qty": 1000,
+          "unit_price_usd": 18.8
+        },
+        {
+          "min_qty": 5000,
+          "unit_price_usd": 18.2
+        }
+      ],
+      "images": [
+        "images/products/harina-de-trigo-50kg-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s1",
+      "category": "alimentos-y-bebidas",
+      "slug": "pasta-de-pimiento-4500g",
+      "title": {
+        "es": "Pasta de pimiento rojo (biber salçası) lata 4,5 kg",
+        "tr": "Kırmızı biber salçası teneke 4,5 kg",
+        "en": "Red pepper paste (biber salçası) 4.5 kg tin"
+      },
+      "description": {
+        "es": "Pasta de pimiento rojo dulce, 18 % de sólidos, sin conservantes. Lata de hojalata de 4,5 kg con tapa abre-fácil; caja de 4 latas.",
+        "tr": "Tatlı kırmızı biberden salça, %18 kuru madde, koruyucusuz. Kolay açılır kapaklı 4,5 kg teneke; koli 4 teneke.",
+        "en": "Sweet red pepper paste, 18 % dry matter, no preservatives. 4.5 kg tinplate can with easy-open lid; 4 cans per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Materia seca",
+            "tr": "Kuru madde",
+            "en": "Dry matter"
+          },
+          "v": "18 %"
+        },
+        {
+          "k": {
+            "es": "Peso neto",
+            "tr": "Net ağırlık",
+            "en": "Net weight"
+          },
+          "v": "4,5 kg"
+        },
+        {
+          "k": {
+            "es": "Envase",
+            "tr": "Ambalaj",
+            "en": "Packaging"
+          },
+          "v": "Hojalata / Teneke / Tinplate"
+        },
+        {
+          "k": {
+            "es": "Vida útil (meses)",
+            "tr": "Raf ömrü (ay)",
+            "en": "Shelf life (months)"
+          },
+          "v": "24"
+        },
+        {
+          "k": {
+            "es": "pH",
+            "tr": "pH",
+            "en": "pH"
+          },
+          "v": "4,2 – 4,6"
+        }
+      ],
+      "hs_code": "200599",
+      "unit": "pcs",
+      "moq": 480,
+      "fob_port": "TRMER",
+      "lead_time_days": 25,
+      "units_per_carton": 4,
+      "carton_cbm": 0.021,
+      "carton_kg": 18.6,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 480,
+          "unit_price_usd": 9.4
+        },
+        {
+          "min_qty": 2400,
+          "unit_price_usd": 8.9
+        },
+        {
+          "min_qty": 9600,
+          "unit_price_usd": 8.5
+        }
+      ],
+      "images": [
+        "images/products/pasta-de-pimiento-4500g-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s7",
+      "category": "alimentos-y-bebidas",
+      "slug": "aceite-de-oliva-5l",
+      "title": {
+        "es": "Aceite de oliva virgen extra 5 L en lata",
+        "tr": "Naturel sızma zeytinyağı 5 L teneke",
+        "en": "Extra virgin olive oil 5 L tin"
+      },
+      "description": {
+        "es": "Aceite de oliva virgen extra de la cosecha del Egeo, acidez máxima 0,8 %. Lata de hojalata de 5 L, caja de 4 latas; análisis de acidez y peróxidos por lote.",
+        "tr": "Ege hasadı naturel sızma zeytinyağı, asitlik en fazla %0,8. 5 L teneke, koli 4 adet; her partide asitlik ve peroksit analizi verilir.",
+        "en": "Extra virgin olive oil from the Aegean harvest, acidity max. 0.8 %. 5 L tinplate can, 4 cans per carton; acidity and peroxide analysis supplied per batch."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Acidez",
+            "tr": "Asitlik",
+            "en": "Acidity"
+          },
+          "v": "≤ 0,8 %"
+        },
+        {
+          "k": {
+            "es": "Volumen",
+            "tr": "Hacim",
+            "en": "Volume"
+          },
+          "v": "5 L"
+        },
+        {
+          "k": {
+            "es": "Peróxidos",
+            "tr": "Peroksit",
+            "en": "Peroxides"
+          },
+          "v": "≤ 20 meq O₂/kg"
+        },
+        {
+          "k": {
+            "es": "Vida útil (meses)",
+            "tr": "Raf ömrü (ay)",
+            "en": "Shelf life (months)"
+          },
+          "v": "18"
+        },
+        {
+          "k": {
+            "es": "Cosecha",
+            "tr": "Hasat",
+            "en": "Harvest"
+          },
+          "v": "2025/26"
+        }
+      ],
+      "hs_code": "150920",
+      "unit": "pcs",
+      "moq": 240,
+      "fob_port": "TRIZM",
+      "lead_time_days": 20,
+      "units_per_carton": 4,
+      "carton_cbm": 0.03,
+      "carton_kg": 19.5,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 240,
+          "unit_price_usd": 28.5
+        },
+        {
+          "min_qty": 1200,
+          "unit_price_usd": 27
+        },
+        {
+          "min_qty": 4800,
+          "unit_price_usd": 25.8
+        }
+      ],
+      "images": [
+        "images/products/aceite-de-oliva-5l-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s10",
+      "category": "hogar-y-cocina",
+      "slug": "termo-acero-1l",
+      "title": {
+        "es": "Termo de acero inoxidable de doble pared 1 L",
+        "tr": "Çift cidarlı paslanmaz çelik termos 1 L",
+        "en": "Double-wall stainless steel vacuum flask 1 L"
+      },
+      "description": {
+        "es": "Termo de acero inoxidable 304 de doble pared al vacío, 1 L. Mantiene el líquido caliente 12 horas y frío 24 horas; tapa-vaso de polipropileno. Caja de 12 unidades.",
+        "tr": "304 paslanmaz çelik, vakumlu çift cidarlı termos, 1 L. İçeceği 12 saat sıcak, 24 saat soğuk tutar; polipropilen kapak-bardak. Koli 12 adet.",
+        "en": "304 stainless steel vacuum double-wall flask, 1 L. Keeps drinks hot for 12 hours and cold for 24 hours; polypropylene cup lid. 12 pieces per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Capacidad",
+            "tr": "Kapasite",
+            "en": "Capacity"
+          },
+          "v": "1 L"
+        },
+        {
+          "k": {
+            "es": "Material",
+            "tr": "Malzeme",
+            "en": "Material"
+          },
+          "v": "AISI 304"
+        },
+        {
+          "k": {
+            "es": "Altura",
+            "tr": "Yükseklik",
+            "en": "Height"
+          },
+          "v": "31 cm"
+        },
+        {
+          "k": {
+            "es": "Peso",
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "v": "0,62 kg"
+        },
+        {
+          "k": {
+            "es": "Contacto con alimentos",
+            "tr": "Gıda teması",
+            "en": "Food contact"
+          },
+          "v": "LFGB / FDA"
+        }
+      ],
+      "hs_code": "961700",
+      "unit": "pcs",
+      "moq": 600,
+      "fob_port": "TRMER",
+      "lead_time_days": 30,
+      "units_per_carton": 12,
+      "carton_cbm": 0.045,
+      "carton_kg": 9,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 600,
+          "unit_price_usd": 4.6
+        },
+        {
+          "min_qty": 3000,
+          "unit_price_usd": 4.3
+        },
+        {
+          "min_qty": 12000,
+          "unit_price_usd": 4
+        }
+      ],
+      "images": [
+        "images/products/termo-acero-1l-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s9",
+      "category": "hogar-y-cocina",
+      "slug": "vajilla-porcelana-24p",
+      "title": {
+        "es": "Vajilla de porcelana blanca de 24 piezas",
+        "tr": "24 parça beyaz porselen yemek takımı",
+        "en": "24-piece white porcelain dinner set"
+      },
+      "description": {
+        "es": "Vajilla de porcelana blanca para 6 personas: 6 platos llanos, 6 hondos, 6 de postre y 6 tazones. Apta para lavavajillas y microondas. Cada set va en caja de cartón individual; 2 sets por caja master.",
+        "tr": "6 kişilik beyaz porselen takım: 6 yemek tabağı, 6 çukur tabak, 6 tatlı tabağı ve 6 kase. Bulaşık ve mikrodalga makinesine uygun. Her takım ayrı kutuda; master kolide 2 takım.",
+        "en": "White porcelain set for 6 people: 6 dinner plates, 6 soup plates, 6 dessert plates and 6 bowls. Dishwasher and microwave safe. Each set in its own carton; 2 sets per master carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Piezas",
+            "tr": "Parça",
+            "en": "Pieces"
+          },
+          "v": "24"
+        },
+        {
+          "k": {
+            "es": "Espesor del plato",
+            "tr": "Tabak kalınlığı",
+            "en": "Plate thickness"
+          },
+          "v": "3,2 mm"
+        },
+        {
+          "k": {
+            "es": "Plato llano",
+            "tr": "Yemek tabağı çapı",
+            "en": "Dinner plate"
+          },
+          "v": "Ø 26 cm"
+        },
+        {
+          "k": {
+            "es": "Cocción",
+            "tr": "Pişirme",
+            "en": "Firing"
+          },
+          "v": "1.280 °C"
+        },
+        {
+          "k": {
+            "es": "Peso por set",
+            "tr": "Takım ağırlığı",
+            "en": "Weight per set"
+          },
+          "v": "8,2 kg"
+        }
+      ],
+      "hs_code": "691110",
+      "unit": "set",
+      "moq": 200,
+      "fob_port": "TRIZM",
+      "lead_time_days": 35,
+      "units_per_carton": 2,
+      "carton_cbm": 0.06,
+      "carton_kg": 17,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 200,
+          "unit_price_usd": 23.5
+        },
+        {
+          "min_qty": 1000,
+          "unit_price_usd": 22
+        },
+        {
+          "min_qty": 4000,
+          "unit_price_usd": 20.8
+        }
+      ],
+      "images": [
+        "images/products/vajilla-porcelana-24p-1.jpg",
+        "images/products/vajilla-porcelana-24p-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s10",
+      "category": "hogar-y-cocina",
+      "slug": "recipientes-plasticos-set",
+      "title": {
+        "es": "Set de 3 recipientes redondos de PP con tapa (0,5 / 1 / 2 L)",
+        "tr": "3’lü kapaklı yuvarlak PP saklama kabı seti (0,5 / 1 / 2 L)",
+        "en": "Set of 3 round PP food containers with lids (0.5 / 1 / 2 L)"
+      },
+      "description": {
+        "es": "Recipientes transparentes de polipropileno con tapa a presión de color, apilables y aptos para microondas, congelador y lavavajillas. Libres de BPA. Tapas en naranja, azul, rojo o verde; 24 sets por caja.",
+        "tr": "Renkli geçme kapaklı şeffaf polipropilen kaplar; istiflenir, mikrodalga, dondurucu ve bulaşık makinesine uygundur. BPA içermez. Turuncu, mavi, kırmızı ya da yeşil kapak; kolide 24 set.",
+        "en": "Clear polypropylene containers with coloured snap-on lids, stackable and microwave, freezer and dishwasher safe. BPA free. Lids in orange, blue, red or green; 24 sets per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Capacidades",
+            "tr": "Hacimler",
+            "en": "Capacities"
+          },
+          "v": "0,5 / 1 / 2 L"
+        },
+        {
+          "k": {
+            "es": "Material",
+            "tr": "Malzeme",
+            "en": "Material"
+          },
+          "v": "PP"
+        },
+        {
+          "k": {
+            "es": "Libre de BPA",
+            "tr": "BPA içermez",
+            "en": "BPA free"
+          },
+          "v": "Sí / Evet / Yes"
+        },
+        {
+          "k": {
+            "es": "Sets por caja",
+            "tr": "Koli başına set",
+            "en": "Sets per carton"
+          },
+          "v": "24"
+        }
+      ],
+      "hs_code": "392410",
+      "unit": "set",
+      "moq": 1200,
+      "fob_port": "TRMER",
+      "lead_time_days": 20,
+      "units_per_carton": 24,
+      "carton_cbm": 0.09,
+      "carton_kg": 6.5,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 1200,
+          "unit_price_usd": 1.95
+        },
+        {
+          "min_qty": 6000,
+          "unit_price_usd": 1.8
+        },
+        {
+          "min_qty": 24000,
+          "unit_price_usd": 1.65
+        }
+      ],
+      "images": [
+        "images/products/recipientes-plasticos-set-1.jpg",
+        "images/products/recipientes-plasticos-set-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s10",
+      "category": "hogar-y-cocina",
+      "slug": "pinzas-ropa-plasticas",
+      "title": {
+        "es": "Pinzas plásticas para ropa con resorte metálico, paquete de 24",
+        "tr": "Metal yaylı plastik mandal, 24’lü paket",
+        "en": "Plastic clothes pegs with metal spring, pack of 24"
+      },
+      "description": {
+        "es": "Pinzas de polipropileno con resorte de acero galvanizado, en cuatro colores surtidos (amarillo, verde, azul y rojo). Paquete de 24 en bolsa con cartón colgante; 48 paquetes por caja. Se puede imprimir la marca del cliente en el cartón.",
+        "tr": "Galvaniz çelik yaylı polipropilen mandal; sarı, yeşil, mavi ve kırmızı karışık renk. 24’lü paket, askı kartonlu poşette; kolide 48 paket. Askı kartonuna müşteri markası basılabilir.",
+        "en": "Polypropylene pegs with a galvanised steel spring in four mixed colours (yellow, green, blue and red). Pack of 24 in a bag with hanging card; 48 packs per carton. The customer’s brand can be printed on the card."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Largo",
+            "tr": "Uzunluk",
+            "en": "Length"
+          },
+          "v": "7,5 cm"
+        },
+        {
+          "k": {
+            "es": "Pinzas por paquete",
+            "tr": "Paketteki adet",
+            "en": "Pegs per pack"
+          },
+          "v": "24"
+        },
+        {
+          "k": {
+            "es": "Resina",
+            "tr": "Hammadde",
+            "en": "Resin"
+          },
+          "v": "PP"
+        },
+        {
+          "k": {
+            "es": "Resorte",
+            "tr": "Yay",
+            "en": "Spring"
+          },
+          "v": "Ø 1,4 mm, Zn"
+        },
+        {
+          "k": {
+            "es": "Paquetes por caja",
+            "tr": "Koli başına paket",
+            "en": "Packs per carton"
+          },
+          "v": "48"
+        }
+      ],
+      "hs_code": "392490",
+      "unit": "pcs",
+      "moq": 4800,
+      "fob_port": "TRMER",
+      "lead_time_days": 20,
+      "units_per_carton": 48,
+      "carton_cbm": 0.045,
+      "carton_kg": 9.6,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 4800,
+          "unit_price_usd": 0.62
+        },
+        {
+          "min_qty": 24000,
+          "unit_price_usd": 0.57
+        },
+        {
+          "min_qty": 96000,
+          "unit_price_usd": 0.52
+        }
+      ],
+      "images": [
+        "images/products/pinzas-ropa-plasticas-1.jpg",
+        "images/products/pinzas-ropa-plasticas-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s4",
+      "category": "textil-y-confeccion",
+      "slug": "toalla-algodon-70x140",
+      "title": {
+        "es": "Toalla de baño 100 % algodón 70 × 140 cm, 500 g/m²",
+        "tr": "%100 pamuk banyo havlusu 70 × 140 cm, 500 g/m²",
+        "en": "100 % cotton bath towel 70 × 140 cm, 500 g/m²"
+      },
+      "description": {
+        "es": "Toalla de rizo de algodón hilado en anillo, 500 g/m², bordes con dobladillo doble. Colores blanco, beige y gris; bordado de logo a partir de 3.000 piezas. Fardo de 50 unidades.",
+        "tr": "Ring iplikli pamuktan havlu, 500 g/m², çift dikişli kenar. Beyaz, bej ve gri; logo nakışı 3.000 adetten itibaren. Balya 50 adet.",
+        "en": "Terry towel from ring-spun cotton, 500 g/m², double-stitched hem. White, beige and grey; logo embroidery from 3,000 pieces. Bale of 50."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Medidas",
+            "tr": "Ölçü",
+            "en": "Size"
+          },
+          "v": "70 × 140 cm"
+        },
+        {
+          "k": {
+            "es": "Gramaje",
+            "tr": "Gramaj",
+            "en": "Weight"
+          },
+          "v": "500 g/m²"
+        },
+        {
+          "k": {
+            "es": "Composición",
+            "tr": "Bileşim",
+            "en": "Composition"
+          },
+          "v": "CO 100 %"
+        },
+        {
+          "k": {
+            "es": "Peso por pieza",
+            "tr": "Adet ağırlığı",
+            "en": "Weight per piece"
+          },
+          "v": "0,48 kg"
+        },
+        {
+          "k": {
+            "es": "Certificado",
+            "tr": "Sertifika",
+            "en": "Certificate"
+          },
+          "v": "OEKO-TEX 100"
+        }
+      ],
+      "hs_code": "630260",
+      "unit": "pcs",
+      "moq": 1000,
+      "fob_port": "TRIZM",
+      "lead_time_days": 30,
+      "units_per_carton": 50,
+      "carton_cbm": 0.08,
+      "carton_kg": 24.5,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 1000,
+          "unit_price_usd": 4.1
+        },
+        {
+          "min_qty": 5000,
+          "unit_price_usd": 3.8
+        },
+        {
+          "min_qty": 20000,
+          "unit_price_usd": 3.5
+        }
+      ],
+      "images": [
+        "images/products/toalla-algodon-70x140-1.jpg",
+        "images/products/toalla-algodon-70x140-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s4",
+      "category": "textil-y-confeccion",
+      "slug": "almohada-microfibra-50x70",
+      "title": {
+        "es": "Almohada de microfibra 50 × 70 cm con funda de algodón",
+        "tr": "Pamuk kılıflı mikrofiber yastık 50 × 70 cm",
+        "en": "Microfibre pillow 50 × 70 cm with cotton cover"
+      },
+      "description": {
+        "es": "Relleno de 750 g de fibra hueca siliconada y funda de percal 100 % algodón con vivo. Lavable a 40 °C. Para hoteles y tiendas de hogar; se envía comprimida al vacío, 2 por bolsa, para reducir el volumen de carga.",
+        "tr": "750 g silikonlu boşluklu elyaf dolgu, biyeli %100 pamuk perkal kılıf. 40 °C’de yıkanabilir. Otel ve ev tekstili mağazaları için; navlun hacmini azaltmak üzere ikişerli vakumlu poşette gönderilir.",
+        "en": "Filled with 750 g of hollow siliconised fibre in a 100 % cotton percale cover with piping. Washable at 40 °C. For hotels and home stores; vacuum-packed two per bag to cut shipping volume."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Medidas",
+            "tr": "Ölçü",
+            "en": "Size"
+          },
+          "v": "50 × 70 cm"
+        },
+        {
+          "k": {
+            "es": "Relleno",
+            "tr": "Dolgu",
+            "en": "Filling"
+          },
+          "v": "750 g"
+        },
+        {
+          "k": {
+            "es": "Funda",
+            "tr": "Kılıf",
+            "en": "Cover"
+          },
+          "v": "100 % CO, T144"
+        },
+        {
+          "k": {
+            "es": "Lavado",
+            "tr": "Yıkama",
+            "en": "Washing"
+          },
+          "v": "40 °C"
+        },
+        {
+          "k": {
+            "es": "Unidades por caja",
+            "tr": "Koli başına adet",
+            "en": "Units per carton"
+          },
+          "v": "24"
+        }
+      ],
+      "hs_code": "940490",
+      "unit": "pcs",
+      "moq": 600,
+      "fob_port": "TRIZM",
+      "lead_time_days": 30,
+      "units_per_carton": 24,
+      "carton_cbm": 0.12,
+      "carton_kg": 19.5,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 600,
+          "unit_price_usd": 5.6
+        },
+        {
+          "min_qty": 3000,
+          "unit_price_usd": 5.2
+        },
+        {
+          "min_qty": 12000,
+          "unit_price_usd": 4.8
+        }
+      ],
+      "images": [
+        "images/products/almohada-microfibra-50x70-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s4",
+      "category": "textil-y-confeccion",
+      "slug": "toalla-peshtemal-algodon",
+      "title": {
+        "es": "Toalla peshtemal de algodón 100 × 180 cm, tejido panal",
+        "tr": "Pamuklu peştemal 100 × 180 cm, petek dokuma",
+        "en": "Cotton peshtemal towel 100 × 180 cm, honeycomb weave"
+      },
+      "description": {
+        "es": "Toalla turca plana tejida en telar en Buldan, 100 % algodón, con flecos anudados a mano. Liviana y de secado rápido; sirve para playa, baño, spa y hotel. Disponible en 8 colores con franjas blancas; etiqueta del cliente sin costo desde 1.000 piezas.",
+        "tr": "Buldan’da tezgâhta dokunan %100 pamuk peştemal, saçakları elde bağlanır. Hafiftir, çabuk kurur; plaj, banyo, spa ve otel için uygundur. Beyaz çizgili 8 renk; 1.000 adetten itibaren müşteri etiketi ücretsiz.",
+        "en": "Flat Turkish towel woven on looms in Buldan, 100 % cotton, with hand-knotted fringes. Light and quick-drying for beach, bath, spa and hotel use. Available in 8 colours with white stripes; customer label free of charge from 1,000 pieces."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Medidas",
+            "tr": "Ölçü",
+            "en": "Size"
+          },
+          "v": "100 × 180 cm"
+        },
+        {
+          "k": {
+            "es": "Peso por pieza",
+            "tr": "Adet ağırlığı",
+            "en": "Weight per piece"
+          },
+          "v": "320 g"
+        },
+        {
+          "k": {
+            "es": "Composición",
+            "tr": "Bileşim",
+            "en": "Composition"
+          },
+          "v": "100 % CO"
+        },
+        {
+          "k": {
+            "es": "Colores",
+            "tr": "Renkler",
+            "en": "Colours"
+          },
+          "v": "8"
+        },
+        {
+          "k": {
+            "es": "Piezas por fardo",
+            "tr": "Balya başına adet",
+            "en": "Pieces per bale"
+          },
+          "v": "50"
+        }
+      ],
+      "hs_code": "630291",
+      "unit": "pcs",
+      "moq": 500,
+      "fob_port": "TRIZM",
+      "lead_time_days": 30,
+      "units_per_carton": 50,
+      "carton_cbm": 0.09,
+      "carton_kg": 17,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 500,
+          "unit_price_usd": 4.9
+        },
+        {
+          "min_qty": 2500,
+          "unit_price_usd": 4.5
+        },
+        {
+          "min_qty": 10000,
+          "unit_price_usd": 4.1
+        }
+      ],
+      "images": [
+        "images/products/toalla-peshtemal-algodon-1.jpg",
+        "images/products/toalla-peshtemal-algodon-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s4",
+      "category": "textil-y-confeccion",
+      "slug": "camiseta-algodon-basica",
+      "title": {
+        "es": "Camiseta básica de algodón 160 g/m², cuello redondo",
+        "tr": "Basic pamuklu tişört 160 g/m², bisiklet yaka",
+        "en": "Basic cotton T-shirt 160 g/m², crew neck"
+      },
+      "description": {
+        "es": "Camiseta de jersey sencillo 100 % algodón peinado, 160 g/m², sin etiqueta lateral. Tallas S–XXL, varios colores lisos; estampado y etiqueta propia desde 6.000 piezas. Caja de 100.",
+        "tr": "%100 penye pamuktan, 160 g/m², yan dikişsiz tişört. S–XXL beden, düz renkler; baskı ve özel etiket 6.000 adetten itibaren. Koli 100 adet.",
+        "en": "Single-jersey T-shirt in 100 % combed cotton, 160 g/m², tubular body. Sizes S–XXL in plain colours; printing and private label from 6,000 pieces. 100 pieces per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Gramaje",
+            "tr": "Gramaj",
+            "en": "Weight"
+          },
+          "v": "160 g/m²"
+        },
+        {
+          "k": {
+            "es": "Composición",
+            "tr": "Bileşim",
+            "en": "Composition"
+          },
+          "v": "CO 100 %"
+        },
+        {
+          "k": {
+            "es": "Tallas",
+            "tr": "Bedenler",
+            "en": "Sizes"
+          },
+          "v": "S – XXL"
+        },
+        {
+          "k": {
+            "es": "Peso por pieza",
+            "tr": "Adet ağırlığı",
+            "en": "Weight per piece"
+          },
+          "v": "0,17 kg"
+        },
+        {
+          "k": {
+            "es": "Certificado",
+            "tr": "Sertifika",
+            "en": "Certificate"
+          },
+          "v": "OEKO-TEX 100"
+        }
+      ],
+      "hs_code": "610910",
+      "unit": "pcs",
+      "moq": 2400,
+      "fob_port": "TRIZM",
+      "lead_time_days": 35,
+      "units_per_carton": 100,
+      "carton_cbm": 0.11,
+      "carton_kg": 17.5,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 2400,
+          "unit_price_usd": 1.95
+        },
+        {
+          "min_qty": 12000,
+          "unit_price_usd": 1.78
+        },
+        {
+          "min_qty": 48000,
+          "unit_price_usd": 1.65
+        }
+      ],
+      "images": [
+        "images/products/camiseta-algodon-basica-1.jpg",
+        "images/products/camiseta-algodon-basica-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s9",
+      "category": "construccion-y-ferreteria",
+      "slug": "porcelanato-60x60",
+      "title": {
+        "es": "Porcelanato pulido 60 × 60 cm, 9 mm",
+        "tr": "Parlak porselen karo 60 × 60 cm, 9 mm",
+        "en": "Polished porcelain tile 60 × 60 cm, 9 mm"
+      },
+      "description": {
+        "es": "Porcelanato esmaltado pulido, absorción de agua menor a 0,5 %, resistencia a la flexión 40 N/mm². Caja de 4 piezas (1,44 m²), 44 cajas por palet. Calibre y tono fijados por lote de producción.",
+        "tr": "Parlak sırlı porselen karo, su emilimi %0,5’in altında, eğilme dayanımı 40 N/mm². Kutu 4 adet (1,44 m²), palette 44 kutu. Kalibre ve ton üretim partisine göre sabittir.",
+        "en": "Polished glazed porcelain tile, water absorption below 0.5 %, flexural strength 40 N/mm². Box of 4 pieces (1.44 m²), 44 boxes per pallet. Calibre and shade fixed per production lot."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Formato",
+            "tr": "Ebat",
+            "en": "Size"
+          },
+          "v": "60 × 60 cm"
+        },
+        {
+          "k": {
+            "es": "Espesor",
+            "tr": "Kalınlık",
+            "en": "Thickness"
+          },
+          "v": "9 mm"
+        },
+        {
+          "k": {
+            "es": "Absorción de agua",
+            "tr": "Su emilimi",
+            "en": "Water absorption"
+          },
+          "v": "< 0,5 %"
+        },
+        {
+          "k": {
+            "es": "Peso por caja",
+            "tr": "Kutu ağırlığı",
+            "en": "Weight per box"
+          },
+          "v": "29 kg"
+        },
+        {
+          "k": {
+            "es": "Norma",
+            "tr": "Standart",
+            "en": "Standard"
+          },
+          "v": "EN 14411 BIa"
+        }
+      ],
+      "hs_code": "690721",
+      "unit": "m2",
+      "moq": 500,
+      "fob_port": "TRIZM",
+      "lead_time_days": 25,
+      "units_per_carton": 1.44,
+      "carton_cbm": 0.0175,
+      "carton_kg": 29,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 500,
+          "unit_price_usd": 6.6
+        },
+        {
+          "min_qty": 2000,
+          "unit_price_usd": 6.2
+        },
+        {
+          "min_qty": 8000,
+          "unit_price_usd": 5.8
+        }
+      ],
+      "images": [
+        "images/products/porcelanato-60x60-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s9",
+      "category": "construccion-y-ferreteria",
+      "slug": "azulejo-pared-30x60",
+      "title": {
+        "es": "Azulejo de pared esmaltado 30 × 60 cm",
+        "tr": "Sırlı duvar karosu 30 × 60 cm",
+        "en": "Glazed wall tile 30 × 60 cm"
+      },
+      "description": {
+        "es": "Azulejo de pasta blanca para paredes de baño y cocina, acabado brillante, 8 mm. Caja de 8 piezas (1,44 m²); disponible en blanco, gris perla y beige.",
+        "tr": "Banyo ve mutfak duvarları için beyaz hamurlu, parlak yüzeyli, 8 mm duvar karosu. Kutu 8 adet (1,44 m²); beyaz, inci gri ve bej renk.",
+        "en": "White-body wall tile for bathroom and kitchen walls, glossy finish, 8 mm. Box of 8 pieces (1.44 m²); available in white, pearl grey and beige."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Formato",
+            "tr": "Ebat",
+            "en": "Size"
+          },
+          "v": "30 × 60 cm"
+        },
+        {
+          "k": {
+            "es": "Espesor",
+            "tr": "Kalınlık",
+            "en": "Thickness"
+          },
+          "v": "8 mm"
+        },
+        {
+          "k": {
+            "es": "Absorción de agua",
+            "tr": "Su emilimi",
+            "en": "Water absorption"
+          },
+          "v": "10 – 18 %"
+        },
+        {
+          "k": {
+            "es": "Peso por caja",
+            "tr": "Kutu ağırlığı",
+            "en": "Weight per box"
+          },
+          "v": "23 kg"
+        },
+        {
+          "k": {
+            "es": "Norma",
+            "tr": "Standart",
+            "en": "Standard"
+          },
+          "v": "EN 14411 BIII"
+        }
+      ],
+      "hs_code": "690722",
+      "unit": "m2",
+      "moq": 600,
+      "fob_port": "TRIZM",
+      "lead_time_days": 25,
+      "units_per_carton": 1.44,
+      "carton_cbm": 0.015,
+      "carton_kg": 23,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 600,
+          "unit_price_usd": 4.9
+        },
+        {
+          "min_qty": 2400,
+          "unit_price_usd": 4.6
+        },
+        {
+          "min_qty": 9600,
+          "unit_price_usd": 4.3
+        }
+      ],
+      "images": [
+        "images/products/azulejo-pared-30x60-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s8",
+      "category": "construccion-y-ferreteria",
+      "slug": "grifo-lavamanos-monomando",
+      "title": {
+        "es": "Grifo monomando de lavamanos, latón cromado",
+        "tr": "Lavabo bataryası, krom kaplı pirinç",
+        "en": "Single-lever basin mixer tap, chrome-plated brass"
+      },
+      "description": {
+        "es": "Grifo monomando de cuerpo de latón forjado con cartucho cerámico de 35 mm, cromado triple capa y aireador. Conexiones flexibles de 3/8\" incluidas. Caja de 6 unidades.",
+        "tr": "35 mm seramik kartuşlu, üç katman kromlu, havalandırıcılı dövme pirinç gövdeli tek kollu batarya. 3/8\" esnek bağlantı hortumları dahil. Koli 6 adet.",
+        "en": "Single-lever tap with forged brass body, 35 mm ceramic cartridge, triple-layer chrome and aerator. 3/8\" flexible hoses included. 6 pieces per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Material",
+            "tr": "Malzeme",
+            "en": "Material"
+          },
+          "v": "CW617N"
+        },
+        {
+          "k": {
+            "es": "Cartucho",
+            "tr": "Kartuş",
+            "en": "Cartridge"
+          },
+          "v": "Ø 35 mm cerámico"
+        },
+        {
+          "k": {
+            "es": "Altura",
+            "tr": "Yükseklik",
+            "en": "Height"
+          },
+          "v": "165 mm"
+        },
+        {
+          "k": {
+            "es": "Presión de trabajo",
+            "tr": "Çalışma basıncı",
+            "en": "Working pressure"
+          },
+          "v": "0,5 – 5 bar"
+        },
+        {
+          "k": {
+            "es": "Prueba niebla salina",
+            "tr": "Tuz püskürtme testi",
+            "en": "Salt spray test"
+          },
+          "v": "48 h"
+        }
+      ],
+      "hs_code": "848180",
+      "unit": "pcs",
+      "moq": 240,
+      "fob_port": "TRMER",
+      "lead_time_days": 30,
+      "units_per_carton": 6,
+      "carton_cbm": 0.042,
+      "carton_kg": 7.2,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 240,
+          "unit_price_usd": 12.6
+        },
+        {
+          "min_qty": 1200,
+          "unit_price_usd": 11.8
+        },
+        {
+          "min_qty": 4800,
+          "unit_price_usd": 11
+        }
+      ],
+      "images": [
+        "images/products/grifo-lavamanos-monomando-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s8",
+      "category": "construccion-y-ferreteria",
+      "slug": "fregadero-inox-doble-poza",
+      "title": {
+        "es": "Fregadero de acero inoxidable de doble poza 84 × 56 cm, para empotrar",
+        "tr": "Çift hazneli paslanmaz çelik evye 84 × 56 cm, tezgâh üstü",
+        "en": "Double-bowl stainless steel kitchen sink 84 × 56 cm, top-mount"
+      },
+      "description": {
+        "es": "Fregadero de acero 304 de 0,8 mm con dos pozas de 18 cm de profundidad, acabado satinado y aislamiento antirruido bajo las pozas. Incluye canastillas de desagüe de 3½″ y grapas de fijación. Grifo no incluido.",
+        "tr": "0,8 mm 304 paslanmaz çelikten, 18 cm derinlikte iki hazneli evye; saten yüzey, haznelerin altında ses yalıtımı. 3½″ sepetli süzgeç ve montaj kıskaçları dahildir. Batarya dahil değildir.",
+        "en": "Sink in 0.8 mm 304 steel with two 18 cm deep bowls, satin finish and anti-noise pads under the bowls. Comes with 3½″ basket strainers and mounting clips. Tap not included."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Medidas",
+            "tr": "Ölçü",
+            "en": "Size"
+          },
+          "v": "84 × 56 cm"
+        },
+        {
+          "k": {
+            "es": "Profundidad",
+            "tr": "Derinlik",
+            "en": "Depth"
+          },
+          "v": "18 cm"
+        },
+        {
+          "k": {
+            "es": "Acero",
+            "tr": "Çelik",
+            "en": "Steel"
+          },
+          "v": "AISI 304, 0,8 mm"
+        },
+        {
+          "k": {
+            "es": "Desagüe",
+            "tr": "Gider",
+            "en": "Drain"
+          },
+          "v": "2 × 3½″"
+        },
+        {
+          "k": {
+            "es": "Peso",
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "v": "7,2 kg"
+        }
+      ],
+      "hs_code": "732410",
+      "unit": "pcs",
+      "moq": 100,
+      "fob_port": "TRMER",
+      "lead_time_days": 30,
+      "units_per_carton": 1,
+      "carton_cbm": 0.1,
+      "carton_kg": 8.6,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 100,
+          "unit_price_usd": 39
+        },
+        {
+          "min_qty": 500,
+          "unit_price_usd": 36
+        },
+        {
+          "min_qty": 2000,
+          "unit_price_usd": 33
+        }
+      ],
+      "images": [
+        "images/products/fregadero-inox-doble-poza-1.jpg",
+        "images/products/fregadero-inox-doble-poza-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s3",
+      "category": "repuestos-automotrices",
+      "slug": "disco-freno-ventilado-delantero",
+      "title": {
+        "es": "Disco de freno delantero ventilado, par",
+        "tr": "Ön havalandırmalı fren diski, çift",
+        "en": "Front vented brake disc, pair"
+      },
+      "description": {
+        "es": "Discos de hierro fundido G3000 con canales de ventilación internos, superficie torneada lista para montar y recubrimiento anticorrosión en la campana. Catálogo de 260 referencias para sedanes y camionetas compactas; se venden por par, cada disco en su caja.",
+        "tr": "İç havalandırma kanallı, montaja hazır tornalanmış yüzeyli G3000 dökme demir diskler; göbek kısmı korozyona karşı kaplıdır. Sedan ve kompakt SUV’lar için 260 referanslık katalog; çift olarak satılır, her disk ayrı kutuda.",
+        "en": "G3000 cast-iron discs with internal cooling vanes, ready-to-fit machined faces and an anti-corrosion coated hat. 260-reference catalogue for sedans and compact SUVs; sold in pairs, each disc boxed."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Material",
+            "tr": "Malzeme",
+            "en": "Material"
+          },
+          "v": "G3000"
+        },
+        {
+          "k": {
+            "es": "Diámetro",
+            "tr": "Çap",
+            "en": "Diameter"
+          },
+          "v": "256–320 mm"
+        },
+        {
+          "k": {
+            "es": "Tipo",
+            "tr": "Tip",
+            "en": "Type"
+          },
+          "v": "Ventilado / Havalandırmalı / Vented"
+        },
+        {
+          "k": {
+            "es": "Homologación",
+            "tr": "Onay",
+            "en": "Approval"
+          },
+          "v": "ECE R90"
+        },
+        {
+          "k": {
+            "es": "Pares por caja",
+            "tr": "Koli başına çift",
+            "en": "Pairs per carton"
+          },
+          "v": "2"
+        }
+      ],
+      "hs_code": "870830",
+      "unit": "set",
+      "moq": 200,
+      "fob_port": "TRIST",
+      "lead_time_days": 30,
+      "units_per_carton": 2,
+      "carton_cbm": 0.04,
+      "carton_kg": 30,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 200,
+          "unit_price_usd": 24
+        },
+        {
+          "min_qty": 1000,
+          "unit_price_usd": 22
+        },
+        {
+          "min_qty": 4000,
+          "unit_price_usd": 20
+        }
+      ],
+      "images": [
+        "images/products/disco-freno-ventilado-delantero-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s3",
+      "category": "repuestos-automotrices",
+      "slug": "filtro-aceite",
+      "title": {
+        "es": "Filtro de aceite de rosca (spin-on)",
+        "tr": "Vidalı yağ filtresi (spin-on)",
+        "en": "Spin-on oil filter"
+      },
+      "description": {
+        "es": "Filtro de aceite de rosca con válvula antirretorno de nitrilo y papel de celulosa-sintético, para motores a gasolina y diésel de vehículos de pasajeros. Más de 300 referencias; impresión de caja con marca propia. Caja de 24.",
+        "tr": "Nitril geri dönüşsüz valfli, selüloz-sentetik kâğıtlı vidalı yağ filtresi; benzinli ve dizel binek araç motorları için. 300’den fazla referans; kutuya özel marka baskısı yapılır. Koli 24 adet.",
+        "en": "Spin-on oil filter with nitrile anti-drain valve and cellulose-synthetic media, for petrol and diesel passenger-car engines. Over 300 references; own-brand box printing available. 24 pieces per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Media filtrante",
+            "tr": "Filtre ortamı",
+            "en": "Filter media"
+          },
+          "v": "Celulosa / Selüloz / Cellulose"
+        },
+        {
+          "k": {
+            "es": "Eficiencia a 25 µm",
+            "tr": "25 µm verimlilik",
+            "en": "Efficiency at 25 µm"
+          },
+          "v": "≥ 95 %"
+        },
+        {
+          "k": {
+            "es": "Presión de apertura",
+            "tr": "Açılma basıncı",
+            "en": "Bypass pressure"
+          },
+          "v": "1,2 bar"
+        },
+        {
+          "k": {
+            "es": "Rosca",
+            "tr": "Dişli",
+            "en": "Thread"
+          },
+          "v": "M20 × 1,5"
+        },
+        {
+          "k": {
+            "es": "Peso",
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "v": "0,30 kg"
+        }
+      ],
+      "hs_code": "842123",
+      "unit": "pcs",
+      "moq": 1200,
+      "fob_port": "TRIST",
+      "lead_time_days": 25,
+      "units_per_carton": 24,
+      "carton_cbm": 0.03,
+      "carton_kg": 7.4,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 1200,
+          "unit_price_usd": 1.45
+        },
+        {
+          "min_qty": 6000,
+          "unit_price_usd": 1.35
+        },
+        {
+          "min_qty": 24000,
+          "unit_price_usd": 1.22
+        }
+      ],
+      "images": [
+        "images/products/filtro-aceite-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s3",
+      "category": "repuestos-automotrices",
+      "slug": "amortiguador-delantero",
+      "title": {
+        "es": "Amortiguador delantero hidráulico de gas",
+        "tr": "Ön gazlı hidrolik amortisör",
+        "en": "Front gas-charged hydraulic shock absorber"
+      },
+      "description": {
+        "es": "Amortiguador telescópico presurizado con gas, vástago cromado de 22 mm y sello de doble labio, para sedanes y camionetas de uso urbano. Probado a 2 millones de ciclos. Caja master de 4 unidades.",
+        "tr": "22 mm kromlu mil ve çift dudaklı keçeli, gaz basınçlı teleskopik amortisör; şehir içi sedan ve hafif ticari araçlar için. 2 milyon çevrim testinden geçmiştir. Master koli 4 adet.",
+        "en": "Gas-pressurised telescopic shock absorber with 22 mm chromed rod and double-lip seal, for urban sedans and light pickups. Tested to 2 million cycles. Master carton of 4."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Tipo",
+            "tr": "Tip",
+            "en": "Type"
+          },
+          "v": "Monotubo / Tek tüp / Monotube"
+        },
+        {
+          "k": {
+            "es": "Vástago",
+            "tr": "Mil çapı",
+            "en": "Rod diameter"
+          },
+          "v": "22 mm"
+        },
+        {
+          "k": {
+            "es": "Ciclos de prueba",
+            "tr": "Test çevrimi",
+            "en": "Test cycles"
+          },
+          "v": "2.000.000"
+        },
+        {
+          "k": {
+            "es": "Peso",
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "v": "3,4 kg"
+        },
+        {
+          "k": {
+            "es": "Garantía (meses)",
+            "tr": "Garanti (ay)",
+            "en": "Warranty (months)"
+          },
+          "v": "12"
+        }
+      ],
+      "hs_code": "870880",
+      "unit": "pcs",
+      "moq": 100,
+      "fob_port": "TRIST",
+      "lead_time_days": 35,
+      "units_per_carton": 4,
+      "carton_cbm": 0.085,
+      "carton_kg": 15,
+      "sample_available": false,
+      "price_tiers": [
+        {
+          "min_qty": 100,
+          "unit_price_usd": 19.5
+        },
+        {
+          "min_qty": 500,
+          "unit_price_usd": 18
+        },
+        {
+          "min_qty": 2000,
+          "unit_price_usd": 16.5
+        }
+      ],
+      "images": [
+        "images/products/amortiguador-delantero-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s3",
+      "category": "repuestos-automotrices",
+      "slug": "bateria-12v-60ah",
+      "title": {
+        "es": "Batería automotriz 12 V 60 Ah, 540 A de arranque",
+        "tr": "Binek araç aküsü 12 V 60 Ah, 540 A",
+        "en": "Automotive battery 12 V 60 Ah, 540 A cold cranking"
+      },
+      "description": {
+        "es": "Batería de plomo-calcio libre de mantenimiento, 12 V / 60 Ah, 540 A (EN), bornes estándar. Sale cargada con electrolito sellado y con 18 meses de garantía. Se estiba en palet de 60 unidades.",
+        "tr": "Bakım gerektirmeyen kurşun-kalsiyum akü, 12 V / 60 Ah, 540 A (EN), standart kutup. Elektrolitli ve şarjlı sevk edilir; 18 ay garanti. Palette 60 adet istiflenir.",
+        "en": "Maintenance-free lead-calcium battery, 12 V / 60 Ah, 540 A (EN), standard terminals. Ships filled and charged with sealed electrolyte and an 18-month warranty. Stacked 60 units per pallet."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Voltaje",
+            "tr": "Voltaj",
+            "en": "Voltage"
+          },
+          "v": "12 V"
+        },
+        {
+          "k": {
+            "es": "Capacidad",
+            "tr": "Kapasite",
+            "en": "Capacity"
+          },
+          "v": "60 Ah"
+        },
+        {
+          "k": {
+            "es": "Arranque en frío",
+            "tr": "Soğuk ilk hareket",
+            "en": "Cold cranking"
+          },
+          "v": "540 A (EN)"
+        },
+        {
+          "k": {
+            "es": "Dimensiones",
+            "tr": "Ölçüler",
+            "en": "Dimensions"
+          },
+          "v": "242 × 175 × 190 mm"
+        },
+        {
+          "k": {
+            "es": "Peso",
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "v": "15,2 kg"
+        }
+      ],
+      "hs_code": "850710",
+      "unit": "pcs",
+      "moq": 96,
+      "fob_port": "TRIST",
+      "lead_time_days": 30,
+      "units_per_carton": 1,
+      "carton_cbm": 0.009,
+      "carton_kg": 15.4,
+      "sample_available": false,
+      "price_tiers": [
+        {
+          "min_qty": 96,
+          "unit_price_usd": 44
+        },
+        {
+          "min_qty": 480,
+          "unit_price_usd": 41.5
+        },
+        {
+          "min_qty": 1920,
+          "unit_price_usd": 39
+        }
+      ],
+      "images": [
+        "images/products/bateria-12v-60ah-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s5",
+      "category": "higiene-y-limpieza",
+      "slug": "panales-bebe-talla-m",
+      "title": {
+        "es": "Pañales desechables para bebé talla M (6–11 kg), bolsa de 58",
+        "tr": "Bebek bezi, M beden (6–11 kg), 58’li paket",
+        "en": "Disposable baby diapers size M (6–11 kg), pack of 58"
+      },
+      "description": {
+        "es": "Pañal con núcleo de pulpa y polímero superabsorbente, cintura elástica, indicador de humedad y cintas reposicionables. Bolsa de 58 pañales, caja de 6 bolsas; marca propia o marca del cliente desde 1 contenedor 40HC.",
+        "tr": "Selüloz ve süper emici polimer çekirdekli, elastik belli, ıslaklık göstergeli ve tekrar yapışan bantlı bebek bezi. Paket 58 adet, koli 6 paket; kendi markası veya müşteri markasıyla 1 adet 40HC konteynerden itibaren.",
+        "en": "Diaper with pulp and superabsorbent polymer core, elastic waist, wetness indicator and refastenable tapes. Pack of 58, 6 packs per carton; own brand or customer brand from one 40HC container."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Talla",
+            "tr": "Beden",
+            "en": "Size"
+          },
+          "v": "M (6 – 11 kg)"
+        },
+        {
+          "k": {
+            "es": "Pañales por bolsa",
+            "tr": "Paketteki adet",
+            "en": "Diapers per pack"
+          },
+          "v": "58"
+        },
+        {
+          "k": {
+            "es": "Bolsas por caja",
+            "tr": "Koli başına paket",
+            "en": "Packs per carton"
+          },
+          "v": "6"
+        },
+        {
+          "k": {
+            "es": "Dermatológico",
+            "tr": "Dermatolojik test",
+            "en": "Dermatological test"
+          },
+          "v": "Sí / Evet / Yes"
+        },
+        {
+          "k": {
+            "es": "Cajas por contenedor 40HC",
+            "tr": "40HC konteynerde koli",
+            "en": "Cartons per 40HC"
+          },
+          "v": "430"
+        }
+      ],
+      "hs_code": "961900",
+      "unit": "pcs",
+      "moq": 600,
+      "fob_port": "TRIST",
+      "lead_time_days": 21,
+      "units_per_carton": 6,
+      "carton_cbm": 0.16,
+      "carton_kg": 9.6,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 600,
+          "unit_price_usd": 4.3
+        },
+        {
+          "min_qty": 3000,
+          "unit_price_usd": 4.1
+        },
+        {
+          "min_qty": 12000,
+          "unit_price_usd": 3.8
+        }
+      ],
+      "images": [
+        "images/products/panales-bebe-talla-m-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s5",
+      "category": "higiene-y-limpieza",
+      "slug": "panuelos-faciales-caja",
+      "title": {
+        "es": "Pañuelos faciales de 2 capas, caja de 100",
+        "tr": "2 katlı yüz mendili, 100’lü kutu",
+        "en": "2-ply facial tissues, box of 100"
+      },
+      "description": {
+        "es": "Pañuelos de celulosa virgen de 2 capas, 20 × 20 cm, suaves y sin perfume. Caja dispensadora de cartón con el diseño del cliente; 40 cajas por bulto. Se fabrican en la misma planta que nuestro papel higiénico y se pueden consolidar en el mismo contenedor.",
+        "tr": "%100 saf selülozdan 2 katlı, 20 × 20 cm, yumuşak ve parfümsüz mendil. Müşteri tasarımlı karton kutu; balyada 40 kutu. Tuvalet kâğıdımızla aynı tesiste üretilir, aynı konteynerde birleştirilebilir.",
+        "en": "2-ply virgin pulp tissues, 20 × 20 cm, soft and unscented. Cardboard dispenser box in the customer’s design; 40 boxes per bale. Made in the same plant as our toilet paper and can share the same container."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Pañuelos por caja",
+            "tr": "Kutudaki adet",
+            "en": "Tissues per box"
+          },
+          "v": "100"
+        },
+        {
+          "k": {
+            "es": "Capas",
+            "tr": "Kat",
+            "en": "Ply"
+          },
+          "v": "2"
+        },
+        {
+          "k": {
+            "es": "Medida de hoja",
+            "tr": "Yaprak ölçüsü",
+            "en": "Sheet size"
+          },
+          "v": "20 × 20 cm"
+        },
+        {
+          "k": {
+            "es": "Gramaje",
+            "tr": "Gramaj",
+            "en": "Basis weight"
+          },
+          "v": "2 × 14 g/m²"
+        },
+        {
+          "k": {
+            "es": "Cajas por bulto",
+            "tr": "Balya başına kutu",
+            "en": "Boxes per bale"
+          },
+          "v": "40"
+        }
+      ],
+      "hs_code": "481820",
+      "unit": "pcs",
+      "moq": 4000,
+      "fob_port": "TRIST",
+      "lead_time_days": 20,
+      "units_per_carton": 40,
+      "carton_cbm": 0.11,
+      "carton_kg": 7.2,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 4000,
+          "unit_price_usd": 0.58
+        },
+        {
+          "min_qty": 20000,
+          "unit_price_usd": 0.53
+        },
+        {
+          "min_qty": 80000,
+          "unit_price_usd": 0.49
+        }
+      ],
+      "images": [
+        "images/products/panuelos-faciales-caja-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s5",
+      "category": "higiene-y-limpieza",
+      "slug": "pastillas-lavavajillas",
+      "title": {
+        "es": "Pastillas para lavavajillas todo en 1, bote de 40",
+        "tr": "Hepsi bir arada bulaşık makinesi tableti, 40’lı kutu",
+        "en": "All-in-1 dishwasher tablets, tub of 40"
+      },
+      "description": {
+        "es": "Pastillas bicapa de 20 g con enzimas, abrillantador y sal, sin fosfatos. Cada pastilla va envuelta en film hidrosoluble. Bote de 40 con nuestra marca o la del cliente; 8 botes por caja.",
+        "tr": "Enzimli, parlatıcılı ve tuzlu, fosfatsız 20 g çift katmanlı tablet; her tablet suda çözünen filmle sarılıdır. Kendi markamız ya da müşteri markasıyla 40’lı kutu; kolide 8 kutu.",
+        "en": "Two-layer 20 g tablets with enzymes, rinse aid and salt, phosphate-free. Each tablet is wrapped in water-soluble film. Tub of 40 under our brand or the customer’s; 8 tubs per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Peso por pastilla",
+            "tr": "Tablet ağırlığı",
+            "en": "Tablet weight"
+          },
+          "v": "20 g"
+        },
+        {
+          "k": {
+            "es": "Pastillas por bote",
+            "tr": "Kutudaki tablet",
+            "en": "Tablets per tub"
+          },
+          "v": "40"
+        },
+        {
+          "k": {
+            "es": "Fosfatos",
+            "tr": "Fosfat",
+            "en": "Phosphates"
+          },
+          "v": "0 %"
+        },
+        {
+          "k": {
+            "es": "Botes por caja",
+            "tr": "Koli başına kutu",
+            "en": "Tubs per carton"
+          },
+          "v": "8"
+        }
+      ],
+      "hs_code": "340220",
+      "unit": "pcs",
+      "moq": 2400,
+      "fob_port": "TRIST",
+      "lead_time_days": 25,
+      "units_per_carton": 8,
+      "carton_cbm": 0.03,
+      "carton_kg": 7.2,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 2400,
+          "unit_price_usd": 3.4
+        },
+        {
+          "min_qty": 12000,
+          "unit_price_usd": 3.15
+        },
+        {
+          "min_qty": 48000,
+          "unit_price_usd": 2.95
+        }
+      ],
+      "images": [
+        "images/products/pastillas-lavavajillas-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s5",
+      "category": "higiene-y-limpieza",
+      "slug": "papel-higienico-bulto-48",
+      "title": {
+        "es": "Papel higiénico 2 capas, bulto de 48 rollos de 20 m",
+        "tr": "İki katlı tuvalet kâğıdı, 48’li bant, 20 m rulo",
+        "en": "2-ply toilet paper, bale of 48 rolls of 20 m"
+      },
+      "description": {
+        "es": "Papel higiénico de celulosa virgen, 2 capas, rollo de 20 m con hojas de 10 × 10 cm y núcleo de cartón. Bulto de 48 rollos en polietileno; 20 bultos por palet.",
+        "tr": "Katkısız selülozdan iki katlı tuvalet kâğıdı; 20 m rulo, 10 × 10 cm yaprak, karton göbek. 48 rulo polietilen bantta; palette 20 bant.",
+        "en": "Virgin cellulose 2-ply toilet paper, 20 m roll with 10 × 10 cm sheets and cardboard core. Bale of 48 rolls in polyethylene film; 20 bales per pallet."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Rollos por bulto",
+            "tr": "Bant başına rulo",
+            "en": "Rolls per bale"
+          },
+          "v": "48"
+        },
+        {
+          "k": {
+            "es": "Largo del rollo",
+            "tr": "Rulo uzunluğu",
+            "en": "Roll length"
+          },
+          "v": "20 m"
+        },
+        {
+          "k": {
+            "es": "Capas",
+            "tr": "Kat",
+            "en": "Plies"
+          },
+          "v": "2"
+        },
+        {
+          "k": {
+            "es": "Peso por bulto",
+            "tr": "Bant ağırlığı",
+            "en": "Bale weight"
+          },
+          "v": "4,9 kg"
+        },
+        {
+          "k": {
+            "es": "Bultos por contenedor 40HC",
+            "tr": "40HC konteynerde bant",
+            "en": "Bales per 40HC"
+          },
+          "v": "260"
+        }
+      ],
+      "hs_code": "481810",
+      "unit": "pcs",
+      "moq": 300,
+      "fob_port": "TRIST",
+      "lead_time_days": 14,
+      "units_per_carton": 1,
+      "carton_cbm": 0.13,
+      "carton_kg": 4.9,
+      "sample_available": false,
+      "price_tiers": [
+        {
+          "min_qty": 300,
+          "unit_price_usd": 8
+        },
+        {
+          "min_qty": 1500,
+          "unit_price_usd": 7.6
+        },
+        {
+          "min_qty": 6000,
+          "unit_price_usd": 7.1
+        }
+      ],
+      "images": [
+        "images/products/papel-higienico-bulto-48-1.jpg",
+        "images/products/papel-higienico-bulto-48-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s3",
+      "category": "electrodomesticos",
+      "slug": "hervidor-electrico-17l",
+      "title": {
+        "es": "Hervidor eléctrico de acero inoxidable 1,7 L, 120 V",
+        "tr": "Paslanmaz çelik elektrikli su ısıtıcı 1,7 L, 120 V",
+        "en": "Stainless steel electric kettle 1.7 L, 120 V"
+      },
+      "description": {
+        "es": "Hervidor inalámbrico de 1,7 L con cuerpo de acero inoxidable, 1.500 W a 120 V / 60 Hz, apagado automático y protección contra funcionamiento en seco. Enchufe NEMA 1-15. Caja de 6.",
+        "tr": "Paslanmaz çelik gövdeli 1,7 L kablosuz su ısıtıcı; 120 V / 60 Hz’de 1.500 W, otomatik kapanma ve susuz çalışma koruması. NEMA 1-15 fiş. Koli 6 adet.",
+        "en": "Cordless 1.7 L kettle with stainless steel body, 1,500 W at 120 V / 60 Hz, auto shut-off and dry-boil protection. NEMA 1-15 plug. 6 pieces per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Voltaje / frecuencia",
+            "tr": "Voltaj / frekans",
+            "en": "Voltage / frequency"
+          },
+          "v": "120 V / 60 Hz"
+        },
+        {
+          "k": {
+            "es": "Potencia",
+            "tr": "Güç",
+            "en": "Power"
+          },
+          "v": "1.500 W"
+        },
+        {
+          "k": {
+            "es": "Capacidad",
+            "tr": "Kapasite",
+            "en": "Capacity"
+          },
+          "v": "1,7 L"
+        },
+        {
+          "k": {
+            "es": "Enchufe",
+            "tr": "Fiş",
+            "en": "Plug"
+          },
+          "v": "NEMA 1-15"
+        },
+        {
+          "k": {
+            "es": "Garantía (meses)",
+            "tr": "Garanti (ay)",
+            "en": "Warranty (months)"
+          },
+          "v": "12"
+        }
+      ],
+      "hs_code": "851610",
+      "unit": "pcs",
+      "moq": 600,
+      "fob_port": "TRIST",
+      "lead_time_days": 30,
+      "units_per_carton": 6,
+      "carton_cbm": 0.058,
+      "carton_kg": 8.4,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 600,
+          "unit_price_usd": 9.4
+        },
+        {
+          "min_qty": 3000,
+          "unit_price_usd": 8.9
+        },
+        {
+          "min_qty": 12000,
+          "unit_price_usd": 8.3
+        }
+      ],
+      "images": [
+        "images/products/hervidor-electrico-17l-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s3",
+      "category": "electrodomesticos",
+      "slug": "licuadora-600w",
+      "title": {
+        "es": "Licuadora de vaso de vidrio 1,5 L, 600 W, 120 V",
+        "tr": "Cam hazneli blender 1,5 L, 600 W, 120 V",
+        "en": "Glass jar blender 1.5 L, 600 W, 120 V"
+      },
+      "description": {
+        "es": "Licuadora con vaso de vidrio templado de 1,5 L, cuchillas de acero inoxidable de 4 hojas, 2 velocidades más pulso, a 120 V / 60 Hz. Caja de 4 unidades.",
+        "tr": "1,5 L temperli cam hazne, 4 bıçaklı paslanmaz çelik bıçak, 2 hız ve pulse; 120 V / 60 Hz. Koli 4 adet.",
+        "en": "Blender with 1.5 L tempered glass jar, 4-blade stainless steel cutter, 2 speeds plus pulse, 120 V / 60 Hz. 4 pieces per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Voltaje / frecuencia",
+            "tr": "Voltaj / frekans",
+            "en": "Voltage / frequency"
+          },
+          "v": "120 V / 60 Hz"
+        },
+        {
+          "k": {
+            "es": "Potencia",
+            "tr": "Güç",
+            "en": "Power"
+          },
+          "v": "600 W"
+        },
+        {
+          "k": {
+            "es": "Vaso",
+            "tr": "Hazne",
+            "en": "Jar"
+          },
+          "v": "1,5 L"
+        },
+        {
+          "k": {
+            "es": "Peso",
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "v": "2,1 kg"
+        },
+        {
+          "k": {
+            "es": "Garantía (meses)",
+            "tr": "Garanti (ay)",
+            "en": "Warranty (months)"
+          },
+          "v": "12"
+        }
+      ],
+      "hs_code": "850940",
+      "unit": "pcs",
+      "moq": 400,
+      "fob_port": "TRIST",
+      "lead_time_days": 35,
+      "units_per_carton": 4,
+      "carton_cbm": 0.05,
+      "carton_kg": 9.2,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 400,
+          "unit_price_usd": 14.4
+        },
+        {
+          "min_qty": 2000,
+          "unit_price_usd": 13.5
+        },
+        {
+          "min_qty": 8000,
+          "unit_price_usd": 12.6
+        }
+      ],
+      "images": [
+        "images/products/licuadora-600w-1.jpg",
+        "images/products/licuadora-600w-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s6",
+      "category": "electrodomesticos",
+      "slug": "encimera-gas-4-quemadores",
+      "title": {
+        "es": "Encimera a gas de 4 quemadores, 60 cm, acero inoxidable",
+        "tr": "4 ocaklı ankastre gazlı ocak, 60 cm, paslanmaz",
+        "en": "4-burner built-in gas hob, 60 cm, stainless steel"
+      },
+      "description": {
+        "es": "Encimera para empotrar con cubierta de acero inoxidable, parrillas de hierro fundido y 4 quemadores (1 rápido, 2 semirrápidos y 1 auxiliar). Encendido eléctrico en la perilla a 120 V y válvulas de seguridad por termopar. Se entrega con inyectores para GLP y gas natural.",
+        "tr": "Paslanmaz çelik tablalı, döküm ızgaralı ve 4 brülörlü (1 hızlı, 2 yarı hızlı, 1 yardımcı) ankastre ocak. Düğmeden 120 V elektrikli ateşleme ve termokupllu emniyet valfleri. LPG ve doğalgaz enjektörleriyle gönderilir.",
+        "en": "Built-in hob with stainless steel top, cast-iron pan supports and 4 burners (1 rapid, 2 semi-rapid, 1 auxiliary). 120 V push-knob electric ignition and thermocouple safety valves. Supplied with LPG and natural gas injectors."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Medidas",
+            "tr": "Ölçü",
+            "en": "Size"
+          },
+          "v": "58 × 50 cm"
+        },
+        {
+          "k": {
+            "es": "Hueco de empotre",
+            "tr": "Tezgâh kesimi",
+            "en": "Cut-out"
+          },
+          "v": "56 × 48 cm"
+        },
+        {
+          "k": {
+            "es": "Potencia total",
+            "tr": "Toplam güç",
+            "en": "Total power"
+          },
+          "v": "7,5 kW"
+        },
+        {
+          "k": {
+            "es": "Encendido",
+            "tr": "Ateşleme",
+            "en": "Ignition"
+          },
+          "v": "120 V / 60 Hz"
+        },
+        {
+          "k": {
+            "es": "Parrillas",
+            "tr": "Izgara",
+            "en": "Pan supports"
+          },
+          "v": "2 × GG"
+        }
+      ],
+      "hs_code": "732111",
+      "unit": "pcs",
+      "moq": 100,
+      "fob_port": "TRMER",
+      "lead_time_days": 35,
+      "units_per_carton": 1,
+      "carton_cbm": 0.065,
+      "carton_kg": 11.5,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 100,
+          "unit_price_usd": 62
+        },
+        {
+          "min_qty": 500,
+          "unit_price_usd": 57
+        },
+        {
+          "min_qty": 2000,
+          "unit_price_usd": 53
+        }
+      ],
+      "images": [
+        "images/products/encimera-gas-4-quemadores-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s6",
+      "category": "electrodomesticos",
+      "slug": "ventilador-pedestal-18",
+      "title": {
+        "es": "Ventilador de pedestal de 18 pulgadas, 3 velocidades, 120 V",
+        "tr": "18 inç ayaklı vantilatör, 3 hızlı, 120 V",
+        "en": "18-inch pedestal fan, 3 speeds, 120 V"
+      },
+      "description": {
+        "es": "Ventilador de pedestal con aspas de aluminio de 18\", altura regulable de 105 a 135 cm, oscilación de 85° y 3 velocidades. Motor de cobre, 120 V / 60 Hz. Se despacha desarmado, 2 por caja.",
+        "tr": "18\" alüminyum kanatlı, 105 – 135 cm ayarlanabilir yükseklikli, 85° salınımlı, 3 hızlı ayaklı vantilatör. Bakır motor, 120 V / 60 Hz. Demonte sevk edilir, kolide 2 adet.",
+        "en": "Pedestal fan with 18\" aluminium blades, height adjustable from 105 to 135 cm, 85° oscillation and 3 speeds. Copper-wound motor, 120 V / 60 Hz. Shipped knocked down, 2 per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Voltaje / frecuencia",
+            "tr": "Voltaj / frekans",
+            "en": "Voltage / frequency"
+          },
+          "v": "120 V / 60 Hz"
+        },
+        {
+          "k": {
+            "es": "Potencia",
+            "tr": "Güç",
+            "en": "Power"
+          },
+          "v": "60 W"
+        },
+        {
+          "k": {
+            "es": "Diámetro de aspas",
+            "tr": "Kanat çapı",
+            "en": "Blade diameter"
+          },
+          "v": "18\" (45 cm)"
+        },
+        {
+          "k": {
+            "es": "Caudal de aire",
+            "tr": "Hava debisi",
+            "en": "Airflow"
+          },
+          "v": "4.200 m³/h"
+        },
+        {
+          "k": {
+            "es": "Peso por unidad",
+            "tr": "Adet ağırlığı",
+            "en": "Weight per unit"
+          },
+          "v": "4,1 kg"
+        }
+      ],
+      "hs_code": "841451",
+      "unit": "pcs",
+      "moq": 500,
+      "fob_port": "TRMER",
+      "lead_time_days": 30,
+      "units_per_carton": 2,
+      "carton_cbm": 0.09,
+      "carton_kg": 8.6,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 500,
+          "unit_price_usd": 9.9
+        },
+        {
+          "min_qty": 2000,
+          "unit_price_usd": 9.4
+        },
+        {
+          "min_qty": 8000,
+          "unit_price_usd": 8.8
+        }
+      ],
+      "images": [
+        "images/products/ventilador-pedestal-18-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s5",
+      "category": "salud-y-cosmetica",
+      "slug": "champu-400ml",
+      "title": {
+        "es": "Champú para uso diario 400 ml",
+        "tr": "Günlük kullanım şampuanı 400 ml",
+        "en": "Daily-use shampoo 400 ml"
+      },
+      "description": {
+        "es": "Champú de pH 5,5 con extracto de manzanilla, sin parabenos, en botella de PET de 400 ml con tapa flip-top. Fórmula base disponible en versión para cabello graso, seco y anticaspa; etiqueta propia desde 6.000 unidades. Caja de 24.",
+        "tr": "pH 5,5, papatya özlü, parabensiz şampuan; 400 ml PET şişe, flip-top kapak. Yağlı, kuru ve kepek karşıtı baz formüller mevcut; özel etiket 6.000 adetten itibaren. Koli 24 adet.",
+        "en": "pH 5.5 shampoo with chamomile extract, paraben-free, in a 400 ml PET bottle with flip-top cap. Base formula available for oily, dry and anti-dandruff hair; own label from 6,000 units. 24 per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Volumen",
+            "tr": "Hacim",
+            "en": "Volume"
+          },
+          "v": "400 ml"
+        },
+        {
+          "k": {
+            "es": "pH",
+            "tr": "pH",
+            "en": "pH"
+          },
+          "v": "5,5"
+        },
+        {
+          "k": {
+            "es": "Envase",
+            "tr": "Ambalaj",
+            "en": "Packaging"
+          },
+          "v": "PET / flip-top"
+        },
+        {
+          "k": {
+            "es": "Norma de fabricación",
+            "tr": "Üretim standardı",
+            "en": "Manufacturing standard"
+          },
+          "v": "ISO 22716"
+        },
+        {
+          "k": {
+            "es": "Vida útil (meses)",
+            "tr": "Raf ömrü (ay)",
+            "en": "Shelf life (months)"
+          },
+          "v": "30"
+        }
+      ],
+      "hs_code": "330510",
+      "unit": "pcs",
+      "moq": 2400,
+      "fob_port": "TRIST",
+      "lead_time_days": 25,
+      "units_per_carton": 24,
+      "carton_cbm": 0.028,
+      "carton_kg": 11.2,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 2400,
+          "unit_price_usd": 1.35
+        },
+        {
+          "min_qty": 12000,
+          "unit_price_usd": 1.25
+        },
+        {
+          "min_qty": 48000,
+          "unit_price_usd": 1.12
+        }
+      ],
+      "images": [
+        "images/products/champu-400ml-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s5",
+      "category": "salud-y-cosmetica",
+      "slug": "crema-manos-100ml",
+      "title": {
+        "es": "Crema de manos con glicerina y manteca de karité, tubo de 100 ml",
+        "tr": "Gliserin ve shea yağlı el kremi, 100 ml tüp",
+        "en": "Hand cream with glycerin and shea butter, 100 ml tube"
+      },
+      "description": {
+        "es": "Crema de manos de absorción rápida con 5 % de manteca de karité y 8 % de glicerina, en tubo laminado de 100 ml con caja individual. Caja master de 48 tubos.",
+        "tr": "%5 shea yağı ve %8 gliserin içeren, hızlı emilen el kremi; 100 ml laminat tüp, tekli kutulu. Master koli 48 tüp.",
+        "en": "Fast-absorbing hand cream with 5 % shea butter and 8 % glycerin, in a 100 ml laminate tube with individual box. Master carton of 48 tubes."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Volumen",
+            "tr": "Hacim",
+            "en": "Volume"
+          },
+          "v": "100 ml"
+        },
+        {
+          "k": {
+            "es": "Manteca de karité",
+            "tr": "Shea yağı",
+            "en": "Shea butter"
+          },
+          "v": "5 %"
+        },
+        {
+          "k": {
+            "es": "Glicerina",
+            "tr": "Gliserin",
+            "en": "Glycerin"
+          },
+          "v": "8 %"
+        },
+        {
+          "k": {
+            "es": "Norma de fabricación",
+            "tr": "Üretim standardı",
+            "en": "Manufacturing standard"
+          },
+          "v": "ISO 22716"
+        },
+        {
+          "k": {
+            "es": "Vida útil (meses)",
+            "tr": "Raf ömrü (ay)",
+            "en": "Shelf life (months)"
+          },
+          "v": "36"
+        }
+      ],
+      "hs_code": "330499",
+      "unit": "pcs",
+      "moq": 4800,
+      "fob_port": "TRIST",
+      "lead_time_days": 25,
+      "units_per_carton": 48,
+      "carton_cbm": 0.011,
+      "carton_kg": 6.2,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 4800,
+          "unit_price_usd": 0.78
+        },
+        {
+          "min_qty": 19200,
+          "unit_price_usd": 0.72
+        },
+        {
+          "min_qty": 48000,
+          "unit_price_usd": 0.65
+        }
+      ],
+      "images": [
+        "images/products/crema-manos-100ml-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s7",
+      "category": "salud-y-cosmetica",
+      "slug": "jabon-oliva-125g",
+      "title": {
+        "es": "Jabón de aceite de oliva en barra 125 g",
+        "tr": "Zeytinyağlı sabun, 125 g kalıp",
+        "en": "Olive oil bar soap 125 g"
+      },
+      "description": {
+        "es": "Jabón sólido hecho por saponificación en caldera con 80 % de aceite de oliva, curado 4 semanas, sin colorantes. Barra de 125 g envuelta en papel; caja de 72 barras.",
+        "tr": "Kazanda sabunlaştırma ile üretilen, %80 zeytinyağlı, 4 hafta kürlenmiş, boyasız katı sabun. 125 g kalıp kâğıda sarılı; koli 72 adet.",
+        "en": "Solid soap made by kettle saponification with 80 % olive oil, cured for 4 weeks, no colourants. 125 g bar wrapped in paper; 72 bars per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Peso de la barra",
+            "tr": "Kalıp ağırlığı",
+            "en": "Bar weight"
+          },
+          "v": "125 g"
+        },
+        {
+          "k": {
+            "es": "Aceite de oliva",
+            "tr": "Zeytinyağı oranı",
+            "en": "Olive oil content"
+          },
+          "v": "80 %"
+        },
+        {
+          "k": {
+            "es": "Curado (semanas)",
+            "tr": "Kürlenme (hafta)",
+            "en": "Curing (weeks)"
+          },
+          "v": "4"
+        },
+        {
+          "k": {
+            "es": "Barras por caja",
+            "tr": "Koli başına kalıp",
+            "en": "Bars per carton"
+          },
+          "v": "72"
+        },
+        {
+          "k": {
+            "es": "Peso por caja",
+            "tr": "Koli ağırlığı",
+            "en": "Carton weight"
+          },
+          "v": "9,6 kg"
+        }
+      ],
+      "hs_code": "340111",
+      "unit": "pcs",
+      "moq": 3600,
+      "fob_port": "TRIZM",
+      "lead_time_days": 20,
+      "units_per_carton": 72,
+      "carton_cbm": 0.028,
+      "carton_kg": 9.6,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 3600,
+          "unit_price_usd": 0.6
+        },
+        {
+          "min_qty": 14400,
+          "unit_price_usd": 0.55
+        },
+        {
+          "min_qty": 43200,
+          "unit_price_usd": 0.49
+        }
+      ],
+      "images": [
+        "images/products/jabon-oliva-125g-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s7",
+      "category": "salud-y-cosmetica",
+      "slug": "jabon-laurel-150g",
+      "title": {
+        "es": "Jabón de laurel (tipo Alepo) 150 g, 20 % de aceite de laurel",
+        "tr": "Defne yağlı sabun (Halep tipi) 150 g, %20 defne",
+        "en": "Laurel soap (Aleppo type) 150 g, 20 % laurel oil"
+      },
+      "description": {
+        "es": "Jabón de aceite de oliva con 20 % de aceite de laurel, curado 6 meses, de piel oscura por fuera y verde por dentro. Barra de 150 g con sello grabado; caja de 60.",
+        "tr": "%20 defne yağlı zeytinyağı sabunu, 6 ay kürlenmiş, dışı koyu içi yeşil. 150 g kalıp, kabartma damgalı; koli 60 adet.",
+        "en": "Olive oil soap with 20 % laurel oil, cured for 6 months, dark outside and green inside. 150 g bar with embossed stamp; 60 per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Peso de la barra",
+            "tr": "Kalıp ağırlığı",
+            "en": "Bar weight"
+          },
+          "v": "150 g"
+        },
+        {
+          "k": {
+            "es": "Aceite de laurel",
+            "tr": "Defne yağı oranı",
+            "en": "Laurel oil content"
+          },
+          "v": "20 %"
+        },
+        {
+          "k": {
+            "es": "Curado (meses)",
+            "tr": "Kürlenme (ay)",
+            "en": "Curing (months)"
+          },
+          "v": "6"
+        },
+        {
+          "k": {
+            "es": "Barras por caja",
+            "tr": "Koli başına kalıp",
+            "en": "Bars per carton"
+          },
+          "v": "60"
+        },
+        {
+          "k": {
+            "es": "Peso por caja",
+            "tr": "Koli ağırlığı",
+            "en": "Carton weight"
+          },
+          "v": "9,4 kg"
+        }
+      ],
+      "hs_code": "340111",
+      "unit": "pcs",
+      "moq": 3000,
+      "fob_port": "TRIZM",
+      "lead_time_days": 25,
+      "units_per_carton": 60,
+      "carton_cbm": 0.026,
+      "carton_kg": 9.4,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 3000,
+          "unit_price_usd": 1.02
+        },
+        {
+          "min_qty": 12000,
+          "unit_price_usd": 0.95
+        },
+        {
+          "min_qty": 36000,
+          "unit_price_usd": 0.88
+        }
+      ],
+      "images": [
+        "images/products/jabon-laurel-150g-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s6",
+      "category": "maquinaria-y-equipos",
+      "slug": "mezcladora-concreto-350l",
+      "title": {
+        "es": "Mezcladora de concreto de tambor 350 L con motor eléctrico",
+        "tr": "Elektrik motorlu 350 L tamburlu beton mikseri",
+        "en": "Drum concrete mixer 350 L with electric motor"
+      },
+      "description": {
+        "es": "Mezcladora de tambor basculante de 350 L (rendimiento de 220 L por tanda), con motor de 1,5 kW monofásico a 120/220 V, 60 Hz, corona de hierro fundido y ruedas neumáticas. Se despacha en jaula de madera con el motor montado.",
+        "tr": "350 L (tanda başına 220 L) devrilir tamburlu mikser; 1,5 kW, 120/220 V 60 Hz monofaze motor, dökme demir kremayer ve havalı tekerlek. Motor takılı olarak ahşap kafeste sevk edilir.",
+        "en": "Tilting drum mixer of 350 L (220 L per batch) with a 1.5 kW single-phase motor at 120/220 V, 60 Hz, cast-iron ring gear and pneumatic wheels. Shipped in a wooden crate with the motor fitted."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Capacidad del tambor",
+            "tr": "Tambur kapasitesi",
+            "en": "Drum capacity"
+          },
+          "v": "350 L"
+        },
+        {
+          "k": {
+            "es": "Rendimiento por tanda",
+            "tr": "Tanda hacmi",
+            "en": "Output per batch"
+          },
+          "v": "220 L"
+        },
+        {
+          "k": {
+            "es": "Motor",
+            "tr": "Motor",
+            "en": "Motor"
+          },
+          "v": "1,5 kW / 60 Hz"
+        },
+        {
+          "k": {
+            "es": "Peso",
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "v": "128 kg"
+        },
+        {
+          "k": {
+            "es": "Dimensiones de la jaula",
+            "tr": "Kafes ölçüsü",
+            "en": "Crate size"
+          },
+          "v": "120 × 90 × 105 cm"
+        }
+      ],
+      "hs_code": "847439",
+      "unit": "pcs",
+      "moq": 5,
+      "fob_port": "TRMER",
+      "lead_time_days": 40,
+      "units_per_carton": 1,
+      "carton_cbm": 0.85,
+      "carton_kg": 142,
+      "sample_available": false,
+      "price_tiers": [
+        {
+          "min_qty": 5,
+          "unit_price_usd": 440
+        },
+        {
+          "min_qty": 20,
+          "unit_price_usd": 415
+        },
+        {
+          "min_qty": 60,
+          "unit_price_usd": 395
+        }
+      ],
+      "images": [
+        "images/products/mezcladora-concreto-350l-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s6",
+      "category": "maquinaria-y-equipos",
+      "slug": "equipo-presion-hidroforo-24l",
+      "title": {
+        "es": "Equipo hidroneumático con bomba jet de 1 HP y tanque de 24 L",
+        "tr": "1 HP jet pompalı, 24 L tanklı hidrofor",
+        "en": "Booster set with 1 HP jet pump and 24 L tank"
+      },
+      "description": {
+        "es": "Bomba jet autocebante con cuerpo de acero inoxidable montada sobre tanque hidroneumático de 24 L con membrana, presostato, manómetro y manguera flexible. Motor de 750 W a 120 V / 60 Hz. Para viviendas y pequeños comercios con baja presión de agua.",
+        "tr": "Paslanmaz gövdeli kendinden emişli jet pompa; membranlı 24 L hidrofor tankı, basınç şalteri, manometre ve esnek hortumla birlikte. 120 V / 60 Hz, 750 W motor. Şebeke basıncı düşük konut ve küçük işyerleri için.",
+        "en": "Self-priming jet pump with stainless steel body mounted on a 24 L membrane pressure tank, with pressure switch, gauge and flexible hose. 750 W motor at 120 V / 60 Hz. For homes and small shops with low mains pressure."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Potencia",
+            "tr": "Güç",
+            "en": "Power"
+          },
+          "v": "750 W (1 HP)"
+        },
+        {
+          "k": {
+            "es": "Caudal máx.",
+            "tr": "Maks. debi",
+            "en": "Max. flow"
+          },
+          "v": "3,6 m³/h"
+        },
+        {
+          "k": {
+            "es": "Altura máx.",
+            "tr": "Maks. basma yüksekliği",
+            "en": "Max. head"
+          },
+          "v": "42 m"
+        },
+        {
+          "k": {
+            "es": "Tanque",
+            "tr": "Tank",
+            "en": "Tank"
+          },
+          "v": "24 L"
+        },
+        {
+          "k": {
+            "es": "Tensión",
+            "tr": "Gerilim",
+            "en": "Voltage"
+          },
+          "v": "120 V / 60 Hz"
+        }
+      ],
+      "hs_code": "841370",
+      "unit": "pcs",
+      "moq": 50,
+      "fob_port": "TRMER",
+      "lead_time_days": 30,
+      "units_per_carton": 1,
+      "carton_cbm": 0.09,
+      "carton_kg": 19,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 50,
+          "unit_price_usd": 118
+        },
+        {
+          "min_qty": 250,
+          "unit_price_usd": 109
+        },
+        {
+          "min_qty": 1000,
+          "unit_price_usd": 101
+        }
+      ],
+      "images": [
+        "images/products/equipo-presion-hidroforo-24l-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s6",
+      "category": "maquinaria-y-equipos",
+      "slug": "bomba-agua-centrifuga-1hp",
+      "title": {
+        "es": "Bomba de agua centrífuga de 1 HP, rotor de latón",
+        "tr": "1 HP santrifüj su pompası, pirinç pervane",
+        "en": "Centrifugal water pump 1 HP, brass impeller"
+      },
+      "description": {
+        "es": "Bomba centrífuga monofásica de 0,75 kW (1 HP) a 120 V / 60 Hz, rotor de latón, succión y descarga de 1\" y sello mecánico de cerámica. Altura máxima de 38 m y caudal de 70 L/min. Caja de 2 unidades.",
+        "tr": "120 V / 60 Hz, 0,75 kW (1 HP) monofaze santrifüj pompa; pirinç pervane, 1\" emme ve basma, seramik mekanik salmastra. 38 m azami basma yüksekliği, 70 L/dk debi. Koli 2 adet.",
+        "en": "Single-phase centrifugal pump of 0.75 kW (1 HP) at 120 V / 60 Hz, brass impeller, 1\" suction and discharge and ceramic mechanical seal. Maximum head 38 m and flow 70 L/min. 2 units per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Potencia",
+            "tr": "Güç",
+            "en": "Power"
+          },
+          "v": "0,75 kW (1 HP)"
+        },
+        {
+          "k": {
+            "es": "Altura máxima",
+            "tr": "Azami yükseklik",
+            "en": "Max. head"
+          },
+          "v": "38 m"
+        },
+        {
+          "k": {
+            "es": "Caudal máximo",
+            "tr": "Azami debi",
+            "en": "Max. flow"
+          },
+          "v": "70 L/min"
+        },
+        {
+          "k": {
+            "es": "Conexiones",
+            "tr": "Bağlantılar",
+            "en": "Connections"
+          },
+          "v": "1\" BSP"
+        },
+        {
+          "k": {
+            "es": "Peso por unidad",
+            "tr": "Adet ağırlığı",
+            "en": "Weight per unit"
+          },
+          "v": "10,8 kg"
+        }
+      ],
+      "hs_code": "841370",
+      "unit": "pcs",
+      "moq": 100,
+      "fob_port": "TRMER",
+      "lead_time_days": 30,
+      "units_per_carton": 2,
+      "carton_cbm": 0.045,
+      "carton_kg": 22.5,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 100,
+          "unit_price_usd": 36
+        },
+        {
+          "min_qty": 500,
+          "unit_price_usd": 34
+        },
+        {
+          "min_qty": 2000,
+          "unit_price_usd": 31.5
+        }
+      ],
+      "images": [
+        "images/products/bomba-agua-centrifuga-1hp-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s6",
+      "category": "maquinaria-y-equipos",
+      "slug": "motobomba-diesel-3-pulgadas",
+      "title": {
+        "es": "Motobomba diésel de 3″ para agua, 6 HP, arranque eléctrico",
+        "tr": "3″ dizel su motopompu, 6 HP, marşlı",
+        "en": "3″ diesel water pump, 6 HP, electric start"
+      },
+      "description": {
+        "es": "Bomba centrífuga autocebante de aluminio acoplada a motor diésel monocilíndrico de 6 HP enfriado por aire, con arranque eléctrico y manual. Bastidor tubular de acero con soportes antivibración. Para riego, drenaje de obras y llenado de tanques.",
+        "tr": "Hava soğutmalı, tek silindirli 6 HP dizel motora bağlı alüminyum gövdeli kendinden emişli santrifüj pompa; marşlı ve ipli çalıştırma. Titreşim takozlu çelik boru şase. Sulama, şantiye drenajı ve depo doldurma için.",
+        "en": "Self-priming aluminium centrifugal pump coupled to a 6 HP air-cooled single-cylinder diesel engine with electric and recoil start. Tubular steel frame on anti-vibration mounts. For irrigation, site dewatering and tank filling."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Succión / descarga",
+            "tr": "Emme / basma",
+            "en": "Suction / discharge"
+          },
+          "v": "3″ (80 mm)"
+        },
+        {
+          "k": {
+            "es": "Caudal máx.",
+            "tr": "Maks. debi",
+            "en": "Max. flow"
+          },
+          "v": "60 m³/h"
+        },
+        {
+          "k": {
+            "es": "Altura máx.",
+            "tr": "Maks. basma yüksekliği",
+            "en": "Max. head"
+          },
+          "v": "26 m"
+        },
+        {
+          "k": {
+            "es": "Motor",
+            "tr": "Motor",
+            "en": "Engine"
+          },
+          "v": "6 HP, 296 cc"
+        },
+        {
+          "k": {
+            "es": "Peso",
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "v": "48 kg"
+        }
+      ],
+      "hs_code": "841370",
+      "unit": "pcs",
+      "moq": 20,
+      "fob_port": "TRMER",
+      "lead_time_days": 35,
+      "units_per_carton": 1,
+      "carton_cbm": 0.17,
+      "carton_kg": 55,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 20,
+          "unit_price_usd": 385
+        },
+        {
+          "min_qty": 100,
+          "unit_price_usd": 360
+        },
+        {
+          "min_qty": 400,
+          "unit_price_usd": 335
+        }
+      ],
+      "images": [
+        "images/products/motobomba-diesel-3-pulgadas-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s2",
+      "category": "mobiliario",
+      "slug": "silla-comedor-madera",
+      "title": {
+        "es": "Silla de comedor de madera de haya con asiento tapizado",
+        "tr": "Kayın ahşap yemek sandalyesi, döşemeli oturum",
+        "en": "Beech wood dining chair with upholstered seat"
+      },
+      "description": {
+        "es": "Silla de haya maciza con acabado de laca poliuretano, asiento tapizado en tela antimanchas sobre espuma de 30 kg/m³. Se despacha desarmada en cajas de 4 unidades; incluye herrajes y llave allen.",
+        "tr": "Poliüretan vernikli masif kayın sandalye; 30 kg/m³ süngerli, lekeye dayanıklı kumaş döşemeli oturum. Demonte, 4’lü kolilerde sevk edilir; bağlantı elemanları ve alyan anahtar dahildir.",
+        "en": "Solid beech chair with polyurethane lacquer finish and a seat upholstered in stain-resistant fabric over 30 kg/m³ foam. Shipped knocked down in cartons of 4; fittings and Allen key included."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Madera",
+            "tr": "Ahşap",
+            "en": "Wood"
+          },
+          "v": "Fagus sylvatica"
+        },
+        {
+          "k": {
+            "es": "Altura del asiento",
+            "tr": "Oturum yüksekliği",
+            "en": "Seat height"
+          },
+          "v": "46 cm"
+        },
+        {
+          "k": {
+            "es": "Dimensiones",
+            "tr": "Ölçüler",
+            "en": "Dimensions"
+          },
+          "v": "45 × 52 × 91 cm"
+        },
+        {
+          "k": {
+            "es": "Carga máxima",
+            "tr": "Azami yük",
+            "en": "Max. load"
+          },
+          "v": "120 kg"
+        },
+        {
+          "k": {
+            "es": "Peso por silla",
+            "tr": "Sandalye ağırlığı",
+            "en": "Weight per chair"
+          },
+          "v": "5,3 kg"
+        }
+      ],
+      "hs_code": "940169",
+      "unit": "pcs",
+      "moq": 200,
+      "fob_port": "TRMER",
+      "lead_time_days": 40,
+      "units_per_carton": 4,
+      "carton_cbm": 0.13,
+      "carton_kg": 22,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 200,
+          "unit_price_usd": 18.5
+        },
+        {
+          "min_qty": 1000,
+          "unit_price_usd": 17.2
+        },
+        {
+          "min_qty": 4000,
+          "unit_price_usd": 16
+        }
+      ],
+      "images": [
+        "images/products/silla-comedor-madera-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s2",
+      "category": "mobiliario",
+      "slug": "escritorio-oficina-140",
+      "title": {
+        "es": "Escritorio de oficina 140 × 70 cm, melamina de 25 mm",
+        "tr": "Ofis çalışma masası 140 × 70 cm, 25 mm melamin",
+        "en": "Office desk 140 × 70 cm, 25 mm melamine"
+      },
+      "description": {
+        "es": "Escritorio con tablero de MDF melaminizado de 25 mm con canto ABS de 2 mm, estructura metálica con patas niveladoras y pasacables. Se despacha plano en una caja; colores nogal, wengué y blanco.",
+        "tr": "2 mm ABS kantlı 25 mm melaminli MDF tabla, ayar ayaklı metal iskelet ve kablo deliği. Tek koli içinde düz paket sevk edilir; ceviz, venge ve beyaz renk.",
+        "en": "Desk with 25 mm melamine-faced MDF top and 2 mm ABS edging, metal frame with levelling feet and cable grommet. Shipped flat in one carton; walnut, wenge and white."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Medidas",
+            "tr": "Ölçü",
+            "en": "Size"
+          },
+          "v": "140 × 70 × 75 cm"
+        },
+        {
+          "k": {
+            "es": "Tablero",
+            "tr": "Tabla",
+            "en": "Top"
+          },
+          "v": "25 mm MDF E1"
+        },
+        {
+          "k": {
+            "es": "Canto",
+            "tr": "Kenar bandı",
+            "en": "Edging"
+          },
+          "v": "ABS 2 mm"
+        },
+        {
+          "k": {
+            "es": "Carga máxima",
+            "tr": "Azami yük",
+            "en": "Max. load"
+          },
+          "v": "80 kg"
+        },
+        {
+          "k": {
+            "es": "Peso",
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "v": "38 kg"
+        }
+      ],
+      "hs_code": "940330",
+      "unit": "pcs",
+      "moq": 100,
+      "fob_port": "TRMER",
+      "lead_time_days": 40,
+      "units_per_carton": 1,
+      "carton_cbm": 0.12,
+      "carton_kg": 39,
+      "sample_available": false,
+      "price_tiers": [
+        {
+          "min_qty": 100,
+          "unit_price_usd": 62
+        },
+        {
+          "min_qty": 500,
+          "unit_price_usd": 58
+        },
+        {
+          "min_qty": 2000,
+          "unit_price_usd": 54
+        }
+      ],
+      "images": [
+        "images/products/escritorio-oficina-140-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s2",
+      "category": "mobiliario",
+      "slug": "butaca-tapizada-capitone",
+      "title": {
+        "es": "Butaca tapizada capitoné con patas de haya lacadas",
+        "tr": "Kapitone döşemeli berjer, lake kayın ayaklı",
+        "en": "Button-tufted upholstered armchair with lacquered beech legs"
+      },
+      "description": {
+        "es": "Butaca con estructura de haya y contrachapado, respaldo capitoné, espuma de 32 kg/m³ y tela tipo terciopelo antimanchas. Patas torneadas de haya maciza lacadas en blanco, desmontables para el envío. Disponible en 6 colores de tela.",
+        "tr": "Kayın ve kontrplak iskeletli, kapitone sırtlı berjer; 32 kg/m³ sünger ve leke tutmaz kadife kumaş. Beyaz lake masif kayın torna ayaklar sevkiyat için sökülür. 6 kumaş rengi.",
+        "en": "Armchair with beech and plywood frame, button-tufted back, 32 kg/m³ foam and stain-resistant velvet-type fabric. Turned solid beech legs lacquered white, detachable for shipping. Available in 6 fabric colours."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Medidas",
+            "tr": "Ölçü",
+            "en": "Size"
+          },
+          "v": "66 × 68 × 92 cm"
+        },
+        {
+          "k": {
+            "es": "Altura de asiento",
+            "tr": "Oturma yüksekliği",
+            "en": "Seat height"
+          },
+          "v": "47 cm"
+        },
+        {
+          "k": {
+            "es": "Espuma",
+            "tr": "Sünger",
+            "en": "Foam"
+          },
+          "v": "32 kg/m³"
+        },
+        {
+          "k": {
+            "es": "Peso",
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "v": "17 kg"
+        },
+        {
+          "k": {
+            "es": "Colores de tela",
+            "tr": "Kumaş rengi",
+            "en": "Fabric colours"
+          },
+          "v": "6"
+        }
+      ],
+      "hs_code": "940161",
+      "unit": "pcs",
+      "moq": 60,
+      "fob_port": "TRMER",
+      "lead_time_days": 40,
+      "units_per_carton": 1,
+      "carton_cbm": 0.32,
+      "carton_kg": 20,
+      "sample_available": false,
+      "price_tiers": [
+        {
+          "min_qty": 60,
+          "unit_price_usd": 112
+        },
+        {
+          "min_qty": 300,
+          "unit_price_usd": 104
+        },
+        {
+          "min_qty": 1200,
+          "unit_price_usd": 97
+        }
+      ],
+      "images": [
+        "images/products/butaca-tapizada-capitone-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s2",
+      "category": "mobiliario",
+      "slug": "sofa-3-plazas",
+      "title": {
+        "es": "Sofá de 3 plazas con estructura de madera y tela antimanchas",
+        "tr": "Ahşap iskeletli 3 kişilik kanepe, leke tutmaz kumaş",
+        "en": "3-seater sofa with wooden frame and stain-resistant fabric"
+      },
+      "description": {
+        "es": "Sofá de 3 plazas de 205 cm con estructura de madera de pino secada en horno, resortes ondulados, espuma de 28 kg/m³ y patas de madera. Respaldo desmontable para reducir el volumen de transporte. Un sofá por caja.",
+        "tr": "205 cm 3 kişilik kanepe; fırın kurutmalı çam iskelet, dalgalı yaylar, 28 kg/m³ sünger ve ahşap ayaklar. Sırt kısmı sökülerek nakliye hacmi düşürülür. Kolide 1 kanepe.",
+        "en": "205 cm 3-seater sofa with kiln-dried pine frame, sinuous springs, 28 kg/m³ foam and wooden legs. Backrest detaches to reduce shipping volume. One sofa per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Medidas",
+            "tr": "Ölçü",
+            "en": "Size"
+          },
+          "v": "205 × 88 × 85 cm"
+        },
+        {
+          "k": {
+            "es": "Estructura",
+            "tr": "İskelet",
+            "en": "Frame"
+          },
+          "v": "Pino secado en horno"
+        },
+        {
+          "k": {
+            "es": "Densidad de espuma",
+            "tr": "Sünger yoğunluğu",
+            "en": "Foam density"
+          },
+          "v": "28 kg/m³"
+        },
+        {
+          "k": {
+            "es": "Carga máxima",
+            "tr": "Azami yük",
+            "en": "Max. load"
+          },
+          "v": "300 kg"
+        },
+        {
+          "k": {
+            "es": "Peso",
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "v": "46 kg"
+        }
+      ],
+      "hs_code": "940161",
+      "unit": "pcs",
+      "moq": 30,
+      "fob_port": "TRMER",
+      "lead_time_days": 45,
+      "units_per_carton": 1,
+      "carton_cbm": 0.95,
+      "carton_kg": 49,
+      "sample_available": false,
+      "price_tiers": [
+        {
+          "min_qty": 30,
+          "unit_price_usd": 225
+        },
+        {
+          "min_qty": 120,
+          "unit_price_usd": 210
+        },
+        {
+          "min_qty": 480,
+          "unit_price_usd": 196
+        }
+      ],
+      "images": [
+        "images/products/sofa-3-plazas-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s10",
+      "category": "empaque-y-plasticos",
+      "slug": "pelicula-estirable-500mm",
+      "title": {
+        "es": "Película estirable manual 500 mm × 23 µm, rollo de 2,5 kg",
+        "tr": "El tipi streç film 500 mm × 23 µm, 2,5 kg rulo",
+        "en": "Hand stretch film 500 mm × 23 µm, 2.5 kg roll"
+      },
+      "description": {
+        "es": "Película estirable LLDPE para paletizar, ancho 500 mm, espesor 23 µm, alargamiento mínimo del 250 %, con núcleo de cartón de 50 mm. Rollo de 2,5 kg netos; caja de 6 rollos, 48 cajas por palet.",
+        "tr": "Paletleme için LLDPE streç film; 500 mm genişlik, 23 µm kalınlık, en az %250 uzama, 50 mm karton göbek. Rulo net 2,5 kg; koli 6 rulo, palette 48 koli.",
+        "en": "LLDPE stretch film for palletising, 500 mm wide, 23 µm thick, minimum elongation 250 %, 50 mm cardboard core. 2.5 kg net roll; 6 rolls per carton, 48 cartons per pallet."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Ancho",
+            "tr": "Genişlik",
+            "en": "Width"
+          },
+          "v": "500 mm"
+        },
+        {
+          "k": {
+            "es": "Espesor",
+            "tr": "Kalınlık",
+            "en": "Thickness"
+          },
+          "v": "23 µm"
+        },
+        {
+          "k": {
+            "es": "Peso neto por rollo",
+            "tr": "Rulo net ağırlığı",
+            "en": "Net weight per roll"
+          },
+          "v": "2,5 kg"
+        },
+        {
+          "k": {
+            "es": "Alargamiento",
+            "tr": "Uzama",
+            "en": "Elongation"
+          },
+          "v": "≥ 250 %"
+        },
+        {
+          "k": {
+            "es": "Núcleo",
+            "tr": "Göbek",
+            "en": "Core"
+          },
+          "v": "Ø 50 mm"
+        }
+      ],
+      "hs_code": "392010",
+      "unit": "pcs",
+      "moq": 600,
+      "fob_port": "TRMER",
+      "lead_time_days": 14,
+      "units_per_carton": 6,
+      "carton_cbm": 0.06,
+      "carton_kg": 15.8,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 600,
+          "unit_price_usd": 5.8
+        },
+        {
+          "min_qty": 3000,
+          "unit_price_usd": 5.5
+        },
+        {
+          "min_qty": 12000,
+          "unit_price_usd": 5.2
+        }
+      ],
+      "images": [
+        "images/products/pelicula-estirable-500mm-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s10",
+      "category": "empaque-y-plasticos",
+      "slug": "bolsas-opp-solapa-adhesiva",
+      "title": {
+        "es": "Bolsas transparentes de BOPP con solapa adhesiva y eurohueco, caja de 1.000",
+        "tr": "Yapışkan bantlı, euro askılı şeffaf OPP poşet, 1.000’lik kutu",
+        "en": "Clear BOPP bags with adhesive flap and euro hole, box of 1,000"
+      },
+      "description": {
+        "es": "Bolsas de polipropileno biorientado de 35 µm con cierre adhesivo reposicionable y cabecera blanca con eurohueco para exhibidor. Alta transparencia, para textiles, accesorios y repuestos pequeños. Medidas estándar de 6 × 15 a 20 × 30 cm; impresión de la cabecera a pedido.",
+        "tr": "35 µm çift yönlü polipropilen poşet; tekrar kapanabilir yapışkan bant ve euro askı delikli beyaz başlık. Yüksek şeffaflık; tekstil, aksesuar ve küçük yedek parça ambalajı için. Standart ölçüler 6 × 15 ile 20 × 30 cm arası; başlığa baskı siparişle yapılır.",
+        "en": "35 µm biaxially oriented polypropylene bags with resealable adhesive flap and white header with euro hole for display hooks. High clarity, for textiles, accessories and small spare parts. Standard sizes from 6 × 15 to 20 × 30 cm; header printing on request."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Espesor",
+            "tr": "Kalınlık",
+            "en": "Thickness"
+          },
+          "v": "35 µm"
+        },
+        {
+          "k": {
+            "es": "Medidas",
+            "tr": "Ölçü",
+            "en": "Size"
+          },
+          "v": "6 × 15 – 20 × 30 cm"
+        },
+        {
+          "k": {
+            "es": "Material",
+            "tr": "Malzeme",
+            "en": "Material"
+          },
+          "v": "BOPP"
+        },
+        {
+          "k": {
+            "es": "Bolsas por caja",
+            "tr": "Kutudaki adet",
+            "en": "Bags per box"
+          },
+          "v": "1.000"
+        },
+        {
+          "k": {
+            "es": "Cajas por bulto",
+            "tr": "Koli başına kutu",
+            "en": "Boxes per carton"
+          },
+          "v": "10"
+        }
+      ],
+      "hs_code": "392329",
+      "unit": "box",
+      "moq": 200,
+      "fob_port": "TRMER",
+      "lead_time_days": 15,
+      "units_per_carton": 10,
+      "carton_cbm": 0.035,
+      "carton_kg": 9,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 200,
+          "unit_price_usd": 11.5
+        },
+        {
+          "min_qty": 1000,
+          "unit_price_usd": 10.6
+        },
+        {
+          "min_qty": 4000,
+          "unit_price_usd": 9.8
+        }
+      ],
+      "images": [
+        "images/products/bolsas-opp-solapa-adhesiva-1.jpg",
+        "images/products/bolsas-opp-solapa-adhesiva-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s10",
+      "category": "empaque-y-plasticos",
+      "slug": "envase-redondo-pp-con-tapa",
+      "title": {
+        "es": "Envases redondos de PP con tapa hermética, 500 ml, caja de 500",
+        "tr": "Kapaklı yuvarlak PP şarküteri kabı, 500 ml, 500’lük koli",
+        "en": "Round PP deli containers with tight lid, 500 ml, case of 500"
+      },
+      "description": {
+        "es": "Envases transparentes de polipropileno inyectado con tapa a presión, aptos para microondas, congelador y contacto con alimentos. Para comida para llevar, granos, aceitunas y salsas en supermercados y restaurantes. También en 250, 750 y 1.000 ml.",
+        "tr": "Enjeksiyon polipropilen, geçme kapaklı şeffaf kap; mikrodalga, dondurucu ve gıda temasına uygun. Paket servis, bakliyat, zeytin ve soslar için market ve restoranlara. 250, 750 ve 1.000 ml seçenekleri de var.",
+        "en": "Clear injection-moulded polypropylene containers with snap-on lid, microwave, freezer and food-contact safe. For takeaway, grains, olives and sauces in supermarkets and restaurants. Also in 250, 750 and 1,000 ml."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Capacidad",
+            "tr": "Hacim",
+            "en": "Capacity"
+          },
+          "v": "500 ml"
+        },
+        {
+          "k": {
+            "es": "Diámetro",
+            "tr": "Çap",
+            "en": "Diameter"
+          },
+          "v": "117 mm"
+        },
+        {
+          "k": {
+            "es": "Material",
+            "tr": "Malzeme",
+            "en": "Material"
+          },
+          "v": "PP"
+        },
+        {
+          "k": {
+            "es": "Temperatura de uso",
+            "tr": "Kullanım sıcaklığı",
+            "en": "Service temperature"
+          },
+          "v": "−20…+110 °C"
+        },
+        {
+          "k": {
+            "es": "Envases por caja",
+            "tr": "Kolideki adet",
+            "en": "Containers per case"
+          },
+          "v": "500"
+        }
+      ],
+      "hs_code": "392310",
+      "unit": "box",
+      "moq": 100,
+      "fob_port": "TRMER",
+      "lead_time_days": 15,
+      "units_per_carton": 1,
+      "carton_cbm": 0.09,
+      "carton_kg": 9.5,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 100,
+          "unit_price_usd": 27
+        },
+        {
+          "min_qty": 500,
+          "unit_price_usd": 25
+        },
+        {
+          "min_qty": 2000,
+          "unit_price_usd": 23.5
+        }
+      ],
+      "images": [
+        "images/products/envase-redondo-pp-con-tapa-1.jpg",
+        "images/products/envase-redondo-pp-con-tapa-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s10",
+      "category": "empaque-y-plasticos",
+      "slug": "caja-plastica-apilable-60l",
+      "title": {
+        "es": "Caja plástica apilable y encajable de 60 L, 600 × 400 × 320 mm",
+        "tr": "İç içe geçen istiflenebilir plastik kasa 60 L, 600 × 400 × 320 mm",
+        "en": "Stackable nestable plastic crate 60 L, 600 × 400 × 320 mm"
+      },
+      "description": {
+        "es": "Caja de PP reciclado grado no alimentario con asas laterales, base reforzada con nervaduras y apilable en 10 niveles. Se encaja una dentro de otra para el transporte (fardo de 10 cajas). Carga estática de 80 kg.",
+        "tr": "Gıda dışı geri dönüştürülmüş PP, yan tutamaklı, nervürlü takviyeli tabanlı, 10 kat istiflenebilir kasa. Taşımada iç içe geçer (10 kasa balya). 80 kg statik yük.",
+        "en": "Non-food recycled PP crate with side handles and ribbed reinforced base, stackable 10 high. Nests for transport (bundle of 10 crates). Static load 80 kg."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Medidas exteriores",
+            "tr": "Dış ölçü",
+            "en": "Outer size"
+          },
+          "v": "600 × 400 × 320 mm"
+        },
+        {
+          "k": {
+            "es": "Capacidad",
+            "tr": "Kapasite",
+            "en": "Capacity"
+          },
+          "v": "60 L"
+        },
+        {
+          "k": {
+            "es": "Carga estática",
+            "tr": "Statik yük",
+            "en": "Static load"
+          },
+          "v": "80 kg"
+        },
+        {
+          "k": {
+            "es": "Peso por caja",
+            "tr": "Kasa ağırlığı",
+            "en": "Weight per crate"
+          },
+          "v": "3,6 kg"
+        },
+        {
+          "k": {
+            "es": "Cajas por fardo",
+            "tr": "Balyada kasa",
+            "en": "Crates per bundle"
+          },
+          "v": "10"
+        }
+      ],
+      "hs_code": "392310",
+      "unit": "pcs",
+      "moq": 200,
+      "fob_port": "TRMER",
+      "lead_time_days": 20,
+      "units_per_carton": 10,
+      "carton_cbm": 0.3,
+      "carton_kg": 37,
+      "sample_available": false,
+      "price_tiers": [
+        {
+          "min_qty": 200,
+          "unit_price_usd": 6.3
+        },
+        {
+          "min_qty": 1000,
+          "unit_price_usd": 5.9
+        },
+        {
+          "min_qty": 5000,
+          "unit_price_usd": 5.4
+        }
+      ],
+      "images": [
+        "images/products/caja-plastica-apilable-60l-1.jpg",
+        "images/products/caja-plastica-apilable-60l-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s8",
+      "category": "horeca",
+      "slug": "bol-mezclador-inox",
+      "title": {
+        "es": "Bol mezclador de acero inoxidable 28 cm, 4,5 L",
+        "tr": "Paslanmaz çelik karıştırma kasesi 28 cm, 4,5 L",
+        "en": "Stainless steel mixing bowl 28 cm, 4.5 L"
+      },
+      "description": {
+        "es": "Bol de acero 304 embutido en una sola pieza, de 0,6 mm, con borde enrollado y fondo plano que no se vuelca. Apilable y apto para lavavajillas industrial. Para cocinas de restaurantes, panaderías y comedores; serie de 16 a 40 cm.",
+        "tr": "0,6 mm 304 paslanmaz çelikten tek parça derin çekme kase; kıvrık kenarlı, devrilmeyen düz tabanlı. İstiflenir, endüstriyel bulaşık makinesine uygundur. Restoran mutfakları, fırınlar ve yemekhaneler için; 16–40 cm serisi.",
+        "en": "One-piece deep-drawn bowl in 0.6 mm 304 steel with rolled rim and a flat, stable base. Stackable and safe in commercial dishwashers. For restaurant kitchens, bakeries and canteens; range from 16 to 40 cm."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Diámetro",
+            "tr": "Çap",
+            "en": "Diameter"
+          },
+          "v": "28 cm"
+        },
+        {
+          "k": {
+            "es": "Capacidad",
+            "tr": "Hacim",
+            "en": "Capacity"
+          },
+          "v": "4,5 L"
+        },
+        {
+          "k": {
+            "es": "Acero",
+            "tr": "Çelik",
+            "en": "Steel"
+          },
+          "v": "AISI 304, 0,6 mm"
+        },
+        {
+          "k": {
+            "es": "Piezas por caja",
+            "tr": "Koli başına adet",
+            "en": "Pieces per carton"
+          },
+          "v": "36"
+        }
+      ],
+      "hs_code": "732393",
+      "unit": "pcs",
+      "moq": 300,
+      "fob_port": "TRMER",
+      "lead_time_days": 25,
+      "units_per_carton": 36,
+      "carton_cbm": 0.05,
+      "carton_kg": 14,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 300,
+          "unit_price_usd": 4.3
+        },
+        {
+          "min_qty": 1500,
+          "unit_price_usd": 3.95
+        },
+        {
+          "min_qty": 6000,
+          "unit_price_usd": 3.65
+        }
+      ],
+      "images": [
+        "images/products/bol-mezclador-inox-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s8",
+      "category": "horeca",
+      "slug": "olla-industrial-40l",
+      "title": {
+        "es": "Olla industrial de acero inoxidable 304 con tapa, 40 L",
+        "tr": "Kapaklı 304 paslanmaz çelik endüstriyel tencere, 40 L",
+        "en": "Industrial stockpot in 304 stainless steel with lid, 40 L"
+      },
+      "description": {
+        "es": "Olla de 40 L (Ø 40 × 32 cm) con fondo triple encapsulado de aluminio apto para inducción, asas remachadas y tapa. Paredes de 1,0 mm. Se despacha una por caja de cartón.",
+        "tr": "40 L (Ø 40 × 32 cm), indüksiyona uygun alüminyum kapsüllü üç katlı taban, perçinli kulplar ve kapaklı tencere. 1,0 mm cidar. Her biri ayrı karton kolide.",
+        "en": "40 L pot (Ø 40 × 32 cm) with induction-ready triple encapsulated aluminium base, riveted handles and lid. 1.0 mm walls. One per carton."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Capacidad",
+            "tr": "Kapasite",
+            "en": "Capacity"
+          },
+          "v": "40 L"
+        },
+        {
+          "k": {
+            "es": "Diámetro × altura",
+            "tr": "Çap × yükseklik",
+            "en": "Diameter × height"
+          },
+          "v": "Ø 40 × 32 cm"
+        },
+        {
+          "k": {
+            "es": "Espesor de pared",
+            "tr": "Cidar kalınlığı",
+            "en": "Wall thickness"
+          },
+          "v": "1,0 mm"
+        },
+        {
+          "k": {
+            "es": "Inducción",
+            "tr": "İndüksiyon",
+            "en": "Induction"
+          },
+          "v": "Sí / Evet / Yes"
+        },
+        {
+          "k": {
+            "es": "Peso",
+            "tr": "Ağırlık",
+            "en": "Weight"
+          },
+          "v": "6,2 kg"
+        }
+      ],
+      "hs_code": "732393",
+      "unit": "pcs",
+      "moq": 24,
+      "fob_port": "TRMER",
+      "lead_time_days": 30,
+      "units_per_carton": 1,
+      "carton_cbm": 0.07,
+      "carton_kg": 6.8,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 24,
+          "unit_price_usd": 66
+        },
+        {
+          "min_qty": 120,
+          "unit_price_usd": 62
+        },
+        {
+          "min_qty": 480,
+          "unit_price_usd": 57
+        }
+      ],
+      "images": [
+        "images/products/olla-industrial-40l-1.jpg"
+      ]
+    },
+    {
+      "supplier": "s8",
+      "category": "horeca",
+      "slug": "juego-cubiertos-inox-5-piezas",
+      "title": {
+        "es": "Juego de cubiertos de acero inoxidable 18/10, 5 piezas, línea hotelera",
+        "tr": "18/10 paslanmaz çatal-bıçak takımı, 5 parça, otel serisi",
+        "en": "18/10 stainless steel cutlery set, 5 pieces, hotel line"
+      },
+      "description": {
+        "es": "Cubiertos de acero 18/10 con acabado espejo y mango ergonómico: cuchara y tenedor de mesa, cuchillo de mesa con filo dentado, tenedor de postre y cucharita. Resisten el lavavajillas industrial. Se venden por juego y también por docena de cada pieza.",
+        "tr": "Ayna parlak, ergonomik saplı 18/10 paslanmaz çatal-bıçak: yemek kaşığı ve çatalı, tırtıklı yemek bıçağı, tatlı çatalı ve çay kaşığı. Endüstriyel bulaşık makinesine dayanıklıdır. Takım olarak ve her parça düzine olarak satılır.",
+        "en": "Mirror-polished 18/10 steel cutlery with ergonomic handles: table spoon and fork, serrated table knife, dessert fork and teaspoon. Withstands commercial dishwashers. Sold by the set and also by the dozen per piece."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Acero",
+            "tr": "Çelik",
+            "en": "Steel"
+          },
+          "v": "AISI 304 (18/10)"
+        },
+        {
+          "k": {
+            "es": "Espesor",
+            "tr": "Kalınlık",
+            "en": "Thickness"
+          },
+          "v": "2,5 mm"
+        },
+        {
+          "k": {
+            "es": "Largo del cuchillo",
+            "tr": "Bıçak boyu",
+            "en": "Knife length"
+          },
+          "v": "23 cm"
+        },
+        {
+          "k": {
+            "es": "Piezas por juego",
+            "tr": "Takımdaki parça",
+            "en": "Pieces per set"
+          },
+          "v": "5"
+        },
+        {
+          "k": {
+            "es": "Juegos por caja",
+            "tr": "Koli başına takım",
+            "en": "Sets per carton"
+          },
+          "v": "24"
+        }
+      ],
+      "hs_code": "821520",
+      "unit": "set",
+      "moq": 600,
+      "fob_port": "TRMER",
+      "lead_time_days": 30,
+      "units_per_carton": 24,
+      "carton_cbm": 0.03,
+      "carton_kg": 9.5,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 600,
+          "unit_price_usd": 6.8
+        },
+        {
+          "min_qty": 3000,
+          "unit_price_usd": 6.3
+        },
+        {
+          "min_qty": 12000,
+          "unit_price_usd": 5.9
+        }
+      ],
+      "images": [
+        "images/products/juego-cubiertos-inox-5-piezas-1.jpg",
+        "images/products/juego-cubiertos-inox-5-piezas-2.jpg"
+      ]
+    },
+    {
+      "supplier": "s8",
+      "category": "horeca",
+      "slug": "colador-malla-inox",
+      "title": {
+        "es": "Colador de malla fina de acero inoxidable 20 cm con mango",
+        "tr": "Saplı ince telli paslanmaz süzgeç 20 cm",
+        "en": "Fine-mesh stainless steel strainer 20 cm with handle"
+      },
+      "description": {
+        "es": "Colador de doble malla de acero 304 con aro reforzado, mango tubular soldado y gancho de apoyo para ollas. Para salsas, caldos y harina en cocinas profesionales. Serie de 8 a 24 cm.",
+        "tr": "Çift telli 304 paslanmaz süzgeç; takviyeli çember, kaynaklı boru sap ve tencereye dayama kancası. Profesyonel mutfaklarda sos, et suyu ve un için. 8–24 cm serisi.",
+        "en": "Double-mesh 304 steel strainer with reinforced rim, welded tubular handle and pot-rest hook. For sauces, stocks and flour in professional kitchens. Range from 8 to 24 cm."
+      },
+      "specs": [
+        {
+          "k": {
+            "es": "Diámetro",
+            "tr": "Çap",
+            "en": "Diameter"
+          },
+          "v": "20 cm"
+        },
+        {
+          "k": {
+            "es": "Malla",
+            "tr": "Tel aralığı",
+            "en": "Mesh"
+          },
+          "v": "0,5 mm"
+        },
+        {
+          "k": {
+            "es": "Largo total",
+            "tr": "Toplam boy",
+            "en": "Overall length"
+          },
+          "v": "42 cm"
+        },
+        {
+          "k": {
+            "es": "Acero",
+            "tr": "Çelik",
+            "en": "Steel"
+          },
+          "v": "AISI 304"
+        },
+        {
+          "k": {
+            "es": "Piezas por caja",
+            "tr": "Koli başına adet",
+            "en": "Pieces per carton"
+          },
+          "v": "48"
+        }
+      ],
+      "hs_code": "732393",
+      "unit": "pcs",
+      "moq": 480,
+      "fob_port": "TRMER",
+      "lead_time_days": 25,
+      "units_per_carton": 48,
+      "carton_cbm": 0.08,
+      "carton_kg": 11,
+      "sample_available": true,
+      "price_tiers": [
+        {
+          "min_qty": 480,
+          "unit_price_usd": 3.1
+        },
+        {
+          "min_qty": 2400,
+          "unit_price_usd": 2.85
+        },
+        {
+          "min_qty": 9600,
+          "unit_price_usd": 2.6
+        }
+      ],
+      "images": [
+        "images/products/colador-malla-inox-1.jpg"
+      ]
+    }
+  ],
+  "buyers": [
+    {
+      "key": "b1",
+      "email": "comprador@trato.test",
+      "contact_name": "Luis Alberto Mendoza",
+      "name": "Distribuidora Andina Los Próceres, C.A.",
+      "slug": "distribuidora-andina-los-proceres",
+      "region": "Distrito Capital",
+      "city": "Caracas",
+      "about": "Distribuidora de alimentos secos y artículos del hogar con depósito en Guarenas. Atiende unos 140 abastos y supermercados independientes de Caracas y Miranda con 6 camiones. Compra pasta, harina, aceite y menaje; hasta ahora importaba por intermediarios en Panamá."
+    },
+    {
+      "key": "b2",
+      "email": "ferreteria-el-constructor@trato.test",
+      "contact_name": "Rosa Elena Pacheco",
+      "name": "Ferretería El Constructor Valencia, C.A.",
+      "slug": "ferreteria-el-constructor-valencia",
+      "region": "Carabobo",
+      "city": "Valencia",
+      "about": "Ferretería y materiales de construcción con dos locales en Valencia y un galpón de 1.200 m² en la zona industrial Los Guayos. Vende cerámica, grifería, pintura y herramientas a constructores y maestros de obra. Importa un contenedor de 40 pies cada dos meses."
+    },
+    {
+      "key": "b3",
+      "email": "farmacias-zulia-salud@trato.test",
+      "contact_name": "Andrea Villalobos",
+      "name": "Farmacias Zulia Salud, C.A.",
+      "slug": "farmacias-zulia-salud",
+      "region": "Zulia",
+      "city": "Maracaibo",
+      "about": "Cadena de 18 farmacias en Maracaibo, San Francisco y Cabimas. Además de medicinas vende higiene personal, pañales y cosmética, que compra en lotes de 600 a 3.000 unidades. Busca marcas propias de higiene fabricadas en Turquía."
+    },
+    {
+      "key": "b4",
+      "email": "importadora-lara-hogar@trato.test",
+      "contact_name": "José Gregorio Rivas",
+      "name": "Importadora Lara Hogar, C.A.",
+      "slug": "importadora-lara-hogar",
+      "region": "Lara",
+      "city": "Barquisimeto",
+      "about": "Importadora de electrodomésticos pequeños, muebles y textiles para el hogar, con tienda al mayor en Barquisimeto y vendedores en Lara, Yaracuy y Portuguesa. Maneja corriente de 120 V y exige garantía de 12 meses. Paga por transferencia y en USDT."
+    },
+    {
+      "key": "b5",
+      "email": "suministros-gastronomicos-oriente@trato.test",
+      "contact_name": "Carmen Teresa Salazar",
+      "name": "Suministros Gastronómicos Oriente, C.A.",
+      "slug": "suministros-gastronomicos-oriente",
+      "region": "Anzoátegui",
+      "city": "Puerto La Cruz",
+      "about": "Proveedora de equipos y utensilios para restaurantes, hoteles y panaderías de Puerto La Cruz, Lechería y Margarita. Mantiene stock de acero inoxidable y de maquinaria de panadería. Retira la mercancía en el puerto de Guanta."
+    }
+  ],
+  "rfqs": [
+    {
+      "buyer": "b1",
+      "category": "alimentos-y-bebidas",
+      "title": "Espagueti 500 g, 1 contenedor 40HC a La Guaira",
+      "details": "Buscamos espagueti de sémola de trigo duro en bolsa de 500 g, caja de 20, unos 56.000 bolsas (1 contenedor 40HC). Queremos empaque con nuestra marca propia a partir del segundo pedido. Precio objetivo FOB $0,52 por bolsa. Pago 30 % anticipado y 70 % contra copia del BL. Necesitamos la carga en La Guaira en máximo 75 días.",
+      "lang": "es",
+      "translations": {
+        "tr": {
+          "title": "Spagetti 500 g, La Guaira’ya 1 adet 40HC konteyner",
+          "details": "Durum irmiğinden 500 g paketli spagetti arıyoruz; koli 20 paket, toplam yaklaşık 56.000 paket (1 adet 40HC konteyner). İkinci siparişten itibaren kendi markamızla ambalaj istiyoruz. Hedef FOB fiyat paket başına 0,52 dolar. Ödeme %30 peşin, %70 konşimento kopyası karşılığı. Yükün en geç 75 gün içinde La Guaira’da olması gerekiyor."
+        },
+        "en": {
+          "title": "Spaghetti 500 g, one 40HC container to La Guaira",
+          "details": "We are looking for durum semolina spaghetti in 500 g bags, 20 per carton, about 56,000 bags (one 40HC container). We want packaging under our own brand from the second order. Target FOB price $0.52 per bag. Payment 30 % in advance and 70 % against a copy of the B/L. Cargo must reach La Guaira within 75 days at most."
+        }
+      },
+      "qty": 56000,
+      "unit": "pcs",
+      "target_price_usd": 0.52,
+      "dest_port": "VELAG",
+      "needed_by_days": 75
+    },
+    {
+      "buyer": "b2",
+      "category": "construccion-y-ferreteria",
+      "title": "Porcelanato pulido 60 × 60, 2.500 m² a Puerto Cabello",
+      "details": "Necesitamos 2.500 m² de porcelanato pulido de 60 × 60 cm, 9 mm, absorción menor a 0,5 %, en tonos beige y gris claro (1.500 y 1.000 m²). Todo del mismo lote y calibre. Precio objetivo FOB $6,00 por m². Pedimos muestra de 2 cajas y ficha técnica EN 14411. Entrega en Puerto Cabello en 60 días.",
+      "lang": "es",
+      "translations": {
+        "tr": {
+          "title": "60 × 60 parlak porselen karo, Puerto Cabello’ya 2.500 m²",
+          "details": "60 × 60 cm, 9 mm, su emilimi %0,5’ten düşük 2.500 m² parlak porselen karo gerekiyor; bej ve açık gri tonlarında (1.500 ve 1.000 m²). Hepsi aynı parti ve kalibreden olmalı. Hedef FOB fiyat m² başına 6,00 dolar. 2 kutu numune ve EN 14411 teknik föy istiyoruz. Teslim 60 gün içinde Puerto Cabello’da."
+        },
+        "en": {
+          "title": "Polished porcelain tile 60 × 60, 2,500 m² to Puerto Cabello",
+          "details": "We need 2,500 m² of polished porcelain tile, 60 × 60 cm, 9 mm, water absorption below 0.5 %, in beige and light grey (1,500 and 1,000 m²). All from the same lot and calibre. Target FOB price $6.00 per m². We ask for a 2-carton sample and the EN 14411 data sheet. Delivery in Puerto Cabello within 60 days."
+        }
+      },
+      "qty": 2500,
+      "unit": "m2",
+      "target_price_usd": 6,
+      "dest_port": "VEPBL",
+      "needed_by_days": 60
+    },
+    {
+      "buyer": "b3",
+      "category": "higiene-y-limpieza",
+      "title": "Pañales talla M con marca propia, 12.000 bolsas",
+      "details": "Cadena de farmacias busca pañales desechables talla M, bolsa de 58, con nuestra marca \"Zulia Bebé\" (diseño listo). Pedido inicial de 12.000 bolsas, repartido en 2 entregas con 30 días de diferencia. Precio objetivo $3,90 por bolsa FOB. Necesitamos certificado dermatológico y ficha técnica del núcleo absorbente. Puerto Maracaibo, 70 días.",
+      "lang": "es",
+      "translations": {
+        "tr": {
+          "title": "Özel markalı M beden bebek bezi, 12.000 paket",
+          "details": "Eczane zinciri, \"Zulia Bebé\" markamızla (tasarım hazır) 58’li paket M beden bebek bezi arıyor. İlk sipariş 12.000 paket; aralarında 30 gün olan 2 teslimata bölünecek. Hedef FOB fiyat paket başına 3,90 dolar. Dermatolojik test sertifikası ve emici çekirdeğin teknik föyü gerekiyor. Liman Maracaibo, 70 gün."
+        },
+        "en": {
+          "title": "Private-label size M diapers, 12,000 packs",
+          "details": "A pharmacy chain is looking for disposable size M diapers, 58 per pack, under our \"Zulia Bebé\" brand (artwork ready). First order 12,000 packs, split into 2 deliveries 30 days apart. Target FOB price $3.90 per pack. We need a dermatological certificate and the data sheet of the absorbent core. Port Maracaibo, 70 days."
+        }
+      },
+      "qty": 12000,
+      "unit": "pcs",
+      "target_price_usd": 3.9,
+      "dest_port": "VEMAR",
+      "needed_by_days": 70
+    },
+    {
+      "buyer": "b4",
+      "category": "electrodomesticos",
+      "title": "Hervidores eléctricos 1,7 L a 120 V, 3.000 unidades",
+      "details": "Compramos 3.000 hervidores eléctricos inalámbricos de 1,7 L, acero inoxidable, 120 V / 60 Hz con enchufe NEMA 1-15. Precio objetivo FOB $8,80. Deben traer garantía de 12 meses y reporte de prueba IEC 60335. Pago 40 % en USDT al confirmar y 60 % contra BL. Entrega en La Guaira en 50 días.",
+      "lang": "es",
+      "translations": {
+        "tr": {
+          "title": "120 V 1,7 L elektrikli su ısıtıcı, 3.000 adet",
+          "details": "3.000 adet 1,7 L paslanmaz çelik kablosuz su ısıtıcı alacağız; 120 V / 60 Hz, NEMA 1-15 fişli. Hedef FOB fiyat 8,80 dolar. 12 ay garanti ve IEC 60335 test raporu şart. Ödeme onayda %40 USDT, %60 konşimento karşılığı. Teslim 50 gün içinde La Guaira’da."
+        },
+        "en": {
+          "title": "120 V electric kettles 1.7 L, 3,000 units",
+          "details": "We are buying 3,000 cordless stainless steel kettles of 1.7 L, 120 V / 60 Hz with NEMA 1-15 plug. Target FOB price $8.80. They must carry a 12-month warranty and an IEC 60335 test report. Payment 40 % in USDT on confirmation and 60 % against B/L. Delivery at La Guaira within 50 days."
+        }
+      },
+      "qty": 3000,
+      "unit": "pcs",
+      "target_price_usd": 8.8,
+      "dest_port": "VELAG",
+      "needed_by_days": 50
+    },
+    {
+      "buyer": "b5",
+      "category": "horeca",
+      "title": "Boles mezcladores de acero inoxidable, 1.000 piezas a Guanta",
+      "details": "Surtimos a restaurantes y hoteles y necesitamos 1.000 boles mezcladores de acero inoxidable 304, de 28 cm (600) y 32 cm (400), espesor mínimo 0,6 mm. Precio objetivo FOB $4,00 el de 28 cm. Pedimos 3 muestras y certificado del material. Retiramos en Guanta; plazo 45 días.",
+      "lang": "es",
+      "translations": {
+        "tr": {
+          "title": "Guanta’ya 1.000 adet paslanmaz karıştırma kasesi",
+          "details": "Restoran ve otellere tedarik yapıyoruz; 304 paslanmaz çelik, en az 0,6 mm kalınlıkta, 28 cm (600 adet) ve 32 cm (400 adet) 1.000 adet karıştırma kasesi gerekiyor. Hedef FOB fiyat 28 cm’lik için 4,00 dolar. 3 numune ve malzeme sertifikası istiyoruz. Teslim Guanta’da, süre 45 gün."
+        },
+        "en": {
+          "title": "1,000 stainless steel mixing bowls to Guanta",
+          "details": "We supply restaurants and hotels and need 1,000 mixing bowls in 304 stainless steel, 28 cm (600) and 32 cm (400), minimum thickness 0.6 mm. Target FOB price $4.00 for the 28 cm one. We ask for 3 samples and the material certificate. Pick-up at Guanta; lead time 45 days."
+        }
+      },
+      "qty": 1000,
+      "unit": "pcs",
+      "target_price_usd": 4.0,
+      "dest_port": "VEGUT",
+      "needed_by_days": 45
+    },
+    {
+      "buyer": "b1",
+      "category": "hogar-y-cocina",
+      "title": "Termos de acero inoxidable 1 L con logo, 3.000 unidades",
+      "details": "Buscamos 3.000 termos de acero inoxidable de doble pared de 1 L, con nuestro logo grabado a láser en el cuerpo. Deben mantener caliente el líquido al menos 10 horas y traer informe de contacto con alimentos. Precio objetivo FOB $4,20. Cajas de 12. Entrega en La Guaira en 60 días.",
+      "lang": "es",
+      "translations": {
+        "tr": {
+          "title": "Logolu 1 L paslanmaz çelik termos, 3.000 adet",
+          "details": "Gövdesine lazerle logomuzun işlendiği, çift cidarlı 1 L paslanmaz çelik termostan 3.000 adet arıyoruz. İçeceği en az 10 saat sıcak tutmalı ve gıda temas raporu bulunmalı. Hedef FOB fiyat 4,20 dolar. Koli 12’li. Teslim 60 gün içinde La Guaira’da."
+        },
+        "en": {
+          "title": "1 L stainless steel flasks with logo, 3,000 units",
+          "details": "We are looking for 3,000 double-wall stainless steel flasks of 1 L, with our logo laser-engraved on the body. They must keep liquid hot for at least 10 hours and come with a food-contact report. Target FOB price $4.20. Cartons of 12. Delivery at La Guaira within 60 days."
+        }
+      },
+      "qty": 3000,
+      "unit": "pcs",
+      "target_price_usd": 4.2,
+      "dest_port": "VELAG",
+      "needed_by_days": 60
+    },
+    {
+      "buyer": "b4",
+      "category": "textil-y-confeccion",
+      "title": "Toallas de baño 70 × 140 cm de algodón, 6.000 piezas",
+      "details": "Necesitamos 6.000 toallas de baño de algodón 100 %, 70 × 140 cm, de al menos 500 g/m², en blanco (3.000), gris (2.000) y beige (1.000). Fardos de 50. Precio objetivo FOB $3,70 por pieza. Pedimos muestra de los tres colores y certificado OEKO-TEX. Puerto Cabello, 60 días.",
+      "lang": "es",
+      "translations": {
+        "tr": {
+          "title": "6.000 adet 70 × 140 cm pamuklu banyo havlusu",
+          "details": "%100 pamuk, 70 × 140 cm, en az 500 g/m² gramajlı 6.000 banyo havlusu gerekiyor: beyaz (3.000), gri (2.000) ve bej (1.000). Balya 50 adet. Hedef FOB fiyat adet başına 3,70 dolar. Üç rengin numunesini ve OEKO-TEX sertifikasını istiyoruz. Puerto Cabello, 60 gün."
+        },
+        "en": {
+          "title": "Cotton bath towels 70 × 140 cm, 6,000 pieces",
+          "details": "We need 6,000 bath towels in 100 % cotton, 70 × 140 cm, at least 500 g/m², in white (3,000), grey (2,000) and beige (1,000). Bales of 50. Target FOB price $3.70 per piece. We ask for a sample of the three colours and the OEKO-TEX certificate. Puerto Cabello, 60 days."
+        }
+      },
+      "qty": 6000,
+      "unit": "pcs",
+      "target_price_usd": 3.7,
+      "dest_port": "VEPBL",
+      "needed_by_days": 60
+    },
+    {
+      "buyer": "b5",
+      "category": "alimentos-y-bebidas",
+      "title": "Aceite de oliva virgen extra en lata de 5 L, 1.200 unidades",
+      "details": "Para nuestra línea de restaurantes necesitamos 1.200 latas de aceite de oliva virgen extra de 5 L, caja de 4, acidez máxima 0,8 %, con análisis de cada lote. Precio objetivo FOB $26,50 por lata. Queremos incluir una muestra de 2 latas. Puerto de entrega: Guanta, 55 días.",
+      "lang": "es",
+      "translations": {
+        "tr": {
+          "title": "5 L tenekede naturel sızma zeytinyağı, 1.200 adet",
+          "details": "Restoran hattımız için asitliği en fazla %0,8 olan, koli 4’lü, her partiye analiz raporlu 1.200 adet 5 L teneke naturel sızma zeytinyağı gerekiyor. Hedef FOB fiyat teneke başına 26,50 dolar. 2 teneke numune de istiyoruz. Teslim limanı Guanta, 55 gün."
+        },
+        "en": {
+          "title": "Extra virgin olive oil in 5 L tins, 1,200 units",
+          "details": "For our restaurant line we need 1,200 tins of extra virgin olive oil of 5 L, 4 per carton, acidity max. 0.8 %, with analysis of each batch. Target FOB price $26.50 per tin. We would also like a 2-tin sample. Delivery port: Guanta, 55 days."
+        }
+      },
+      "qty": 1200,
+      "unit": "pcs",
+      "target_price_usd": 26.5,
+      "dest_port": "VEGUT",
+      "needed_by_days": 55
+    }
+  ],
+  "conversations": [
+    {
+      "buyer": "b1",
+      "supplier": "s1",
+      "messages": [
+        {
+          "from": "buyer",
+          "body": "Buenos días. Vi su espagueti de 500 g en Trato. Somos distribuidores en Caracas y queremos probar con un contenedor. ¿El mínimo de 4.800 bolsas se puede mezclar con otro formato, por ejemplo codo y tornillo?",
+          "lang": "es",
+          "translations": {
+            "tr": "Günaydın. Trato’da 500 g spagettinizi gördüm. Caracas’ta distribütörüz ve bir konteynerle denemek istiyoruz. 4.800 paketlik minimum, başka bir formatla (örneğin dirsek ve burgu) karıştırılabilir mi?"
+          },
+          "minutes_ago": 4320,
+          "product": "espagueti-500g"
+        },
+        {
+          "from": "supplier",
+          "body": "Merhaba, hoş geldiniz. Minimum 4.800 paket tek ürün için geçerli; ancak kısa makarnayla (burgu, dirsek, kalem) karıştırabiliriz, her formatta en az 2.400 paket olmak şartıyla. 20 ft konteynere yaklaşık 1.200 koli (24.000 paket), 40HC’ye yaklaşık 2.800 koli (56.000 paket) sığıyor.",
+          "lang": "tr",
+          "translations": {
+            "es": "Buenos días, bienvenido. El mínimo de 4.800 bolsas rige para un solo producto; pero podemos mezclar con pasta corta (tornillo, codo, pluma), siempre que cada formato tenga al menos 2.400 bolsas. En un contenedor de 20 pies caben unas 1.200 cajas (24.000 bolsas) y en uno de 40HC unas 2.800 cajas (56.000 bolsas)."
+          },
+          "minutes_ago": 4290
+        },
+        {
+          "from": "buyer",
+          "body": "Perfecto. Pensamos en un 40HC. ¿Cuál sería el precio por bolsa FOB Mersin con 2.800 cajas? ¿Y cuánto tardan desde el anticipo hasta el embarque?",
+          "lang": "es",
+          "translations": {
+            "tr": "Güzel. 40HC düşünüyoruz. 2.800 kolide paket başına FOB Mersin fiyatı ne olur? Peşinattan yüklemeye kadar ne kadar sürer?"
+          },
+          "minutes_ago": 4270
+        },
+        {
+          "from": "supplier",
+          "body": "2.800 koli 56.000 paket eder; bu miktarda paket başı 0,54 dolar (24.000 paket üstü kademe). Peşinat yatınca üretim ve yükleme 21 gün sürüyor. Fiyat FOB Mersin, 15 gün geçerli.",
+          "lang": "tr",
+          "translations": {
+            "es": "2.800 cajas son 56.000 bolsas; a esa cantidad el precio es de $0,54 por bolsa (escalón por encima de 24.000 bolsas). Desde el anticipo, la producción y el embarque toman 21 días. El precio es FOB Mersin y vale 15 días."
+          },
+          "minutes_ago": 4240,
+          "product": "espagueti-500g"
+        },
+        {
+          "from": "buyer",
+          "body": "Entendido, $0,54. Sobre el pago: nosotros pagamos 30 % de anticipo y el saldo contra copia del conocimiento de embarque. Podemos hacer transferencia desde nuestro banco en Panamá o en USDT. ¿Cuál prefieren?",
+          "lang": "es",
+          "translations": {
+            "tr": "Anlaşıldı, 0,54 dolar. Ödemeye gelince: %30 peşinat veriyoruz, bakiyeyi konşimento kopyası karşılığı ödüyoruz. Panama’daki bankamızdan havale ya da USDT ile yapabiliriz. Hangisini tercih edersiniz?"
+          },
+          "minutes_ago": 2900
+        },
+        {
+          "from": "supplier",
+          "body": "Peşinat %30, bakiye konşimento kopyası karşılığı olur. Havale tercihimiz; USDT’yi de kabul ediyoruz ama kur farkı için tutarı sabitlememiz gerekir. Resmi proforma faturayı bu sohbetten teklif kartı olarak göndereceğim.",
+          "lang": "tr",
+          "translations": {
+            "es": "El anticipo de 30 % y el saldo contra copia del BL está bien. Preferimos transferencia; también aceptamos USDT, pero habría que fijar el monto para evitar diferencias de cambio. Le enviaré la factura proforma como tarjeta de oferta desde este chat."
+          },
+          "minutes_ago": 2880
+        },
+        {
+          "from": "buyer",
+          "body": "Bien, transferencia entonces. Otra cosa: ¿pueden enviarnos una muestra de espagueti con el empaque de nuestra marca “Andina”? Necesito mostrarla a mis clientes antes de confirmar. Puedo pagar el courier.",
+          "lang": "es",
+          "translations": {
+            "tr": "Tamam, o zaman havale. Bir de şu var: “Andina” markamızın ambalajıyla bir spagetti numunesi gönderebilir misiniz? Onaylamadan önce müşterilerime göstermem gerekiyor. Kargoyu ben öderim."
+          },
+          "minutes_ago": 1500
+        },
+        {
+          "from": "supplier",
+          "body": "Numune ücretsiz, kargo alıcıya ait. Markalı baskı için klişe ücreti 350 dolar, ilk siparişte iade ediliyor. Standart paketle numune 3 gün içinde çıkar; DHL ile Caracas’a 5–6 iş günü sürer.",
+          "lang": "tr",
+          "translations": {
+            "es": "La muestra es gratis y el courier corre por cuenta del comprador. El cliché para impresión con su marca cuesta $350 y se devuelve en el primer pedido. Con empaque estándar la muestra sale en 3 días; con DHL llega a Caracas en 5–6 días hábiles."
+          },
+          "minutes_ago": 1470
+        },
+        {
+          "from": "buyer",
+          "body": "Mándenos primero la muestra con su empaque estándar; la marca la definimos después. ¿El contenedor lo despachan a La Guaira o a Puerto Cabello? Nuestro depósito está en Guarenas y nos dicen que La Guaira se ha complicado con las revisiones de aduana.",
+          "lang": "es",
+          "translations": {
+            "tr": "Önce standart ambalajlı numuneyi gönderin; markayı sonra belirleriz. Konteyneri La Guaira’ya mı Puerto Cabello’ya mı sevk ediyorsunuz? Depomuz Guarenas’ta ve La Guaira’da gümrük kontrollerinin zorlaştığını söylüyorlar."
+          },
+          "minutes_ago": 200
+        },
+        {
+          "from": "supplier",
+          "body": "İkisine de yükleme yapıyoruz. Mersin’den La Guaira’ya yaklaşık 24–28 gün, Puerto Cabello biraz daha kısa. Gümrük işlemini sizin tarafınızdaki acente yapıyor; biz paketleme listesi, menşe şahadetnamesi ve sağlık sertifikasını veriyoruz.",
+          "lang": "tr",
+          "translations": {
+            "es": "Despachamos a ambos. De Mersin a La Guaira son unos 24–28 días; a Puerto Cabello es algo menos. El trámite de aduana lo hace el agente de su lado; nosotros entregamos la lista de empaque, el certificado de origen y el certificado sanitario."
+          },
+          "minutes_ago": 170
+        }
+      ]
+    },
+    {
+      "buyer": "b5",
+      "supplier": "s1",
+      "messages": [
+        {
+          "from": "buyer",
+          "body": "Buenas tardes. Tengo tres panaderías clientes en Puerto La Cruz que compran harina en sacos de 50 kg. ¿La harina tipo 550 sirve para pan canilla? ¿Qué fuerza tiene?",
+          "lang": "es",
+          "translations": {
+            "tr": "İyi günler. Puerto La Cruz’da 50 kg’lık çuvalla un alan üç fırın müşterim var. Tip 550 un “pan canilla” için uygun mu? Kuvveti nedir?"
+          },
+          "minutes_ago": 7200,
+          "product": "harina-de-trigo-50kg"
+        },
+        {
+          "from": "supplier",
+          "body": "İyi günler. Tip 550 ekmeklik un, canilla gibi uzun ekmekler için uygun; W değeri yaklaşık 260, kül %0,55’in altında. Her partide analiz raporu veriyoruz.",
+          "lang": "tr",
+          "translations": {
+            "es": "Buenas tardes. La harina tipo 550 para pan sirve para panes largos como la canilla; su fuerza (W) es de unos 260 y la ceniza está por debajo de 0,55 %. Entregamos informe de análisis de cada lote."
+          },
+          "minutes_ago": 7170
+        },
+        {
+          "from": "buyer",
+          "body": "Gracias. Quiero empezar con 500 sacos (25 toneladas). ¿Qué precio me dan y cómo van cargados en el contenedor? ¿Necesitan fumigación?",
+          "lang": "es",
+          "translations": {
+            "tr": "Teşekkürler. 500 çuvalla (25 ton) başlamak istiyorum. Hangi fiyatı verirsiniz, konteynere nasıl yükleniyor? Fumigasyon gerekiyor mu?"
+          },
+          "minutes_ago": 7100
+        },
+        {
+          "from": "supplier",
+          "body": "500 çuval 19,5 dolardan, FOB Mersin; 1.000 çuvaldan itibaren 18,8. 20 ft’e 500 çuval rahat sığar, ISPM-15 damgalı paletle yüklenir. Fumigasyon yok ama fitosaniter sertifika veriyoruz.",
+          "lang": "tr",
+          "translations": {
+            "es": "500 sacos a $19,5 FOB Mersin; desde 1.000 sacos, $18,8. En un 20 pies caben cómodamente 500 sacos, cargados en paletas con sello ISPM-15. No hay fumigación, pero damos certificado fitosanitario."
+          },
+          "minutes_ago": 7060
+        },
+        {
+          "from": "buyer",
+          "body": "Entiendo, $19,5. ¿Podrían bajar a $19 si pago 100 % por adelantado por transferencia?",
+          "lang": "es",
+          "translations": {
+            "tr": "Anlıyorum, 19,5 dolar. %100 peşin havale yaparsam 19 dolara indirebilir misiniz?"
+          },
+          "minutes_ago": 5800
+        },
+        {
+          "from": "supplier",
+          "body": "Tam peşin ödemede 19,2 dolara yapabiliriz; 500 çuval için toplam 9.600 dolar. Buğday fiyatı bu ay yükseldi, daha aşağısı mümkün değil.",
+          "lang": "tr",
+          "translations": {
+            "es": "Con pago total por adelantado podemos dejarlo en $19,2; son $9.600 en total por 500 sacos. El trigo subió este mes y no podemos bajar más."
+          },
+          "minutes_ago": 5770,
+          "product": "harina-de-trigo-50kg"
+        },
+        {
+          "from": "buyer",
+          "body": "Hecho, $19,2. Una pregunta: prefiero no llenar el 20 pies solo con harina. Quiero sumar pasta de pimiento, unas 480 latas de 4,5 kg. ¿Se puede en el mismo embarque?",
+          "lang": "es",
+          "translations": {
+            "tr": "Tamam, 19,2 dolar. Bir soru: 20 ft’i sadece unla doldurmak istemiyorum. 4,5 kg’lık yaklaşık 480 teneke biber salçası eklemek istiyorum. Aynı yüklemede olur mu?"
+          },
+          "minutes_ago": 1300,
+          "product": "pasta-de-pimiento-4500g"
+        },
+        {
+          "from": "supplier",
+          "body": "Olur, ikisi de bizim fabrikadan çıkıyor, aynı konteynere koyarız. Salça 480 tenekede 9,4 dolar: 4.512 dolar. Un ile toplam 14.112 dolar FOB Mersin. Teklif kartını hazırlıyorum, 10 gün geçerli olacak.",
+          "lang": "tr",
+          "translations": {
+            "es": "Sí se puede; ambos salen de nuestra fábrica y van en el mismo contenedor. La pasta de pimiento, 480 latas a $9,4, suma $4.512. Con la harina el total es $14.112 FOB Mersin. Estoy preparando la tarjeta de oferta, con validez de 10 días."
+          },
+          "minutes_ago": 1270
+        }
+      ]
+    },
+    {
+      "buyer": "b1",
+      "supplier": "s10",
+      "messages": [
+        {
+          "from": "buyer",
+          "body": "Buenas tardes, me interesa el termo de acero de 1 L. Necesito 3.000 piezas. ¿Pueden grabar mi logo en el cuerpo? ¿Qué garantía de aislamiento ofrecen?",
+          "lang": "es",
+          "translations": {
+            "tr": "İyi günler, 1 L çelik termosla ilgileniyorum. 3.000 adede ihtiyacım var. Logomu gövdeye işleyebilir misiniz? Yalıtım için ne tür bir garanti veriyorsunuz?"
+          },
+          "minutes_ago": 3000,
+          "product": "termo-acero-1l"
+        },
+        {
+          "from": "supplier",
+          "body": "Merhaba. 3.000 adette 4,30 dolar. Lazer logo ilk siparişte ücretsiz, tek renk. Yalıtım testinde 95 °C su 6 saat sonra 65 °C’nin altına düşmüyor; her partiden 10 adedi test ediyoruz.",
+          "lang": "tr",
+          "translations": {
+            "es": "Hola. Para 3.000 piezas, $4,30. El logo láser es gratis en el primer pedido, a un color. En la prueba de aislamiento el agua a 95 °C no baja de 65 °C después de 6 horas; probamos 10 piezas de cada lote."
+          },
+          "minutes_ago": 2970,
+          "product": "termo-acero-1l"
+        },
+        {
+          "from": "buyer",
+          "body": "¿Están verificados en Trato? Veo que su perfil todavía no tiene la insignia. Quiero estar seguro antes de pagar un anticipo.",
+          "lang": "es",
+          "translations": {
+            "tr": "Trato’da doğrulanmış mısınız? Profilinizde henüz rozet göremiyorum. Peşinat ödemeden önce emin olmak istiyorum."
+          },
+          "minutes_ago": 2900
+        },
+        {
+          "from": "supplier",
+          "body": "Doğrulama başvurusunu yeni yaptık, belgelerimiz inceleniyor. İsterseniz fabrikayı görüntülü görüşmede gezdiririm; ayrıca 2 adet numune göndereyim.",
+          "lang": "tr",
+          "translations": {
+            "es": "Acabamos de solicitar la verificación y están revisando nuestros documentos. Si quiere, le muestro la fábrica en una videollamada; además le envío 2 muestras."
+          },
+          "minutes_ago": 2860
+        },
+        {
+          "from": "buyer",
+          "body": "Mándeme las muestras, las recibo en Caracas. Mientras tanto: ¿el cuerpo es de acero 304 de verdad? Mi cliente pide certificado de contacto con alimentos.",
+          "lang": "es",
+          "translations": {
+            "tr": "Numuneleri gönderin, Caracas’ta alırım. Bu arada: gövde gerçekten 304 çelik mi? Müşterim gıda temas sertifikası istiyor."
+          },
+          "minutes_ago": 1400
+        },
+        {
+          "from": "supplier",
+          "body": "Gövde 304, kapak polipropilen. LFGB ve FDA test raporlarını PDF olarak bu sohbete ekleyeceğim. Numuneleri bu hafta gönderir, takip kodunu buraya yazarım.",
+          "lang": "tr",
+          "translations": {
+            "es": "El cuerpo es 304 y la tapa de polipropileno. Subiré a este chat los informes de prueba LFGB y FDA en PDF. Envío las muestras esta semana y pongo aquí el número de guía."
+          },
+          "minutes_ago": 1360
+        },
+        {
+          "from": "buyer",
+          "body": "Gracias. Si todo sale bien hacemos el pedido de 3.000 y pagamos 50 % por Zelle al confirmar. Avíseme el número de guía.",
+          "lang": "es",
+          "translations": {
+            "tr": "Teşekkürler. Her şey yolunda giderse 3.000 adetlik siparişi veririz ve onayda %50’yi Zelle ile öderiz. Takip numarasını bildirin."
+          },
+          "minutes_ago": 90
+        }
+      ]
+    },
+    {
+      "buyer": "b4",
+      "supplier": "s3",
+      "messages": [
+        {
+          "from": "buyer",
+          "body": "Buenos días. Necesito hervidores de 1,7 L. ¿Funcionan a 120 V y qué enchufe traen? Aquí todo es NEMA de dos patas planas.",
+          "lang": "es",
+          "translations": {
+            "tr": "Günaydın. 1,7 L su ısıtıcıya ihtiyacım var. 120 V’ta çalışıyor mu, hangi fişi var? Burada her şey iki yassı uçlu NEMA."
+          },
+          "minutes_ago": 5000,
+          "product": "hervidor-electrico-17l"
+        },
+        {
+          "from": "supplier",
+          "body": "Günaydın. Evet, 120 V / 60 Hz, 1.500 W ve NEMA 1-15 (iki yassı uç). Bu hattı Kolombiya ve Ekvador için zaten üretiyoruz.",
+          "lang": "tr",
+          "translations": {
+            "es": "Buenos días. Sí, 120 V / 60 Hz, 1.500 W y enchufe NEMA 1-15 (dos patas planas). Ya fabricamos esta línea para Colombia y Ecuador."
+          },
+          "minutes_ago": 4970
+        },
+        {
+          "from": "buyer",
+          "body": "¿Tienen certificación? Mi cliente de cadena pide UL o al menos ETL.",
+          "lang": "es",
+          "translations": {
+            "tr": "Sertifikanız var mı? Zincir müşterim UL, en azından ETL istiyor."
+          },
+          "minutes_ago": 4900
+        },
+        {
+          "from": "supplier",
+          "body": "UL listemiz yok; CE ve IEC 60335 test raporumuz var. ETL başvurusu yaklaşık 4 ay sürüyor ve maliyeti birkaç bin dolar. İsterseniz bir sonraki üretim döneminde başlatırız.",
+          "lang": "tr",
+          "translations": {
+            "es": "No tenemos listado UL; tenemos CE y el informe de ensayo IEC 60335. La solicitud de ETL tarda unos 4 meses y cuesta unos pocos miles de dólares. Si quiere, la iniciamos en el próximo período de producción."
+          },
+          "minutes_ago": 4870
+        },
+        {
+          "from": "buyer",
+          "body": "Entiendo. Los venderé sin sello UL; solo necesito el informe IEC. Para 3.000 piezas, ¿el precio es $8,9? ¿Y qué garantía dan?",
+          "lang": "es",
+          "translations": {
+            "tr": "Anladım. UL işareti olmadan satacağım; sadece IEC raporuna ihtiyacım var. 3.000 adet için fiyat 8,9 dolar mı? Garanti nedir?"
+          },
+          "minutes_ago": 3600,
+          "product": "hervidor-electrico-17l"
+        },
+        {
+          "from": "supplier",
+          "body": "3.000 adet 8,9 dolar kademesinde. Garanti 12 ay; her 1.000 adete 15 yedek adet ücretsiz ekliyoruz, arızalıları değiştirmeniz için.",
+          "lang": "tr",
+          "translations": {
+            "es": "3.000 piezas entran en el escalón de $8,9. La garantía es de 12 meses; por cada 1.000 unidades incluimos 15 de repuesto sin costo para reemplazar las que fallen."
+          },
+          "minutes_ago": 3570
+        },
+        {
+          "from": "buyer",
+          "body": "Bien. Pago: 40 % en USDT al confirmar y 60 % contra BL. ¿Desde qué puerto embarcan? Prefiero Puerto Cabello, queda a dos horas de Barquisimeto.",
+          "lang": "es",
+          "translations": {
+            "tr": "İyi. Ödeme: onayda %40 USDT, %60 konşimento karşılığı. Hangi limandan yüklüyorsunuz? Barquisimeto’ya iki saat mesafedeki Puerto Cabello’yu tercih ederim."
+          },
+          "minutes_ago": 800
+        },
+        {
+          "from": "supplier",
+          "body": "Kabul. İstanbul’dan yüklüyoruz (TRIST); İstanbul’dan Puerto Cabello’ya yaklaşık 28 gün sürer. Teklif kartını gönderiyorum: 3.000 adet, FOB İstanbul, 30 gün üretim.",
+          "lang": "tr",
+          "translations": {
+            "es": "De acuerdo. Embarcamos desde Estambul (TRIST); de Estambul a Puerto Cabello son unos 28 días. Le envío la tarjeta de oferta: 3.000 unidades, FOB Estambul, 30 días de producción."
+          },
+          "minutes_ago": 770,
+          "product": "hervidor-electrico-17l"
+        }
+      ]
+    }
+  ]
+}

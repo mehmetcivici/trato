@@ -1,0 +1,13 @@
+// Application-level settings for the Runner target.
+//
+// APP_DISPLAY_NAME / APP_BUNDLE_ID tek yerden gelir: app/tool/brand.xcconfig
+// (proje düzeyindeki Configs/Debug.xcconfig ve Release.xcconfig içeri alır).
+
+// The application's name. By default this is also the title of the Flutter window.
+PRODUCT_NAME = $(APP_DISPLAY_NAME)
+
+// The application's bundle identifier
+PRODUCT_BUNDLE_IDENTIFIER = $(APP_BUNDLE_ID)
+
+// The copyright displayed in application information
+PRODUCT_COPYRIGHT = © 2026 $(APP_DISPLAY_NAME)

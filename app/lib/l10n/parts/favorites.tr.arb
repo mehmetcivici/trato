@@ -1,0 +1,10 @@
+{
+  "favTitle": "Favoriler",
+  "favAdd": "Favorilere ekle",
+  "favRemove": "Favorilerden çıkar",
+  "favCount": "{count, plural, =1{1 ürün kayıtlı} other{{count} ürün kayıtlı}}",
+  "favEmpty": "Henüz favoriniz yok",
+  "favEmptyBody": "Bir üründeki işarete dokunarak buraya kaydedin, sonra karşılaştırın.",
+  "favGoMarket": "Pazara git",
+  "favFailed": "Favorileriniz güncellenemedi."
+}

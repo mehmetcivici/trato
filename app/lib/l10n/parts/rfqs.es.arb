@@ -1,0 +1,12 @@
+{
+  "rfqsEmptyTitle": "No hay solicitudes abiertas",
+  "rfqFormNumberInvalid": "Revise los números: coma para decimales (2,5) y punto para miles (1.000).",
+  "rfqStatus": "{status, select, open{Abierta} awarded{Adjudicada} closed{Cerrada} expired{Vencida} other{{status}}}",
+  "@rfqStatus": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  }
+}

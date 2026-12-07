@@ -1,0 +1,19 @@
+{
+  "netRestored": "Conexión restablecida",
+  "netSending": "{count, plural, =1{Enviando 1 mensaje…} other{Enviando {count} mensajes…}}",
+  "@netSending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "netSent": "{count, plural, =1{Se envió 1 mensaje} other{Se enviaron {count} mensajes}}",
+  "@netSent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

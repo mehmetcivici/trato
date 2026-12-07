@@ -1,0 +1,422 @@
+[
+ {
+  "hs_chapter": "04",
+  "ad_valorem_pct": 20,
+  "range": "8–20",
+  "min_max": "0–40",
+  "n_subheadings": 82,
+  "confidence": "low",
+  "note": "Süt ürünleri çoğunlukla 15-20; peynir (0406) 3 kalem ve süt tozu (0403.90) Ex.AEC 40 (Decreto 5.103).",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "07",
+  "ad_valorem_pct": 10,
+  "range": "0–10",
+  "min_max": "0–15",
+  "n_subheadings": 101,
+  "confidence": "medium",
+  "note": "Sebze/bakliyat çoğunlukla 10; bazı bakliyat (0713) 0-2.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "09",
+  "ad_valorem_pct": 10,
+  "range": "10–15",
+  "min_max": "2–30",
+  "n_subheadings": 48,
+  "confidence": "medium",
+  "note": "Kahve/baharat 10; çay ve bazı kalemler (0902) 30.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "10",
+  "ad_valorem_pct": 8,
+  "range": "0–40",
+  "min_max": "0–40",
+  "n_subheadings": 54,
+  "confidence": "low",
+  "note": "Çok değişken: buğday/mısır 0-2, pirinç (1006) 40, diğer 8-15. Medyan verildi.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "11",
+  "ad_valorem_pct": 20,
+  "range": "2–20",
+  "min_max": "2–20",
+  "n_subheadings": 37,
+  "confidence": "medium",
+  "note": "Un (1101) 20; nişasta/malt 10 veya 2.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "15",
+  "ad_valorem_pct": 10,
+  "range": "6–20",
+  "min_max": "0–40",
+  "n_subheadings": 90,
+  "confidence": "low",
+  "note": "Palm/zeytinyağı (1509) 10; soya/ayçiçeği rafine yağlar (1507, 1512) çoğunlukla 20. Gıda fasıllarında 5.198 sonrası değişiklik olabilir.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "17",
+  "ad_valorem_pct": 20,
+  "range": "2–40",
+  "min_max": "0–40",
+  "n_subheadings": 40,
+  "confidence": "low",
+  "note": "Şeker (1701) Ex.AEC 40 (Decreto 5.103); şekerlemeler 15-20.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "18",
+  "ad_valorem_pct": 24,
+  "range": "15–24",
+  "min_max": "10–24",
+  "n_subheadings": 20,
+  "confidence": "medium",
+  "note": "Çikolata/kakao ürünleri (1806) 24; ham kakao 10-15.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "19",
+  "ad_valorem_pct": 20,
+  "range": "16–40",
+  "min_max": "14–40",
+  "n_subheadings": 31,
+  "confidence": "low",
+  "note": "Makarna (1902) Ex.AEC 40 (Decreto 5.103, mart 2025; önceki 20); bisküvi/gofret (1905) 20, 1905.31 40; un bazlı karışımlar 14-16.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "20",
+  "ad_valorem_pct": 14,
+  "range": "14–20",
+  "min_max": "14–20",
+  "n_subheadings": 82,
+  "confidence": "medium",
+  "note": "Konserve sebze/meyve (2008 vb.) 14; meyve suyu/diğer 20.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "21",
+  "ad_valorem_pct": 16,
+  "range": "2–30",
+  "min_max": "2–40",
+  "n_subheadings": 66,
+  "confidence": "low",
+  "note": "Sos/çeşni 2103 çoğunlukla 20 (4 kalem 40); diğer müstahzarlar 16; bazı kalemler 2.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "22",
+  "ad_valorem_pct": 20,
+  "range": "20–40",
+  "min_max": "2–40",
+  "n_subheadings": 37,
+  "confidence": "low",
+  "note": "Gazlı içecek/meyve suyu (2202) 20, bazı alt kalemler 40; su 20.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "25",
+  "ad_valorem_pct": 4,
+  "range": "4–4",
+  "min_max": "0–14",
+  "n_subheadings": 89,
+  "confidence": "medium",
+  "note": "Çoğunlukla 4 (çimento 2523 = 4); istisnalar var.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "32",
+  "ad_valorem_pct": 12,
+  "range": "2–14",
+  "min_max": "0–22",
+  "n_subheadings": 102,
+  "confidence": "medium",
+  "note": "Boya/vernik 12-14; pigment/hammadde 2.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "33",
+  "ad_valorem_pct": 18,
+  "range": "2–18",
+  "min_max": "0–18",
+  "n_subheadings": 61,
+  "confidence": "medium",
+  "note": "Kozmetik (3303-3307) 18; hammadde 2-14.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "34",
+  "ad_valorem_pct": 14,
+  "range": "2–35",
+  "min_max": "2–35",
+  "n_subheadings": 69,
+  "confidence": "medium",
+  "note": "Sabun/deterjan 2-35 arası dağınık; medyan 14 (3402 alt kalemlerinde 2, 18 ve 35).",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "39",
+  "ad_valorem_pct": 14,
+  "range": "2–18",
+  "min_max": "0–35",
+  "n_subheadings": 357,
+  "confidence": "medium",
+  "note": "Hammadde reçine 2; mamul eşya (3923, 3924, 3926) 18; medyan 14.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "40",
+  "ad_valorem_pct": 14,
+  "range": "4–16",
+  "min_max": "0–35",
+  "n_subheadings": 137,
+  "confidence": "medium",
+  "note": "Lastik (4011) 6-30 karışık; diğer kauçuk mamuller 12-16.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "48",
+  "ad_valorem_pct": 14,
+  "range": "2–16",
+  "min_max": "0–30",
+  "n_subheadings": 234,
+  "confidence": "medium",
+  "note": "Kağıt/karton hammadde 2; mamul (4818-4820) 12-30; medyan 12.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "52",
+  "ad_valorem_pct": 18,
+  "range": "10–26",
+  "min_max": "2–35",
+  "n_subheadings": 142,
+  "confidence": "medium",
+  "note": "Pamuk iplik/dokuma 10-26, 5208 26-35.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "54",
+  "ad_valorem_pct": 18,
+  "range": "2–26",
+  "min_max": "0–26",
+  "n_subheadings": 99,
+  "confidence": "medium",
+  "note": "Sentetik iplik/dokuma 18; 5407 26.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "55",
+  "ad_valorem_pct": 18,
+  "range": "2–26",
+  "min_max": "0–26",
+  "n_subheadings": 146,
+  "confidence": "medium",
+  "note": "Suni/sentetik lif 18-26.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "57",
+  "ad_valorem_pct": 35,
+  "range": "35–35",
+  "min_max": "35–35",
+  "n_subheadings": 28,
+  "confidence": "medium",
+  "note": "Halı/yer kaplaması tek oran 35.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "61",
+  "ad_valorem_pct": 35,
+  "range": "12–35",
+  "min_max": "12–35",
+  "n_subheadings": 134,
+  "confidence": "low",
+  "note": "Örme giyim: 81 kalem 35 (AEC), 53 kalem Ex.AEC 12; hangisinin uygulandığı 5.198 sonrası doğrulanamadı.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "62",
+  "ad_valorem_pct": 12,
+  "range": "12–35",
+  "min_max": "10–35",
+  "n_subheadings": 113,
+  "confidence": "low",
+  "note": "Dokuma giyim: Ex.AEC 12 (63 kalem), AEC 35 (46 kalem); 5.198 sonrası doğrulanamadı.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "63",
+  "ad_valorem_pct": 35,
+  "range": "35–35",
+  "min_max": "2–35",
+  "n_subheadings": 64,
+  "confidence": "medium",
+  "note": "Ev tekstili/hazır eşya 35.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "64",
+  "ad_valorem_pct": 22,
+  "range": "2–35",
+  "min_max": "0–35",
+  "n_subheadings": 44,
+  "confidence": "medium",
+  "note": "Ayakkabı çoğunlukla 22, bazı kalemler 35.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "68",
+  "ad_valorem_pct": 12,
+  "range": "6–15",
+  "min_max": "2–16",
+  "n_subheadings": 77,
+  "confidence": "medium",
+  "note": "Taş/çimento/alçı mamulleri 8-15.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "69",
+  "ad_valorem_pct": 10,
+  "range": "2–20",
+  "min_max": "0–35",
+  "n_subheadings": 63,
+  "confidence": "medium",
+  "note": "Seramik: 6911 sofra/mutfak eşyası 20; yapı seramiği (6907) 15-35; genel mod 10.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "70",
+  "ad_valorem_pct": 14,
+  "range": "4–30",
+  "min_max": "0–35",
+  "n_subheadings": 112,
+  "confidence": "medium",
+  "note": "Cam ambalaj/levha karışık; 7013 (sofra/mutfak camı) 18; 7010 (şişe/kavanoz) çoğunlukla 30; 7005 10.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "72",
+  "ad_valorem_pct": 12,
+  "range": "2–14",
+  "min_max": "0–22",
+  "n_subheadings": 276,
+  "confidence": "medium",
+  "note": "Demir-çelik 12-14, bazı kalemler 2.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "73",
+  "ad_valorem_pct": 14,
+  "range": "12–18",
+  "min_max": "0–35",
+  "n_subheadings": 175,
+  "confidence": "medium",
+  "note": "Çelik eşya 14-18; vida/cıvata (7318) 16; sofra/mutfak (7323) 18.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "74",
+  "ad_valorem_pct": 12,
+  "range": "4–14",
+  "min_max": "0–16",
+  "n_subheadings": 72,
+  "confidence": "medium",
+  "note": "Bakır ve mamulleri 6-14.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "76",
+  "ad_valorem_pct": 12,
+  "range": "2–16",
+  "min_max": "0–20",
+  "n_subheadings": 67,
+  "confidence": "medium",
+  "note": "Alüminyum ve mamulleri 12-16 (mod 12).",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "82",
+  "ad_valorem_pct": 18,
+  "range": "16–18",
+  "min_max": "2–18",
+  "n_subheadings": 90,
+  "confidence": "medium",
+  "note": "El aletleri/çatal-bıçak 18 (neredeyse tek oran).",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "83",
+  "ad_valorem_pct": 16,
+  "range": "16–16",
+  "min_max": "2–26",
+  "n_subheadings": 40,
+  "confidence": "medium",
+  "note": "Çeşitli metal eşya 16.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "84",
+  "ad_valorem_pct": 14,
+  "range": "0–16",
+  "min_max": "0–35",
+  "n_subheadings": 1109,
+  "confidence": "medium",
+  "note": "Makine: 673 kalem 14, 187 kalem 0 (BK/Ex.AEC), bazı 16-20. BK işaretli kalemler COMEX \"Certificado de Exoneración\" ile 0% alabilir.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "85",
+  "ad_valorem_pct": 16,
+  "range": "0–18",
+  "min_max": "0–35",
+  "n_subheadings": 684,
+  "confidence": "low",
+  "note": "Elektrik: 16-18 yaygın; 103 kalem 0 (BIT/Ex.AEC); geniş dağılım. BK/BIT muafiyeti sertifikalı.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "87",
+  "ad_valorem_pct": 18,
+  "range": "14–20",
+  "min_max": "0–40",
+  "n_subheadings": 249,
+  "confidence": "medium",
+  "note": "Binek/ticari araç (8703, 8704) çoğunlukla 20, bazı 8703 kalemleri 40; yedek parça (8708) çoğunlukla 18.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "90",
+  "ad_valorem_pct": 14,
+  "range": "0–18",
+  "min_max": "0–20",
+  "n_subheadings": 373,
+  "confidence": "low",
+  "note": "Tıbbi/ölçü aletleri 0-18 geniş dağılım; 9018 için 0/14/16.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "94",
+  "ad_valorem_pct": 18,
+  "range": "16–18",
+  "min_max": "14–18",
+  "n_subheadings": 62,
+  "confidence": "medium",
+  "note": "Mobilya/aydınlatma 18 (neredeyse tek oran).",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ },
+ {
+  "hs_chapter": "96",
+  "ad_valorem_pct": 18,
+  "range": "16–18",
+  "min_max": "14–18",
+  "n_subheadings": 56,
+  "confidence": "medium",
+  "note": "Çeşitli mamuller 18.",
+  "source": "Arancel de Aduanas Decreto 4.944 (GO 6.804 Ext., 25-04-2024) col.3/4 tarifesi, Ex.AEC için Decreto 5.103 (GO 6.890 Ext., 06-03-2025) üzerine bindirildi; Decreto 5.198 (GO 6.952 Ext., 31-12-2025, yürürlük 05-01-2026) uygulanamadı (metin bulunamadı). https://www.traviesoevans.com/travieso/wp-content/uploads/gacetas/2024/04-abril/2024-04-25-6804-extraordinario.pdf ; https://traviesoevans.com/travieso/wp-content/uploads/gacetas/2025/03-marzo/2025-03-06-6890-extraordinario.pdf"
+ }
+]

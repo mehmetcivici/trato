@@ -1,0 +1,47 @@
+
+const rfqs = {
+  rfq: {
+    title: "Solicitudes de cotización",
+    intro:
+      "Compradores en Venezuela publican lo que necesitan. Un proveedor solo puede contactar al comprador respondiendo con una cotización en el chat.",
+    qty: "Cantidad",
+    target: "Precio objetivo",
+    dest: "Destino",
+    neededBy: "Requerido para",
+    quotesCol: "Cotizaciones",
+    quotes: { one: "{n} cotización", other: "{n} cotizaciones" },
+    noQuotes: "Sin cotizaciones",
+    buyer: "Comprador",
+    buyerIn: "{region}",
+    verifiedBuyer: "verificado",
+    published: "Publicada",
+    category: "Categoría",
+    new: "Publicar solicitud",
+    empty: "No hay solicitudes abiertas en esta categoría.",
+    emptyHint: "Publique la suya: los proveedores verificados le responderán con una cotización.",
+    perUnit: "{price}/{unit}",
+    form: {
+      title: "Nueva solicitud",
+      intro: "Describa el producto con medidas, material y empaque. Se publica sin el nombre de su empresa.",
+      fTitle: "Qué necesita",
+      fTitleHint: "Ej.: Toallas de mano 50×90 cm, 450 g/m²",
+      fDetails: "Detalles",
+      fDetailsHint: "Colores, certificaciones, etiqueta, forma de despacho…",
+      fCategory: "Categoría",
+      fQty: "Cantidad",
+      fUnit: "Unidad",
+      fTarget: "Precio objetivo FOB (USD por unidad)",
+      fDest: "Puerto de destino",
+      fNeededBy: "Requerido para",
+      submit: "Publicar solicitud",
+      submitting: "Publicando…",
+      errTitle: "Escriba entre 4 y 160 caracteres.",
+      errQty: "Indique una cantidad mayor que cero, por ejemplo 1.000 o 2,5.",
+      errTarget: "El precio no se entiende. Escríbalo así: 1,25 o 1.250,50.",
+      errGeneric: "No se pudo publicar. Intente de nuevo.",
+      done: "Solicitud publicada.",
+    },
+  },
+};
+
+export default rfqs;

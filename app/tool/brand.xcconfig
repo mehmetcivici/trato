@@ -1,0 +1,13 @@
+// Platform kabuklarının (macOS, iOS, Android, Windows) görünen adı ve paket kimliği.
+// Ad değişince YALNIZ bu dosya + lib/config/brand.dart (Dart tarafı) değişir.
+//
+// Okuyanlar:
+//   macOS   macos/Runner/Configs/AppInfo.xcconfig  (#include → PRODUCT_NAME, PRODUCT_BUNDLE_IDENTIFIER)
+//   iOS     ios/Flutter/{Debug,Release}.xcconfig   (#include → Info.plist, PRODUCT_BUNDLE_IDENTIFIER)
+//   Android android/app/build.gradle.kts           (satır satır okur → applicationId, android:label)
+//   Windows windows/CMakeLists.txt                 (satır satır okur → pencere başlığı, Runner.rc)
+//
+// Biçim: `ANAHTAR = değer` (xcconfig sözdizimi; Gradle ve CMake aynı satırları düzenli ifadeyle okur).
+// Paket kimliği mağazaya ilk yüklemeden sonra DEĞİŞTİRİLEMEZ (App Store / Play aynı uygulama sayar).
+APP_DISPLAY_NAME = Trato
+APP_BUNDLE_ID = app.trato.client

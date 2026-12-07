@@ -1,0 +1,14 @@
+{
+  "name": "trato-seed",
+  "private": true,
+  "type": "module",
+  "description": "Trato tohum içeriği yükleyicisi (supabase db reset sonrası).",
+  "scripts": {
+    "load": "node load.mjs",
+    "load:sample": "node load.mjs --sample",
+    "validate": "node validate.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.119.0"
+  }
+}

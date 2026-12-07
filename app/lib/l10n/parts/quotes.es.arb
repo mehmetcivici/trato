@@ -1,0 +1,113 @@
+{
+  "quoteFormTitle": "Nueva cotización",
+  "quoteFormSend": "Enviar cotización",
+  "quoteFormSent": "Cotización enviada.",
+  "quoteFormItems": "Productos y líneas",
+  "quoteFormAddLine": "Agregar línea",
+  "quoteFormFreeLine": "Línea libre",
+  "quoteFormRemoveLine": "Quitar línea",
+  "quoteFormUnit": "Unidad",
+  "quoteFormCbm": "m³",
+  "quoteFormNoProducts": "Aún no tiene productos cargados; use líneas libres.",
+  "quoteFormUseTier": "Usar precio de escala {price}",
+  "@quoteFormUseTier": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFormBelowMoq": "Debajo del mínimo ({moq})",
+  "@quoteFormBelowMoq": {
+    "placeholders": {
+      "moq": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFormTerms": "Condiciones",
+  "quoteFormIncoterm": "Incoterm",
+  "quoteFormOrigin": "Puerto de salida",
+  "quoteFormDest": "Puerto de destino",
+  "quoteFormFreight": "Flete marítimo USD",
+  "quoteFormLead": "Producción (días)",
+  "quoteFormValidDays": "Válida por (días)",
+  "quoteFormValidUntil": "hasta el {date}",
+  "@quoteFormValidUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFormPayment": "Forma de pago",
+  "quoteFormPaymentOther": "Escriba la forma de pago",
+  "quoteFormPreset": "{key, select, adv30bl70{30 % de anticipo, 70 % contra copia del BL} adv50{50 % de anticipo, 50 % antes del embarque} adv100{100 % por adelantado} lc{Carta de crédito a la vista} cad{Pago contra documentos (CAD)} other{Otra}}",
+  "@quoteFormPreset": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFormNotes": "Notas para el comprador",
+  "quoteFormLinkRfq": "Solicitud vinculada",
+  "quoteFormNoRfq": "Sin vincular",
+  "quoteFormRfqAsked": "Pidió {qty} · {port}",
+  "@quoteFormRfqAsked": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      },
+      "port": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFormFill": "{pct} de un 40HC",
+  "@quoteFormFill": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFormErrNoItems": "Agregue al menos una línea.",
+  "quoteFormErrLine": "Revise la línea {line}: descripción, cantidad y precio.",
+  "@quoteFormErrLine": {
+    "placeholders": {
+      "line": {
+        "type": "int"
+      }
+    }
+  },
+  "quoteFormErrFreight": "Indique el flete para CFR/CIF.",
+  "quoteFormErrDest": "Elija el puerto de destino.",
+  "quoteFormErrValid": "La validez no puede ser anterior a hoy.",
+  "quoteFormErrLead": "Indique los días de producción.",
+  "quoteFormErrPayment": "Indique la forma de pago.",
+  "quoteFlowFreight": "Flete",
+  "quoteFlowWithdraw": "Retirar cotización",
+  "quoteFlowWithdrawTitle": "¿Retirar la cotización {number}?",
+  "@quoteFlowWithdrawTitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "quoteFlowWithdrawBody": "El comprador verá que la retiró. Puede enviar otra después.",
+  "quoteFlowSysWithdrawn": "Cotización {number} retirada",
+  "@quoteFlowSysWithdrawn": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "rfqFlowQuote": "Cotizar",
+  "rfqFlowQuoteAgain": "Enviar otra cotización",
+  "rfqFlowQuoted": "Cotizada",
+  "rfqFlowQuotedHint": "Ya envió una cotización a esta solicitud.",
+  "rfqFlowCardTitle": "Solicitud de cotización"
+}

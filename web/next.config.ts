@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import path from "node:path";
 
 const supabaseUrl = new URL(process.env.NEXT_PUBLIC_SUPABASE_URL ?? "http://127.0.0.1:59321");
 
@@ -6,6 +7,10 @@ const nextConfig: NextConfig = {
   // Paralel ajanlar: her biri kendi derleme klasörüyle çalışır (CONVENTIONS.md → "Çakışmasız çalışma").
   distDir: process.env.NEXT_DIST_DIR || ".next",
   cacheComponents: true,
+  // Yardım rehberleri depo kökündeki content/ klasöründen okunur (lib/guide.ts). Barındırmada (sunucusuz
+  // paketleme) bu dosyalar izlenip pakete girsin diye kök, web/ klasörünün bir üstüdür.
+  outputFileTracingRoot: path.join(process.cwd(), ".."),
+  outputFileTracingIncludes: { "/*": ["../content/**/*.md"] },
   partialPrefetching: true,
   poweredByHeader: false,
   devIndicators: false,
